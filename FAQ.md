@@ -44,3 +44,14 @@ sonar.exclusions=**/*Test*/**
 **A:** Reading files with a specific file encoding is a SonarQube core feature. Normally you set the source file encoding in the project configuration with ```sonar.sourceEncoding```. The list of available encodings depends on your JVM. See http://docs.oracle.com/javase/1.5.0/docs/guide/intl/encoding.doc.html.
 Currently (SonarQube 5.1) file encodings with BOM are not supported by the core. You have to use another encoding or to remove the BOM with a script before reading it with SonarQube.
 
+===
+
+**Q: How to collect compiler log without affecting return code nor realtime logging?**
+
+**A:** One solution can be to use the `pipefail` feature:
+
+```bash
+mkdir -p reports
+set -o pipefail
+make all | tee reports/gcc.log
+```
