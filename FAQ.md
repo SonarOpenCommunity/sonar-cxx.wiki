@@ -55,3 +55,10 @@ mkdir -p reports
 set -o pipefail
 make all | tee reports/gcc.log
 ```
+
+An other could be the script command:
+
+```bash
+mkdir -p reports
+script -e -c "make all" reports/gcc.log
+```
