@@ -593,6 +593,9 @@ Function size threshold to consider a function to be too big. The threshold is f
 <br>
 
 ---
+**Hints V1.3.0:**
+
+*  no changes
 
 **Hints V1.2.1:**
 
