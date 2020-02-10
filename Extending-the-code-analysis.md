@@ -1,7 +1,7 @@
 
 ****Note: Defining rules in extensions/rules folder in SonarQube server is no longer supported by this plugin****
 
-## Extending rules in supported code analysers (deprecated with 1.3.2)
+## Deprecated: Extending rules in supported code analysers
 
 If you're using a patched or not-yet-supported version of an integrated code checker (like Cppcheck), you probably want to see those new checks in SonarQube, too. To do this, you have 2 different approachs available.
 
