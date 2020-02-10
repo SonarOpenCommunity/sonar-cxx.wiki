@@ -1,10 +1,25 @@
 Follow the general [installation steps](https://github.com/SonarOpenCommunity/sonar-cxx/wiki/Installation). Changes in the different versions are described below:
 
+**Upgrade to 1.3.2**
+
+* tested and released for **SonarQube 6.7 LTS** with Java 8 and  **SonarQube 7.9 LTS** with Java 11
+   - see also [SonarQube compatibility matrix](https://github.com/SonarOpenCommunity/sonar-cxx/wiki/SonarQube-compatibility-matrix) (not tested with Java 9, 10 and 12)
+* rules from external tools are deactivated in plugin default profile
+  * **[rules from external tools must be activated before usage now](https://github.com/SonarOpenCommunity/sonar-cxx/wiki/Activate-quality-rules)**
+* **customRules** no more supported
+* **cxx-lint** tool no more supported
+* Usage of C plugin in parallel.
+  * Please keep in mind that the C plugin is still experimental.
+  * You can use all cxx configuration properties also for the C plugin: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
+  * You have to set specific (different) file extensions in `sonar.cxx.suffixes.sources` and `sonar.c.suffixes.sources`.
+  * Set `sonar.cxx.cFilesPatterns` in the C plugin configuration only (but not in the Cxx plugin configuration).
+* Json compilation database support `sonar.cxx.jsonCompilationDatabase` is also experimental only
+
 **Upgrade to 1.3.1**
 
 * tested and released for **SonarQube 6.7 LTS** with Java 8 and  **SonarQube 7.9 LTS** with Java 11
    - see also [SonarQube compatibility matrix](https://github.com/SonarOpenCommunity/sonar-cxx/wiki/SonarQube-compatibility-matrix) (not tested with Java 9, 10 and 12)
-* rules from external tools are deactivated in plugin default profile #1752
+* rules from external tools are deactivated in plugin default profile
   * **[rules from external tools must be activated before usage now](https://github.com/SonarOpenCommunity/sonar-cxx/wiki/Activate-quality-rules)**
 * Usage of C plugin in parallel.
   * Please keep in mind that the C plugin is still experimental.
