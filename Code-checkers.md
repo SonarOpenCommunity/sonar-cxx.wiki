@@ -232,7 +232,6 @@ sonar.cxx.clangsa.reportPath=analyzer_reports/*/*.plist
 Please use the properties...
 ```propertis
 sonar.cxx.clangtidy.reportPath=
-sonar.cxx.clangtidy.customRules= #optional
 sonar.cxx.clangtidy.charset=     #optional
 ```
 
