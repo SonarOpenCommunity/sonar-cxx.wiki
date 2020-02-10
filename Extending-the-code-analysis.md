@@ -1,7 +1,7 @@
 
 ****Note: Defining rules in extensions/rules folder in SonarQube server is no longer supported by this plugin****
 
-## Extending rules in supported code analysers
+## Extending rules in supported code analysers (deprecated with 1.3.2)
 
 If you're using a patched or not-yet-supported version of an integrated code checker (like Cppcheck), you probably want to see those new checks in SonarQube, too. To do this, you have 2 different approachs available.
 
@@ -14,7 +14,7 @@ If you're using a patched or not-yet-supported version of an integrated code che
 4. Make sure the newly added rules are visible in the quality profile; enable them
 5. Run the analysis
 
-####  Properties ####
+####  Properties (deprecated with 1.3.2)  ####
 | Property                           | Description                                      |
 |------------------------------------|--------------------------------------------------|
 | sonar.cxx.clangsa.customRules      | ClangSA Rules                                    |
