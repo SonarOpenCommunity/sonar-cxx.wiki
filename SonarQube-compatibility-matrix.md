@@ -17,7 +17,7 @@
   <td><b>v1.3.0</b></td>
   <td><b>v1.3.1</b></td>
   <td><b>v1.3.2</b></td>
-  <td><b>v1.4.0*</b></td>
+  <td><b>v2.0*</b></td>
  </tr>
  <tr>
   <td><b>3.7.x (LTS)</b></td>
