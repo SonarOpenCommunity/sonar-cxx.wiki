@@ -36,14 +36,16 @@ The format of the build log looks different for parallel project builds (MSBuild
 | single process | `c:\program files (x86)\microsoft visual studio 12.0\vc\include\string.h(55): warning C4995: 'memcpy': name was marked as #pragma deprecated` |
 | multiple processes | ` 1>c:\program files (x86)\microsoft visual studio 12.0\vc\include\string.h(55): warning C4995: 'memcpy': name was marked as #pragma deprecated` |
 
-| Visual Studio Version              | Regular Expression           | 
-| ---------------------------------- |----------------------------- | 
-| Visual Studio 2010-2015                 | `(.*>)?(?<file>.*)\((?<line>\d+)\)\x20:\x20warning\x20(?<id>C\d+):(?<message>.*)` |
+| Visual Studio Version    | Regular Expression | 
+| ------------------------ |------------------- | 
+| Visual Studio 2010-2015  | `(.*>)?(?<file>.*)\((?<line>\d+)\)\x20:\x20warning\x20(?<id>C\d+):(?<message>.*)` |
+| Visual Studio 2017       | `(.*>)?(?<file>.*)\((?<line>\d+)\):\x20warning\x20(?<id>C\d+):\x20(?<message>.*)` |
+| Visual Studio 2019       | `(.*>)?(?<file>.*)\((?<line>\d+),\d+\):\x20warning\x20(?<id>C\d+):\x20(?<message>.*)` |
 
 Hint: You have to use additional escape sequences (`\`-> `\\`) for the regex property in the configuration file!
 
 ```properties
-sonar.cxx.vc.regex=(.*>)?(?<file>.*)\\((?<line>\\d+)\\)\\x20:\\x20warning\\x20(?<id>C\\d+):(?<message>.*)
+sonar.cxx.vc.regex=(.*>)?(?<file>.*)\\((?<line>\\d+),\\d+\\):\\x20warning\\x20(?<id>C\\d+):\\x20(?<message>.*)
 ```
 
 **Visual Studio settings**
