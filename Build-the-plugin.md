@@ -1,8 +1,8 @@
-###Sign up for GitHub
+### Sign up for GitHub
 
 TBD
 
-###Checkout Sources
+### Checkout Sources
 
 If you have never used Git before, you need to do some setup first. Run the following commands so that GIT knows your name and email.
 ```
@@ -29,13 +29,13 @@ Committers must configure their SSH key (see GitHub documentation for Windows an
 git clone git@github.com:SonarOpenCommunity/sonar-cxx.git
 ```
 
-###Build
+### Build
 * Install JDK 7 or greater.
 * Install Maven 3.2.1 or greater.
 * Execute ```mvn clean install``` on command line in root folder of your local copy.
 * For development you can use e.g. Eclipse or NetBeans 8.0 or greater.
 
-###Debug
+### Debug
 
 If you want to debug your code there are at least three possibilities:
 
@@ -54,12 +54,12 @@ If you want to debug your code there are at least three possibilities:
 
 See also [Coding a Plugin / Debugging](http://docs.codehaus.org/display/SONAR/Debugging)
 
-###Testing
+### Testing
 
 We have plenty of unit tests (not all of them being really 'unit')  and a couple of integration-level smoke-tests.
 The former can be run with e.g. ```mvn test```; refer to [[Integration test suite]] on how to use the latter.
 
-###Helpful Links
+### Helpful Links
 * [Extension Guide](http://docs.codehaus.org/display/SONAR/Extension+Guide)
 * [Developing Plugins](http://docs.codehaus.org/display/SONAR/Developing+Plugins)
 * [Coding a Plugin](http://docs.codehaus.org/plugins/servlet/mobile#content/view/129565136)
