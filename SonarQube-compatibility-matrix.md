@@ -179,6 +179,26 @@
   <td>-</td>
   <td>-</td>
  </tr>
+ <tr>
+  <td><b>8.2</b></td>
+  <td>-</td>
+  <td>-</td>
+  <td>-</td>
+  <td>-</td>
+  <td>-</td>
+  <td>-</td>
+  <td>-</td>
+ </tr>
+ <tr>
+  <td><b>8.3</b></td>
+  <td>-</td>
+  <td>-</td>
+  <td>-</td>
+  <td>-</td>
+  <td>-</td>
+  <td>-</td>
+  <td>-</td>
+ </tr>
 </table>
 
 <em>(*) - upcoming release</em>
