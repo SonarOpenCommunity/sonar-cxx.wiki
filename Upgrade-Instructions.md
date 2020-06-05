@@ -1,6 +1,6 @@
 Follow the general [installation steps](https://github.com/SonarOpenCommunity/sonar-cxx/wiki/Installation). Changes in the different versions are described below:
 
-**Upgrade to 1.3.2**
+**Upgrade to 1.3.2 and 1.3.3**
 
 * tested and released for **SonarQube 6.7 LTS** with Java 8 and  **SonarQube 7.9 LTS** with Java 11
    - see also [SonarQube compatibility matrix](https://github.com/SonarOpenCommunity/sonar-cxx/wiki/SonarQube-compatibility-matrix) (not tested with Java 9, 10 and 12)
