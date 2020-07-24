@@ -201,8 +201,6 @@ To improve define and include knowledge further Sonar C++ plugin includes extens
 ]
 ```
 
-Note that the compilation file rules are applied to files after they have been selected for scanning, so if you need to limit processing to just the files listed in the compilation file, you will need to further parse it and/or use it to set properties such as `sonar.sources`, `sonar.exclusions`, etc.
-
 To enable Sonar C++ analysis to utilize JSON compilation database support setting `sonar.cxx.jsonCompilationDatabase` needs to be defined in `sonar-project.properties`.
 
 ```properties
@@ -214,3 +212,5 @@ It is also possible for older versions of sonar_cxx to limit scanning of sources
 ```properties
 sonar.cxx.scanOnlySpecifiedSources=True
 ```
+
+Because this feature was removed, if you need to limit processing to just the files listed in the compilation file, you will need to further parse the json and use it to set properties such as `sonar.sources`, `sonar.exclusions`, etc.
