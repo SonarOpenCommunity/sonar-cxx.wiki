@@ -1,4 +1,4 @@
-**Welcome to the WiKi of SonarQube C++ Community Plugin!**
+``Welcome to the WiKi of SonarQube C++ Community Plugin v1.x!``
 
 This Wiki contains usage guidelines and developer resources. Just navigate to the topic of your interest.
 
