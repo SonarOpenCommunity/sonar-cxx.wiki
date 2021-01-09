@@ -9,7 +9,7 @@ The search order for the header files is the same as the quoted include form. Th
 **See also**
 * [GCC --include](https://gcc.gnu.org/onlinedocs/gcc/Preprocessor-Options.html),
 * [Visual Studio /FI](https://docs.microsoft.com/en-us/cpp/build/reference/fi-name-forced-include-file) or
-* cppcheck --include=<file>
+* `cppcheck --include=<file>`
 
 
 
