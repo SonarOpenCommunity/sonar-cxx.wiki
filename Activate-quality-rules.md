@@ -1,3 +1,5 @@
+> **This description is only valid for plugin version 1.x**
+
 # Activate quality rules
 ## Terminology
 

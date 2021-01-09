@@ -1,3 +1,5 @@
+> **This description is only valid for plugin version 1.x**
+
 The plugin has three very universal checks to create custom rules. Optional for all rules an Ant-style matching pattern (*matchFilePattern*) for the path can be defined. In case of an empty *matchFilePattern* all files are used.
 
 Following **matchFilePattern** rules are applied:

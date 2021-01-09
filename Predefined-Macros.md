@@ -1,3 +1,5 @@
+> **This description is only valid for plugin version 1.x**
+
 Predefined macros of C++ community plugin:
 
 <table>

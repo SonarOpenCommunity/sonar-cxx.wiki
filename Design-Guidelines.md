@@ -1,3 +1,5 @@
+> **This description is only valid for plugin version 1.x**
+
 Changes on the plugin should follow the below design guidelines:
 
 - the main purpose of the plugin is to forward reports from 3rd party tools to SonarQube

@@ -1,3 +1,5 @@
+> **This description is only valid for plugin version 1.x**
+
 <table>
  <tr>
   <td><b>SonarQube version /<br>C++ Community plugin</b></td>

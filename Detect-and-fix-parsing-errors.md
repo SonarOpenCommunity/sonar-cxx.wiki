@@ -1,3 +1,5 @@
+> **This description is only valid for plugin version 1.x**
+
 To get meaningful results there should be no syntax errors in your code. This page contains a step-by-step instruction how to find and fix these kind of problems.
 
 In case the plugin is not able to parse the code this will result in a syntax error like the following:

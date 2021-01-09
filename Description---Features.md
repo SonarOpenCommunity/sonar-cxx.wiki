@@ -1,3 +1,5 @@
+> **This description is only valid for plugin version 1.x**
+
 This is a [SonarQube](http://www.sonarqube.org/) plugin, which adds support for C++ language. It provides following features:
 
 - A full stack of components (preprocessor, lexer and parser) needed to parse, create a model and analyse your sources.

@@ -1,3 +1,5 @@
+> **This description is only valid for plugin version 1.x**
+
 The plugin contains a small but growing
 [integration test suite](https://github.com/wenns/sonar-cxx/tree/master/integration-tests).
 

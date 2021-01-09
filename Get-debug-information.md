@@ -1,3 +1,5 @@
+> **This description is only valid for plugin version 1.x**
+
 In case of problems it is often helpful to turn debug information on. This will add more detailed information to stdout or the log files.
 
 **Step 1:** Produce execution **debug output**

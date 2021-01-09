@@ -1,3 +1,5 @@
+> **This description is only valid for plugin version 1.x**
+
 _The C++ Community plugin won't execute neither test runners nor coverage tracers nor static checkers itself. All this data has to be provided in form of reports. See [[Running tools]]._
 
 ### Usage

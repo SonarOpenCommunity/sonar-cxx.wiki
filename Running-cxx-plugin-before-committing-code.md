@@ -1,3 +1,5 @@
+> **This description is only valid for plugin version 1.x**
+
 Here we are referring to the rules provided by the plugin, they can be found under the repository ```c++ SonarQube```. **This does not refer to external tools like cppcheck**
 
 # Rationale

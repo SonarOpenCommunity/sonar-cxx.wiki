@@ -1,3 +1,5 @@
+> **This description is only valid for plugin version 1.x**
+
 - Make sure you know which plug-in release is compatible with your SonarQube instance (see [[SonarQube compatibility matrix]])
 - download one of the [released](https://github.com/wenns/sonar-cxx/releases) jar packages into the SONARQUBE_HOME/extensions/plugins directory
    - `sonar-cxx-plugin-x.y.z.jar`: is the c++ plug-in

@@ -1,3 +1,5 @@
+> **This description is only valid for plugin version 1.x**
+
 Follow the general [installation steps](https://github.com/SonarOpenCommunity/sonar-cxx/wiki/Installation). Changes in the different versions are described below:
 
 **Upgrade to 1.3.2 and 1.3.3**

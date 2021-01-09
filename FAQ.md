@@ -1,3 +1,5 @@
+> **This description is only valid for plugin version 1.x**
+
 This is the list of frequently asked questions and less frequently given answers:
 
 ===

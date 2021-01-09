@@ -1,3 +1,5 @@
+> **This description is only valid for plugin version 1.x**
+
 To collect test execution metrics with the C++ Community plugin follow
 the steps below:
 

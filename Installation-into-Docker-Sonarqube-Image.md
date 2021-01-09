@@ -1,3 +1,5 @@
+> **This description is only valid for plugin version 1.x**
+
 Sonar-cxx (here: [cxx-v0.9.7](https://github.com/SonarOpenCommunity/sonar-cxx/releases/tag/cxx-0.9.7)) can be installed into a [SonarQube Docker Image](https://hub.docker.com/_/sonarqube/) like follows:
 
     sudo docker search sonarqube

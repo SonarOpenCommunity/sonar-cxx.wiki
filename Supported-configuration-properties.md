@@ -1,3 +1,5 @@
+> **This description is only valid for plugin version 1.x**
+
 The C++ Community Plugin uses the following properties during analysis. See [here](
 https://docs.sonarqube.org/latest/analysis/overview/) for the ways how to pass them to the plugin.
 

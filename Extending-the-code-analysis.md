@@ -1,3 +1,4 @@
+> **This description is only valid for plugin version 1.x**
 
 ****Note: Defining rules in extensions/rules folder in SonarQube server is no longer supported by this plugin****
 

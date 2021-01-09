@@ -1,3 +1,5 @@
+> **This description is only valid for plugin version 1.x**
+
 ### Googletest
 Googletest is a C++ testing framework written by Google. To create XUnit compatible output use it this way:
 ```BASH

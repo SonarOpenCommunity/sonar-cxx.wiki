@@ -1,3 +1,5 @@
+> **This description is only valid for plugin version 1.x**
+
 ## Getting ready
 
 When time passes and you get the feeling its time for a new release,

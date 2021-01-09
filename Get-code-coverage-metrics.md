@@ -1,3 +1,5 @@
+> **This description is only valid for plugin version 1.x**
+
 ### It is not all the same
 
 Talking about coverage the most important question is: what coverage your are talking about? There are different kinds of coverage measurement and each tool has a slightly different way doing it and displaying the results. If you are looking for a very good introduction read [Code Coverage Analysis](http://www.bullseye.com/coverage.html) on the [Bullseye](http://www.bullseye.com) page.

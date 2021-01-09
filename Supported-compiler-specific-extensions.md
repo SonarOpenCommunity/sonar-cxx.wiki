@@ -1,3 +1,5 @@
+> **This description is only valid for plugin version 1.x**
+
 C++ community plugin implements a C++03 and C++11 compatible grammar. Additional below listed compiler specific extensions are supported:
 
 ### Preprocessor

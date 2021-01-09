@@ -1,3 +1,5 @@
+> **This description is only valid for plugin version 1.x**
+
 ### Gcov / gcovr
 
 1. Make sure to compile and link with the ```--coverage``` flag. Disable optimizations and switch on debugging.
