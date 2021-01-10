@@ -12,7 +12,7 @@ In the _SonarQube documentation_ you will find general information about [Analys
 
   > **Hint:** It is also possible to use backslashes but you have to escape it with another backslash (```\``` => ```\\```) which is hard to read.
 
-* Relative paths defined in configuration file are always relative to root folder.
+* Relative paths defined in configuration file are always relative to the project base directory.
 
 **Sample:**
 
