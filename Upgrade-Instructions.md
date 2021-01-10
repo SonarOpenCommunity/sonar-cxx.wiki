@@ -5,7 +5,7 @@ Follow the general [installation steps](https://github.com/SonarOpenCommunity/so
 **Upgrade to 1.3.2 and 1.3.3**
 
 * tested and released for **SonarQube 6.7 LTS** with Java 8 and  **SonarQube 7.9 LTS** with Java 11
-   - see also [SonarQube compatibility matrix](https://github.com/SonarOpenCommunity/sonar-cxx/wiki/SonarQube-compatibility-matrix) (not tested with Java 9, 10 and 12)
+   - see also [[Compatibility Matrix]] (not tested with Java 9, 10 and 12)
 * rules from external tools are deactivated in plugin default profile
   * **[rules from external tools must be activated before usage now](https://github.com/SonarOpenCommunity/sonar-cxx/wiki/Activate-quality-rules)**
 * **customRules** no more supported
@@ -20,7 +20,7 @@ Follow the general [installation steps](https://github.com/SonarOpenCommunity/so
 **Upgrade to 1.3.1**
 
 * tested and released for **SonarQube 6.7 LTS** with Java 8 and  **SonarQube 7.9 LTS** with Java 11
-   - see also [SonarQube compatibility matrix](https://github.com/SonarOpenCommunity/sonar-cxx/wiki/SonarQube-compatibility-matrix) (not tested with Java 9, 10 and 12)
+   - see also [[Compatibility Matrix]] (not tested with Java 9, 10 and 12)
 * rules from external tools are deactivated in plugin default profile
   * **[rules from external tools must be activated before usage now](https://github.com/SonarOpenCommunity/sonar-cxx/wiki/Activate-quality-rules)**
 * Usage of C plugin in parallel.

@@ -17,7 +17,7 @@ the point where we can think about a release, make sure that:
 * Changes introduced by this release are documented in the Wiki. Especially:
   * All changes on [configuration switches](Supported configuration
     properties) are documented
-  * A new row to the [compatibility matrix](SonarQube-compatibility-matrix) is added
+  * A new row to the [[Compatibility Matrix]] is added
 * Missing authors are added to to the list of developers in the
   [pom.xml](https://github.com/wenns/sonar-cxx/blob/master/pom.xml)
 * Consider extending the tests, especially the

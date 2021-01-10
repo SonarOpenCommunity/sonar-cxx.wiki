@@ -1,12 +1,21 @@
-> **This description is only valid for plugin version 1.x**
+- Use the _cxx plugin_ [[Compatibility Matrix]] to select the correct plugin version for the _SonarQube_ version you are using. _SonarQube_ versions are based on different Java versions and also have different APIs and UIs.
 
-- Make sure you know which plug-in release is compatible with your SonarQube instance (see [[SonarQube compatibility matrix]])
-- download one of the [released](https://github.com/wenns/sonar-cxx/releases) jar packages into the SONARQUBE_HOME/extensions/plugins directory
-   - `sonar-cxx-plugin-x.y.z.jar`: is the c++ plug-in
-   - `sonar-c-plugin-x.y.z.jar`: is the c plug-in
-- restart the SonarQube server
-- Navigate to the _Update Center_ (\<Your SonarQube URL\>/Administration/System/Update Center). The _Update Center_ should list 'C++ (Community)' on the tab 'Installed'.
-- Alternatively, the _Update Center_ in recent versions has been renamed to _Marketplace_, and can be found at (\<Your SonarQube URL\>/admin/marketplace).
+  > **Hint:** The _CXX plugin_ competes with the _SonarCFamily plugin_ and is therefore not supported by _SonarSource_ in the Marketplace.
 
-Additional tools:
-   - `sslr-cxx-toolkit-x.y.z.jar`: Is an additional tool to create an AST from source code. Helpful to create XPath checks. This is not a plug-in. Don't copy it into the _plugins_ folder.
+- Download one of the [released](https://github.com/SonarOpenCommunity/sonar-cxx/releases) JAR packages and copy it into the `SONARQUBE_HOME/extensions/plugins` directory.    Details can be found under [Install a Plugin, Manual Installation](https://docs.sonarqube.org/latest/setup/install-plugin/).
+   - `sonar-cxx-plugin-x.y.z.jar`: is the CXX plugin
+
+- Restart the _SonarQube_ server to load and activate the plugin.
+
+- Navigate to the [Marketplace](https://docs.sonarqube.org/latest/instance-administration/marketplace/) inside of _SonarQube_ (**Administration > Marketplace**). The _Marketplace_ should list `CXX (Community)` on the `Installed` tab.
+
+- Discover and update the CXX-specific properties in: **Administration > General Settings > CXX** and **Administration > General Settings > CXX External Analyzers**
+
+- If you use the [[sonar.cxx.other.reportPaths]] sensor, you should configure the rules before scanning for the first time. Otherwise, any existing issues will be closed and displayed later in _New Code_.
+
+- Also remember to check the _Quality Profile_ on a new server. [[Are the rules you are using enabled|Manage Quality Profiles]]?
+
+**Additional tools:**
+- `sslr-cxx-toolkit-x.y.z.jar`: is an additional tool to create an AST from parsed source code. The tool is useful to create _XPath checks_ and to verify if the plugin can parse the source code.
+
+   **sslr-cxx-toolkit-x.y.z.jar is not a plugin. Do not copy it to the _plugins_ folder.**
