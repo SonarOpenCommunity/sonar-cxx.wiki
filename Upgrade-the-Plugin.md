@@ -1,6 +1,4 @@
-Follow the general [[installation steps|Installation]].
-
-**On this page you will find special notes that must be taken into account when upgrading from a previous version:**
+First follow the general [[Install the Plugin]] steps. On this page you will find special notes that must be taken into account when upgrading from a previous version:
 
 **Upgrade to 2.0.0**
 * TODO

@@ -5,7 +5,7 @@ This _Wiki_ is a knowledge base for the _cxx plugin_. The documents contain info
 
 # Setup and Upgrade
 * [Install the Server](https://docs.sonarqube.org/latest/setup/overview/)
-* [[Install the Plugin|Installation]]
-* [[Upgrade the Plugin|Upgrade]]
+* [[Install the Plugin]]
+* [[Upgrade the Plugin]]
 
 TODO

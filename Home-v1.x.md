@@ -6,8 +6,8 @@ This Wiki contains usage guidelines and developer resources. Just navigate to th
 * [[Description / Features]]
 
 ### Installation
-* [[Installation]]
-* [[Upgrade Instructions|Upgrade]]
+* [[Installation|Install the Plugin]]
+* [[Upgrade Instructions|Upgrade the Plugin]]
 * [[Compatibility Matrix]]
 * [[Installation into Docker Sonarqube Image]]
 
