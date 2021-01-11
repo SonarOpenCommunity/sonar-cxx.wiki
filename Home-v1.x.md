@@ -7,7 +7,7 @@ This Wiki contains usage guidelines and developer resources. Just navigate to th
 
 ### Installation
 * [[Installation]]
-* [[Upgrade Instructions]]
+* [[Upgrade Instructions|Upgrade]]
 * [[Compatibility Matrix]]
 * [[Installation into Docker Sonarqube Image]]
 
