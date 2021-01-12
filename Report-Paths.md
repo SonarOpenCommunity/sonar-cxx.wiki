@@ -29,9 +29,9 @@ Paths with wildcards are relative to the project base directory. The following w
 
 **Wildcard examples**
 
-| Example | Matches | Does not match 
-| --- | --- | ----| ---|
-| **/*Report.rpt | org/reports/MyReport.rpt<br>org/sonar/util/MyOtherReport.rpt | org/sonar/util/MyOther.rpt |
+| Example | Matches | Does not match |
+| --- | --- | --- |
+| **/*Report.rpt | org/reports/MyReport.rpt<br>org/sonar/util/MyOtherReport.rpt | org/sonar/util/MyOther.rpt<br>org/sonar/util/Report2.rpt |
 | **/*Report?.rpt | org/sonar/util/MyOtherReport1.rpt | org/sonar/util/MyOtherReport.rpt<br>org/reports/MyReport.rpt<br>org/sonar/util/MyOther.rpt |
-| org/sonar/* | org/sonar/MyReport.rpt<br>org/sonar/MyOtherClass.rpt | org/sonar/util/MyReport.rpt |
+| org/sonar/* | org/sonar/MyReport.rpt<br>org/sonar/MyOtherReport.rpt | org/sonar/util/MyReport.rpt |
 | org/sonar/**/* | org/sonar/MyReport.rpt<br>org/sonar/MyOtherReport.rpt<br>org/sonar/util/MyReport.rpt |   |
