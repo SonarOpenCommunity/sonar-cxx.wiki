@@ -1,5 +1,3 @@
-> **This description is only valid for plugin version 1.x**
-
 Changes on the plugin should follow the below design guidelines:
 
 - the main purpose of the plugin is to forward reports from 3rd party tools to SonarQube
@@ -17,11 +15,15 @@ Changes on the plugin should follow the below design guidelines:
 - configuration errors should not lead to technical debt
 
 **erroneous reports:**
-- we support a tolerant and strict error handling mode (sonar.cxx.errorRecoveryEnabled)
+- we support a tolerant and strict error handling mode [[sonar.cxx.errorRecoveryEnabled]]
    - in tolerant mode (True) analysis continue in case of errors in a report file
    - in strict mode (False) an error in a report file will stop the analysis
 
 **source code parsing:**
-- we support a tolerant and strict error handling mode (sonar.cxx.errorRecoveryEnabled)
+- we support a tolerant and strict error handling mode [[sonar.cxx.errorRecoveryEnabled]]
    - in tolerant mode (True) syntax errors within a declaration are skipped, analysis is continued with next declaration in source code file
    - in strict mode (False) analysis of source code file fails after a syntax error. Source code file is ignored.
+
+**strategy for grammar extensions**
+1. prefer grammar extensions using the preprocessor, see [[Dealing with compiler specific code pieces]]
+2. if 1. is not possible and extension does not conflict with 'C/C++ standard' extension of grammar is allowed.
