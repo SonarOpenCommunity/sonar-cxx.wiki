@@ -1,19 +1,17 @@
-> **This description is only valid for plugin version 1.x**
-
 In case of problems it is often helpful to turn debug information on. This will add more detailed information to stdout or the log files.
 
-**Step 1:** Produce execution **debug output**
+**Step 1: Produce execution debug output**
 
-```
+```bash
 sonar-scanner -X ...
 -X,--debug Produce execution debug output
 ```
 
-**Step 2:** Control level of logs
+**Step 2: Control level of logs**
 
 If you need more debug information you can add the ```sonar.verbose``` property by adding the command line parameter ```-Dsonar.verbose=true```.
 
-```
+```bash
 sonar-scanner -X -Dsonar.verbose=true ...
 ```
 
@@ -30,11 +28,11 @@ sonar-scanner -X -Dsonar.verbose=true ...
 
 By default the output is written to stdout. Errors are written to stderr. For analysis purpose it is recommended to redirect both to a LOG file.
 
-Microsoft Windows command line:
-```
+_Microsoft Windows_ command line:
+```bash
 sonar-scanner -X -Dsonar.verbose=true ... > sonar-scanner.log 2>&1
 ```
-Linux bash:
-```
+_Linux_ bash:
+```bash
 sonar-scanner -X -Dsonar.verbose=true ... &> sonar-scanner.log
 ```
