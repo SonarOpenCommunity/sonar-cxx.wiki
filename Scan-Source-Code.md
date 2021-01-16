@@ -8,7 +8,7 @@ In SonarQube, each file extension must be uniquely assigned to one programming l
 
 The reading in of source files (indexing) is a prerequisite for the subsequent [[reading in and visualisation of reports of external tools|Scan Report Files]].
 
-![Scan Source Code](images\scan-source-code.png)
+![Scan Source Code](images/scan-source-code.png)
 
 **Configuring your project**
 
