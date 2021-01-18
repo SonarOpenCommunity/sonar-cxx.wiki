@@ -84,7 +84,6 @@ The list contains the tools supported by the _cxx plugin_, sorted by their field
 
 * [[sonar.cxx.nunit.reportPaths]]
 * [[sonar.cxx.vstest.reportPaths]]
-* [[sonar.cxx.vstest.reportPaths]]
 * [[sonar.cxx.xunit.reportPaths]]
 
 **expandable**
