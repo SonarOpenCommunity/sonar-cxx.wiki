@@ -30,7 +30,7 @@ A _Cppcheck_ run may take a while on a big code base. To cut down analysis times
 **Sample command lines:**
 
 ```shell
-cppcheck --xml-version=2 file1.cpp 2> report.xml
+cppcheck --xml-version=2 . 2> report.xml
 cppcheck -v --enable=all --xml -I[include directory] [sources] 2> report.xml
 ```
 

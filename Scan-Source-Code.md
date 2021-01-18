@@ -28,6 +28,9 @@ sonar.projectKey=my:project
  
 # Encoding of the source code. Default is default system encoding
 #sonar.sourceEncoding=UTF-8
+
+# mandatory: files to be handled by the cxx plugin
+sonar.cxx.file.suffixes=.h,.cpp
 ```
 
 **Running SonarScanner from the zip file**
