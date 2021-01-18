@@ -51,7 +51,7 @@ Both plugins can be run in parallel on one server (see hints below).
 | C | C | c | SonarCFamily for C/C++ |
 
 > **Hints:** 
-> * You have to decide which plugin you want to use for [indexing the source code|Scan Source Code]. In SonarQube, each file extension must be uniquely assigned to one programming language. When operating several C/C++ plugins in parallel, this must be taken into account during configuration ([[sonar.cxx.file.suffixes]]).
+> * You have to decide which plugin you want to use for [[indexing the source code|Scan Source Code]]. In SonarQube, each file extension must be uniquely assigned to one programming language. When operating several C/C++ plugins in parallel, this must be taken into account during configuration ([[sonar.cxx.file.suffixes]]).
 > * Only <ins>one</ins> programming language sensor can read in a source file!
 > * Language keys must be unique within SonarQube, therefore each programming language sensor must define its own key, even if it is the same programming language.
 
