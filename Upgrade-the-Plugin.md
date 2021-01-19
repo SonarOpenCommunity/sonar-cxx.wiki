@@ -1,9 +1,57 @@
 First follow the general [[Install the Plugin]] steps. On this page you will find special notes that must be taken into account when upgrading from a previous version:
 
-**Upgrade to 2.0.0**
-* TODO
+# Upgrade to 2.0.0 (draft)
 
-**Upgrade to 1.3.2 and 1.3.3**
+The version 2.0 of the _cxx plugin_ is basically a completely new plugin. In version 2 the experiences from the previous versions have been considered and there were also numerous API and UI changes on the side of SonarQube that had to be taken into account.
+
+* tested and released for **SonarQube 8.7 LTS** with **Java 11** (older versions are no more supported)
+  - see also [[Compatibility Matrix]]
+* The _cxx plugin_ uses a **new language key**: `cxx`. The old language key `c++` caused problems with its special characters. This leads to the fact that source code and issues are generally considered as [New Code](https://docs.sonarqube.org/latest/project-administration/new-code-period/) after scanning with version 2 the first time.
+* To avoid problems on a server with multiple C++ plugins, **the CXX programming language sensor is disabled by default** ([[sonar.cxx.api.file.suffixes]]=-). This configuration parameter must therefore be set explicitly (default was previously `.cxx,.cpp,.cc,.c,.hxx,.hpp,.hh,.h`) now.
+* The _cxx plugin_ now uses the name `CXX` in the SonarQube UI, the previous name `C++ (Community)` was too long.
+* The configuration settings of the CXX programming language sensor can be found under **Administration > CXX**.
+* The configuration settings of the CXX report file sensors can be found under **Administration > CXX External Analyzers**.
+* **The C plugin is no longer supported.** In the background, only one grammar was used so far and there was only a special treatment for the C++ keywords. The C++ keywords were replaced by a token with underscores (e.g. `class` => `__class__`). This can be easily modeled by yourself using a force-include and defines.
+* The report sensors of the _cxx plugin_ are able to read in C and C++ code. Code read in this way is displayed in SonarQube as the CXX programming language (language key=cxx). In addition, the CXX report sensors also support [SonarCFamily for C/C++](https://www.sonarsource.com/cpp/). Here C++ (language key=cpp) and C (language key=c) are supported. You have to decide which plugin you want to use for [[indexing the source code|Scan Source Code]]. In SonarQube, each file extension must be uniquely assigned to one programming language. When operating several C/C++ plugins in parallel, this must be taken into account during configuration ([[sonar.cxx.file.suffixes]]). Only <ins>one</ins> programming language sensor can read in a source file!
+* rules from external tools are deactivated in **CXX Default Quality Profile** `Sonar way`
+  * **[rules from external tools must be activated before usage|Manage-Quality-Profiles]**
+* In the _cxx plugin_, the **names of the configuration properties have been changed** to match the general naming conventions of SonarQube. The plugin checks if old configuration parameters are used and reports this in the LOG file during the scan:
+  - `sonar.cxx.suffixes.headers` => use key `sonar.cxx.file.suffixes` instead.<br>
+     For API detection use `sonar.cxx.api.file.suffixes`
+  - `sonar.cxx.suffixes.sources` => use key `sonar.cxx.file.suffixes` instead
+  - `sonar.cxx.cFilesPatterns` => define C++ keywords in an own header file and include it with `sonar.cxx.forceIncludes` instead
+  - `sonar.cxx.xunit.xsltURL` => use `sonar.cxx.xslt.xxx` instead
+  - `sonar.cxx.other.xslt.1.inputs` => use `sonar.cxx.xslt.1.inputs` instead
+  - `sonar.cxx.other.xslt.1.outputs` => use `sonar.cxx.xslt.1.outputs` instead
+  - `sonar.cxx.other.xslt.1.stylesheet` => use `sonar.cxx.xslt.1.stylesheet` instead
+  - `sonar.cxx.funccomplexity.threshold` => use `sonar.cxx.metric.func.complexity.threshold` instead
+  - `sonar.cxx.funcsize.threshold` => use `sonar.cxx.metric.func.size.threshold` instead
+  - `sonar.cxx.clangsa.reportPath` => use `sonar.cxx.clangsa.reportPaths` instead
+  - `sonar.cxx.clangtidy.reportPath` => use `sonar.cxx.clangtidy.reportPaths` instead
+  - `sonar.cxx.coverage.reportPath` => use `sonar.cxx.bullseye.reportPaths`, `sonar.cxx.cobertura.reportPaths`, `sonar.cxx.vscoveragexml.reportPaths` or `sonar.cxx.ctctxt.reportPaths` instead
+  - `sonar.cxx.cppcheck.reportPath` => use `sonar.cxx.cppcheck.reportPaths` instead
+  - `sonar.cxx.drmemory.reportPath` => use `sonar.cxx.drmemory.reportPaths` instead
+  - `sonar.cxx.gcc.reportPath` => use `sonar.cxx.gcc.reportPaths` instead
+  - `sonar.cxx.msbuild.reportPath` => use `sonar.cxx.msbuild.reportPaths` instead
+  - `sonar.cxx.nunit.reportsPaths` => use `sonar.cxx.nunit.reportPaths` instead
+  - `sonar.cxx.other.reportPath` => use `sonar.cxx.other.reportPaths` instead
+  - `sonar.cxx.pclint.reportPath` => use `sonar.cxx.pclint.reportPaths` instead
+  - `sonar.cxx.valgrind.reportPath` => use `sonar.cxx.valgrind.reportPaths` instead
+  - `sonar.cxx.vc.reportPath` => use `sonar.cxx.vc.reportPaths` instead
+  - `sonar.cxx.vera.reportPath` => use `sonar.cxx.vera.reportPaths` instead
+  - `sonar.cxx.vstest.reportsPaths` => use `sonar.cxx.vstest.reportPaths` instead
+  - `sonar.cxx.xunit.reportPath` => use `sonar.cxx.xunit.reportPaths` instead
+  - `sonar.cxx.xunit.reportsPaths` => use `sonar.cxx.xunit.reportPaths` instead
+  - `sonar.cxx.clangtidy.charset` => use `sonar.cxx.clangtidy.encoding` instead
+  - `sonar.cxx.ctctxt.charset` => use `sonar.cxx.ctctxt.encoding` instead
+  - `sonar.cxx.msbuild.charset` => use `sonar.cxx.msbuild.encoding` instead
+  - `sonar.cxx.gcc.charset` => use `sonar.cxx.gcc.encoding` instead
+  - `sonar.cxx.vc.charset` => use `sonar.cxx.vc.encoding` instead
+
+--- 
+<br>
+
+# Upgrade to 1.3.2 and 1.3.3
 
 * tested and released for **SonarQube 6.7 LTS** with Java 8 and  **SonarQube 7.9 LTS** with Java 11
    - see also [[Compatibility Matrix]] (not tested with Java 9, 10 and 12)
@@ -18,7 +66,7 @@ First follow the general [[Install the Plugin]] steps. On this page you will fin
   * Set `sonar.cxx.cFilesPatterns` in the C plugin configuration only (but not in the Cxx plugin configuration).
 * Json compilation database support `sonar.cxx.jsonCompilationDatabase` is also experimental only
 
-**Upgrade to 1.3.1**
+# Upgrade to 1.3.1
 
 * tested and released for **SonarQube 6.7 LTS** with Java 8 and  **SonarQube 7.9 LTS** with Java 11
    - see also [[Compatibility Matrix]] (not tested with Java 9, 10 and 12)
@@ -31,7 +79,7 @@ First follow the general [[Install the Plugin]] steps. On this page you will fin
   * Set `sonar.cxx.cFilesPatterns` in the C plugin configuration only (but not in the Cxx plugin configuration).
 * Json compilation database support `sonar.cxx.jsonCompilationDatabase` is also experimental only
 
-**Upgrade to 1.3.0**
+# Upgrade to 1.3.0
 
 * Compatible with SonarQube 6.7 LTS, 7.0, 7.1, 7.2, 7.3, 7.4, 7.5, 7.6, 7.7 and 7.8
 * Java Runtime Environment 8 is supported (not tested with Java 9, 10 and 11)
@@ -47,7 +95,7 @@ First follow the general [[Install the Plugin]] steps. On this page you will fin
   * Set `sonar.cxx.cFilesPatterns` in the C plugin configuration only (but not in the Cxx plugin configuration).
 * Json compilation database support `sonar.cxx.jsonCompilationDatabase` is also experimental only
 
-**Upgrade to 1.2.2**
+# Upgrade to 1.2.2
 
 * Compatible with SonarQube 6.7 LTS, 7.0, 7.1, 7.2, 7.3, 7.4, 7.5 and 7.6
 * Java Runtime Environment 8 is supported (Java 9 is not supported).
@@ -60,7 +108,7 @@ First follow the general [[Install the Plugin]] steps. On this page you will fin
 * Json compilation database support `sonar.cxx.jsonCompilationDatabase` is also experimental only
   * `sonar.cxx.scanOnlySpecifiedSources` is no more supported. There were conflicts with `sonar.sources` and `sonar.tests`.
 
-**Upgrade to 1.2.1**
+# Upgrade to 1.2.1
 
 * Compatible with SonarQube 6.7 LTS, 7.0, 7.1, 7.2, 7.3, 7.4 and 7.5
 * Java Runtime Environment 8 is supported (Java 9 is not supported).
@@ -76,7 +124,7 @@ First follow the general [[Install the Plugin]] steps. On this page you will fin
 * Json compilation database support `sonar.cxx.jsonCompilationDatabase` is also experimental only
   * `sonar.cxx.scanOnlySpecifiedSources` is no more supported. There were conflicts with `sonar.sources` and `sonar.tests`.
 
-**Upgrade to 1.2.0**
+# Upgrade to 1.2.0
 
 * Compatible with SonarQube 6.7 LTS, 7.0, 7.1, 7.2, 7.3 and 7.4
 * Java Runtime Environment 8 is supported (Java 9 is not supported).
@@ -111,7 +159,7 @@ First follow the general [[Install the Plugin]] steps. On this page you will fin
 * Json compilation database support `sonar.cxx.jsonCompilationDatabase` is also experimental only
   * `sonar.cxx.scanOnlySpecifiedSources` is no more supported. There were conflicts with `sonar.sources` and `sonar.tests`.
 
-**Upgrade to 1.1.0**
+# Upgrade to 1.1.0
 
 * Compatible with SonarQube 6.7 LTS, 7.0, 7.1 and 7.2
 * Java Runtime Environment 8 is supported (Java 9 is not supported).
@@ -127,7 +175,7 @@ First follow the general [[Install the Plugin]] steps. On this page you will fin
 * Json compilation database support `sonar.cxx.jsonCompilationDatabase` is also experimental only
   * `sonar.cxx.scanOnlySpecifiedSources` is no more supported. There were conflicts with `sonar.sources` and `sonar.tests`.
 
-**Upgrade to 1.0.0**
+# Upgrade to 1.0.0
 
 * Compatible with SonarQube 6.7 LTS, 7.0 and 7.1
 * Java Runtime Environment 8 is supported (Java 9 is not support).
@@ -143,7 +191,7 @@ First follow the general [[Install the Plugin]] steps. On this page you will fin
 * Json compilation database support `sonar.cxx.jsonCompilationDatabase` is also experimental only
   * `sonar.cxx.scanOnlySpecifiedSources` is no more supported. There were conflicts with `sonar.sources` and `sonar.tests`.
 
-**Upgrade to 0.9.9**
+# Upgrade to 0.9.9
 
 * Compatible with SonarQube 6.7 LTS
 * Java Runtime Environment 8 is supported (Java 9 is not support).
@@ -164,7 +212,7 @@ First follow the general [[Install the Plugin]] steps. On this page you will fin
   * `sonar.cxx.cFilesPatterns` should be set in the C plugin configuration but not in the Cxx plugin configuration.
 * Json compilation database support `sonar.cxx.jsonCompilationDatabase` is also experimental only
 
-**Upgrade to 0.9.8**
+# Upgrade to 0.9.8
 
 * Compatible with SonarQube 5.6 LTS, 6.0, 6.1, 6.2, 6.3, 6.4, 6.5, 6.6, 6.7 LTS
 * Java Runtime Environment 8 is supported (Java 9 is not support).
@@ -184,7 +232,7 @@ First follow the general [[Install the Plugin]] steps. On this page you will fin
   * `sonar.cxx.cFilesPatterns` should be set in the C plugin configuration but not in the Cxx plugin configuration.
 * Json compilation database support `sonar.cxx.jsonCompilationDatabase` is also experimental only
 
-**Upgrade to 0.9.7**
+# Upgrade to 0.9.7
 
 * Compatible with SonarQube 5.6.x, 6.0, 6.1 and 6.2
 * Java Runtime Environment 8 is supported (Java 9 is not support).
@@ -199,14 +247,14 @@ First follow the general [[Install the Plugin]] steps. On this page you will fin
 * remove deprecated SQALE quality model; `sonar.cxx.other.sqales` is no more supported
 * support of new SonarQube quality model; update the [format of the rule files](https://github.com/SonarOpenCommunity/sonar-cxx/wiki/Extending-the-code-analysis#the-format-of-the-rules-file)
 
-**Upgrade to 0.9.6**
+# Upgrade to 0.9.6
 
 * Compatible with SonarQube 5.6.x
 * Java Runtime Environment 8 is supported (end of Java 7 support).
 * remove deprecated SQALE quality model; `sonar.cxx.other.sqales` is no more supported
 * support of new SonarQube quality model; update the [format of the rule files](https://github.com/SonarOpenCommunity/sonar-cxx/wiki/Extending-the-code-analysis#the-format-of-the-rules-file)
 
-**Upgrade to 0.9.5**
+# Upgrade to 0.9.5
 
 * Compatible with SonarQube 4.5.2+, 5.0.x, 5.1.x, 5.3.x, 5.4.x and 5.5.x
 * Java Runtime Environment 7 and 8 are supported. JRE 8 is recommended because of higher system performance.
@@ -214,23 +262,22 @@ First follow the general [[Install the Plugin]] steps. On this page you will fin
 * Improved calculation of metric COMPLEXITY_IN_CLASSES. Values for COMPLEXITY_IN_CLASSES can be different.
 * TooManyLinesOfCodeInFunctionCheck: improved LOC counting, Values can be different.
 
-**Upgrade to 0.9.4**
+# Upgrade to 0.9.4
 
 * Compatible with SonarQube 4.5.2+, 5.0.x and 5.1.x
 * Java Runtime Environment 7 and 8 are supported. JRE 8 is recommended because of higher system performance.
-* Default values for ```reportPath``` values has been removed to get meaningful error messages. In case you were using the defaults you have to explicit define them in the ```sonar-project.properties``` file now.
-* ```forceZeroCoverage```: Depends on which key (```sonar.cxx.coverage.reportPath```, ```sonar.cxx.coverage.itReportPath```, ```sonar.cxx.coverage.overallReportPath```) is defined in the ```sonar-project.properties``` file now. Defining ```forceZeroCoverage``` alone will no more work.
+* Default values for `reportPath` values has been removed to get meaningful error messages. In case you were using the defaults you have to explicit define them in the `sonar-project.properties` file now.
+* `forceZeroCoverage`: Depends on which key (`sonar.cxx.coverage.reportPath`, `sonar.cxx.coverage.itReportPath`, `sonar.cxx.coverage.overallReportPath`) is defined in the `sonar-project.properties` file now. Defining `forceZeroCoverage` alone will no more work.
 * It is now possible to define Sqale characteristics for external rules (other) but there are still no predefined values.
 
-
-**Upgrade to 0.9.3**
+# Upgrade to 0.9.3
 
 * Compatible with SonarQube 4.5.2+, 5.0.x and 5.1.x
 * Java Runtime Environment 7 and 8 are supported. JRE 8 is recommended because of higher system performance.
 * External rules (other) does not support Sqale characteristics.
 * Metric COMMENT_BLANK_LINES is deprecated and no more supported ([SONAR-3768](https://jira.codehaus.org/browse/SONAR-3768)).
-* Property ```sonar.cxx.coverage.forceZeroCoverage``` supports line, integration and overall coverage now. 
-* Since SonarQube 5.0, there is a built-in support for SCM information on source files. In case you don't want to use it set ```sonar.scm.disabled=true``` to your project configuration to disable [SCM support](http://docs.sonarqube.org/display/SONAR/SCM+support).
+* Property `sonar.cxx.coverage.forceZeroCoverage` supports line, integration and overall coverage now. 
+* Since SonarQube 5.0, there is a built-in support for SCM information on source files. In case you don't want to use it set `sonar.scm.disabled=true` to your project configuration to disable [SCM support](http://docs.sonarqube.org/display/SONAR/SCM+support).
 * Support of new syntax highlighter API ([SONAR-3893](https://jira.codehaus.org/browse/SONAR-3893)): Formatting of source code is different.
 * Cppcheck/inconclusive messages: there is [inconclusive] at the beginning of the message now.
 * C++ Community plugin rules visible under 'c++ SonarQube'. Some of the rules has changed rule keys. Especially template rules are not activated by default. Please check listed rules below if they have the same state in your profile as before:
@@ -250,20 +297,18 @@ First follow the general [[Install the Plugin]] steps. On this page you will fin
   * NoTabCharacter => TabCharacter
   * NotAllowedToDoTag => TodoTagPresence
 
-
-**Upgrade to 0.9.2**
+# Upgrade to 0.9.2
 
 * Compatible with SonarQube 4.5
-* Coverage: New property ```sonar.cxx.coverage.forceZeroCoverage``` set coverage for source files without coverage report to zero. For V0.9.1 compatibility set value to 'false'.
-* Unit Tests: New property ```sonar.cxx.xunit.provideDetails```. To get detailed unit test information set property to 'true'. This is also the V0.9.1 compatibility value. SonarQube does not support 'virtual files' anymore. In case your report files contain 'filename' tags they must match with 'physical files'.
+* Coverage: New property `sonar.cxx.coverage.forceZeroCoverage` set coverage for source files without coverage report to zero. For V0.9.1 compatibility set value to 'false'.
+* Unit Tests: New property `sonar.cxx.xunit.provideDetails`. To get detailed unit test information set property to 'true'. This is also the V0.9.1 compatibility value. SonarQube does not support 'virtual files' anymore. In case your report files contain 'filename' tags they must match with 'physical files'.
 
-
-**Upgrade to 0.9.1**
+# Upgrade to 0.9.1
 
 * Compatible with SonarQube 3.7 to 4.2.
-* Configuration setting ```sonar.cxx.cppncss.reportPath``` is no longer supported.
-* Rename configuration setting ```sonar.cxx.externalrules.reportPath``` to ```sonar.cxx.other.reportPath```
-* Rename configuration setting ```sonar.cxx.include_directories``` to ```sonar.cxx.includeDirectories```
-* Upgrade quality profiles: Backup the quality profile as XML. Search and replace in old quality profile ```<repositoryKey>cxxexternal</repositoryKey>``` with ```<repositoryKey>other</repositoryKey>```. Restore it after this replacement again.
-* Folder ```..\Sonar\sonar-x.y.z\extensions\rules``` is no longer supported. Add file content via settings in the web UI to ```sonar.cxx.other.rules``` in the C++ community backend settings instead.
+* Configuration setting `sonar.cxx.cppncss.reportPath` is no longer supported.
+* Rename configuration setting `sonar.cxx.externalrules.reportPath` to `sonar.cxx.other.reportPath`
+* Rename configuration setting `sonar.cxx.include_directories` to `sonar.cxx.includeDirectories`
+* Upgrade quality profiles: Backup the quality profile as XML. Search and replace in old quality profile `<repositoryKey>cxxexternal</repositoryKey>` with `<repositoryKey>other</repositoryKey>`. Restore it after this replacement again.
+* Folder `..\Sonar\sonar-x.y.z\extensions\rules` is no longer supported. Add file content via settings in the web UI to `sonar.cxx.other.rules` in the C++ community backend settings instead.
 * Lines of Code (LoC) are counted differentially compared to V0.2: Macro definitions are no more counted as LoC. Leads to changes in LoC and derived metrics.
