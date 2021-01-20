@@ -7,6 +7,8 @@
 
   > **Hint:** The _CXX plugin_ competes with the _SonarCFamily plugin_ and is therefore not supported by _SonarSource_ in the Marketplace.
 
+- Before upgrading an existing version, be sure to read [[Upgrade-the-Plugin]].
+
 - Download one of the [released](https://github.com/SonarOpenCommunity/sonar-cxx/releases) JAR packages and copy it into the `SONARQUBE_HOME/extensions/plugins` directory.    Details can be found under [Install a Plugin, Manual Installation](https://docs.sonarqube.org/latest/setup/install-plugin/).
    - `sonar-cxx-plugin-x.y.z.jar`: is the CXX plugin
 
