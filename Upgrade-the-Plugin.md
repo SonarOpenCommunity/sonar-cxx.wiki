@@ -4,6 +4,13 @@ First follow the general [[Install the Plugin]] steps. On this page you will fin
 
 The version 2.0 of the _cxx plugin_ is basically a completely new plugin. In version 2 the experiences from the previous versions have been considered and there were also numerous API and UI changes on the side of SonarQube that had to be taken into account.
 
+**Important: In order not to lose the existing `C++ (Community)` Quality Profiles:**
+1. Create a backup of your Quality Profile before installing the version 2.0 of the plugin.
+2. Replace `<language>c++</language>` with `<language>cxx</language>` in the backup file using a text editor.
+3. Install the _cxx plugin_ and restart the SonarQube server
+4. Restore the modified Quality Profile.
+
+**other hints:**
 * tested and released for **SonarQube 8.7 LTS** with **Java 11** (older versions are no more supported)
   - see also [[Compatibility Matrix]]
 * The _cxx plugin_ uses a **new language key**: `cxx`. The old language key `c++` caused problems with its special characters. This leads to the fact that source code and issues are generally considered as [New Code](https://docs.sonarqube.org/latest/project-administration/new-code-period/) after scanning with version 2 the first time.
@@ -14,7 +21,7 @@ The version 2.0 of the _cxx plugin_ is basically a completely new plugin. In ver
 * **The C plugin is no longer supported.** In the background, only one grammar was used so far and there was only a special treatment for the C++ keywords. The C++ keywords were replaced by a token with underscores (e.g. `class` => `__class__`). This can be easily modeled by yourself using a force-include and defines.
 * The report sensors of the _cxx plugin_ are able to read in C and C++ code. Code read in this way is displayed in SonarQube as the CXX programming language (language key=cxx). In addition, the CXX report sensors also support [SonarCFamily for C/C++](https://www.sonarsource.com/cpp/). Here C++ (language key=cpp) and C (language key=c) are supported. You have to decide which plugin you want to use for [[indexing the source code|Scan Source Code]]. In SonarQube, each file extension must be uniquely assigned to one programming language. When operating several C/C++ plugins in parallel, this must be taken into account during configuration ([[sonar.cxx.file.suffixes]]). Only <ins>one</ins> programming language sensor can read in a source file!
 * rules from external tools are deactivated in **CXX Default Quality Profile** `Sonar way`
-  * **[rules from external tools must be activated before usage|Manage-Quality-Profiles]**
+  * [rules from external tools must be activated before usage|Manage-Quality-Profiles]
 * In the _cxx plugin_, the **names of the configuration properties have been changed** to match the general naming conventions of SonarQube. The plugin checks if old configuration parameters are used and reports this in the LOG file during the scan:
   - `sonar.cxx.suffixes.headers` => use key `sonar.cxx.file.suffixes` instead.<br>
      For API detection use `sonar.cxx.api.file.suffixes`
