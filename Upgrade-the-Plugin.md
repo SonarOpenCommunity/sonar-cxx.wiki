@@ -1,7 +1,8 @@
 First follow the general [[Install the Plugin]] steps. On this page you will find special notes that must be taken into account when upgrading from a previous version:
 
 ***
-     Before you start, back up your SonarQube Database. Upgrade problems are rare, but you'll want the backup if anything does happen.
+                     Before you start, back up your SonarQube Database.
+          Upgrade problems are rare, but you'll want the backup if anything does happen.
 ***
 
 # Upgrade to 2.0.0 (draft)
