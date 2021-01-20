@@ -1,3 +1,8 @@
+***
+                     Before you start, back up your SonarQube Database.
+          Upgrade problems are rare, but you'll want the backup if anything does happen.
+***
+
 - Use the _cxx plugin_ [[Compatibility Matrix]] to select the correct plugin version for the _SonarQube_ version you are using. _SonarQube_ versions are based on different Java versions and also have different APIs and UIs.
 
   > **Hint:** The _CXX plugin_ competes with the _SonarCFamily plugin_ and is therefore not supported by _SonarSource_ in the Marketplace.
