@@ -8,14 +8,16 @@ Some links to common build environments and their Predefined Macros.
 Predefined macros of the _cxx plugin_:
 
 | Macro | Value | Comment |
-|--- | --- | --- | --- |
+|--- | --- | --- |
 | `__FILE__` | "file" | always the same dummy value |
 | `__LINE__` | 1  | always the same dummy value |
 | `__DATE__` | "??? ?? ????" | indicates 'date unknown' |
 | `__TIME__` | "??:??:??" | indicates 'time unknown' |
 | `__STDC__` | 1 | 1 means that this compiler conforms to ISO Standard C |
-| `__STDC_HOSTED__` | 1 | This macro is defined, with value 1, if the compiler’s target is a hosted environment. A hosted environment has the complete facilities of the standard C library available. |
+| `__STDC_HOSTED__` | 1 | This macro is defined, with value 1, if the compilerâ€™s target is a hosted environment. A hosted environment has the complete facilities of the standard C library available. |
 | `__cplusplus` | 201103L | language standard C++11 |
+
+<br>
 
 **Automatically extract macros from the build system**
 
