@@ -30,12 +30,14 @@ Searches for the file in implementation-defined manner. For the _cxx plugin_ thi
    2. In the directories of the currently opened include files, in the reverse order in which they were opened. The search begins in the directory of the parent include file and continues upward through the directories of any grandparent include files (Microsoft specific extension).
    3. Search the standard include directories as defined with `sonar.cxx.includeDirectories`.
 
-**Windows sample, with 'C:\MyProject\sonar-project.properties'**:
+**Windows sample with 'C:\MyProject\sonar-project.properties'**:
 ```ini
 sonar.cxx.includeDirectories=C:/3rdParty/include,MyInclude
 # directory 1: C:\3rdParty\include
 # directory 2: C:\MyProject\MyInclude
 ```
+
+<br>
 
 **Automatically extract include directories from the build system**
 
