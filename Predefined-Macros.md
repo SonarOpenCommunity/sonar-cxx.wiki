@@ -1,61 +1,23 @@
-> **This description is only valid for plugin version 1.x**
+The _cxx plugin_ already defines some macros to be functional. For most build environments, these predefined macros are not sufficient. Please check your build environment and project settings to see which additional macros you need to define with [[sonar.cxx.defines]].
 
-Predefined macros of C++ community plugin:
+Some links to common build environments and their Predefined Macros.
 
-<table>
+* [The Microsoft C/C++ compiler (MSVC) predefines preprocessor macros](https://docs.microsoft.com/en-us/cpp/preprocessor/predefined-macros)
+* [The GNU Compiler Collection predefined macros](https://gcc.gnu.org/onlinedocs/cpp/Predefined-Macros.html)
 
-<tr>
-<td>Macro</td>
-<td>Value</td>
-<td>Comment</td>
-</tr>
+Predefined macros of the _cxx plugin_:
 
-<tr>
-<td>__FILE__</td>
-<td>"file"</td>
-<td></td>
-</tr>
 
-<tr>
-<td>__LINE__</td>
-<td>1</td>
-<td></td>
-</tr>
+| Macro | Value | Comment |
+|--- | --- | --- | --- |
+| `__FILE__` | "file" | always the same dummy value |
+| `__LINE__` | 1  | always the same dummy value |
+| `__DATE__` | "??? ?? ????" | indicates 'date unknown' |
+| `__TIME__` | "??:??:??" | indicates 'time unknown' |
+| `__STDC__` | 1 | 1 means that this compiler conforms to ISO Standard C |
+| `__STDC_HOSTED__` | 1 | This macro is defined, with value 1, if the compiler’s target is a hosted environment. A hosted environment has the complete facilities of the standard C library available. |
+| `__cplusplus` | 201103L | language standard C++11 |
 
-<tr>
-<td>__DATE__</td>
-<td>"??? ?? ????"</td>
-<td>indicates 'date unknown'</td>
-</tr>
+**Automatically extract macros from the build system**
 
-<tr>
-<td>__TIME__</td>
-<td>"??:??:??"</td>
-<td>indicates 'time unknown'</td>
-</tr>
-
-<tr>
-<td>__STDC__</td>
-<td>1</td>
-<td></td>
-</tr>
-
-<tr>
-<td>__STDC_HOSTED__</td>
-<td>1</td>
-<td></td>
-</tr>
-
-<tr>
-<td>__cplusplus</td>
-<td>201103L</td>
-<td></td>
-</tr>
-
-</table>
-
-For most build environments these predefined macros are not sufficient. Please have a look to your build environment and project which additional macros you have to define.
-
-Link to common build environments:
-* [Visual Studio predefined macros](http://msdn.microsoft.com/en-us/library/b0084kay.aspx)
-* [GNU Common Predefined Macros](http://gcc.gnu.org/onlinedocs/cpp/Common-Predefined-Macros.html#Common-Predefined-Macros)
+The _cxx plugin_ can also automatically extract macros from [MSBuild](https://github.com/dotnet/msbuild) .LOG files or [JSON Compilation Databases](https://clang.llvm.org/docs/JSONCompilationDatabase.html). More information can be found at the respective parameter [[sonar.cxx.msbuild.reportPaths]] or [[sonar.cxx.jsonCompilationDatabase]].
