@@ -7,7 +7,6 @@ Some links to common build environments and their Predefined Macros.
 
 Predefined macros of the _cxx plugin_:
 
-
 | Macro | Value | Comment |
 |--- | --- | --- | --- |
 | `__FILE__` | "file" | always the same dummy value |
