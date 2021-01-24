@@ -23,6 +23,8 @@ cppcheck --xml-version=2 . 2> report.xml
 
 After the reports are created, the project [[can be scanned|Scan Source Code]] as usual. In addition, the sensor to be used for reading the report must be added to the configuration. The sensor-specific settings are documented in the section for the respective sensor.
 
+> **Hint:** The _cxx plugin_ has a built-in [XLS transformation](https://en.wikipedia.org/wiki/XSLT). This is especially handy when XML data needs to be converted before being read in with the plugin. See [[sonar.cxx.xslt]] for more information.
+
 **Sample:**
 ```ini
 # must be unique in a given SonarQube instance
@@ -34,6 +36,7 @@ sonar.cxx.file.suffixes=.h,.cpp
 # cppcheck sensor configuration
 sonar.cxx.cppcheck.reportPaths=report.xml
 ```
+
 <br>
 
 ![Scan Source Code](images/scan-report-files.png)
