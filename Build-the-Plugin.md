@@ -34,7 +34,7 @@ git clone git@github.com:SonarOpenCommunity/sonar-cxx.git
 # Build
 * Install JDK 11 or greater (e.g http://jdk.java.net/archive/).
 * Install Maven 3.6.x or greater (https://maven.apache.org/download.cgi).
-* Execute ```mvn clean install``` on command line in root folder of your local copy.
+* Execute `mvn clean install` on command line in root folder of your local copy.
 * For development you can use e.g. Eclipse or NetBeans (https://netbeans.org/).
 
 # Setup a local SonarQube instance
@@ -44,7 +44,7 @@ git clone git@github.com:SonarOpenCommunity/sonar-cxx.git
   * Set the parameter `wrapper.java.command` in the file `$SONARQUBE-HOME\conf\wrapper.conf` to the Java version to be used, e.g. `wrapper.java.command=C:\Program Files\Java\openjdk-11.0.2\bin\java.exe`.
 * Install a SonarScanner version, use **Any**: https://docs.sonarqube.org/latest/analysis/scan/sonarscanner/
   * Follow [SonarScanner](https://docs.sonarqube.org/latest/analysis/scan/sonarscanner/) guide
-  * Set the `JAVA_EXEC` environment varaible to the Java version to be used before you start the scanner.
+  * Set the `JAVA_EXEC` environment variable to the Java version to be used before you start the scanner.
 * For the _cxx plugin_, see [[Scan Source Code]] and [[Scan Report Files]] for more information.
 
 # Debug
