@@ -42,8 +42,6 @@ call "%ProgramFiles(x86)%\Microsoft Visual Studio\2019\Enterprise\VC\Auxiliary\B
 MSBuild.exe example.proj /t:rebuild /p:Configuration=Release;WarningLevel=3 /fileLogger /fileLoggerParameters:WarningsOnly;LogFile=example.log;Verbosity=detailed;Encoding=UTF-8
 ```
 
-<br>
-
 # Example of a report file
 
 If the tool was executed successfully, a report like the example below should be generated:
@@ -91,8 +89,6 @@ sonar.cxx.vc.reportPaths=*.log
 sonar.cxx.vc.encoding=UTF-8
 sonar.cxx.vc.regex=(.*>)?(?<file>.*)\\((?<line>\\d+),\\d+\):\\x20warning\\x20(?<id>C\\d+):\\x20(?<message>.*)
 ```
-
-<br>
 
 # Troubleshooting
 
