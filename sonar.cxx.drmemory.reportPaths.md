@@ -45,6 +45,7 @@ TODO
 
 # Troubleshooting
 
+* If no results are displayed after a successful scan, check [[Manage Quality Profiles]] first.
 * If scanning is failing, check items listed under [[Troubleshooting Configuration]].
 * If no issues are displayed for your source code in _SonarQube_, check the items listed under [[Troubleshooting Reports]].
 * In the case of incomplete scans, [[Detect and fix parsing errors]] gives advice on how to fix this.
