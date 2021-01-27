@@ -63,8 +63,9 @@ Logging verbosity is set to: Detailed.
 1. First check if the file extensions read in by the plugin are set ([[sonar.cxx.file.suffixes]]).
 2. The rules for which you want to generate issue must be activated in the _Quality Profile_ of your project. You can find instructions on how to do this under [[Manage Quality Profiles]].
 3. Set the analysis parameter `sonar.cxx.vc.reportPaths` in the configuration file `sonar-project.properties` of your project. The [[Report Paths]] link describes the configuration options.
-4. Normally the [[File Encoding ]] is UTF-8. Use the parameter [[sonar.cxx.vc.encoding]] to use another one.
-5. Execute the [SonarScanner](https://docs.sonarqube.org/latest/analysis/scan/sonarscanner/) to transfer the project with the report to the _SonarQube_ server.
+4. Normally the [[File Encoding]] is UTF-8. Use the parameter [[sonar.cxx.vc.encoding]] to use another one.
+5. Create a matching [[sonar.cxx.vc.regex]], some samples are below.
+6. Execute the [SonarScanner](https://docs.sonarqube.org/latest/analysis/scan/sonarscanner/) to transfer the project with the report to the _SonarQube_ server.
 
 Depending on the Visual Studio version and the compiler options, the format of the warnings differs slightly:
 
