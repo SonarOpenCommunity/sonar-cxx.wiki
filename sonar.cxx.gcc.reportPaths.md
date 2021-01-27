@@ -18,7 +18,7 @@ In order to run _GNU C++ Compiler_ and generate a fitting report, make sure:
 * add the `-fdiagnostics-show-option` option in your GCC build options (`CFLAGS`, `CPPFLAGS` or similar)
 * capture the warnings from your build into a file (e.g build.log) using shell redirections or similar)
 
-**Sample command lines:**
+**Sample command line:**
 
 ```shell
 g++ -fdiagnostics-show-option foo.c -Wall > build.log
