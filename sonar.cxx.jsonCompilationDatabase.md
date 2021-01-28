@@ -1,6 +1,6 @@
 # Overview
 
-The _cxx plugin_ supports reading the [JSON Compilation Database Format Specification] (http://clang.llvm.org/docs/JSONCompilationDatabase.html) to automatically extract the required macros ([[sonar.cxx.defines]]) and include directories ([[sonar.cxx.includeDirectories]]).
+The _cxx plugin_ supports reading the [JSON Compilation Database Format Specification](http://clang.llvm.org/docs/JSONCompilationDatabase.html) to automatically extract the required macros ([[sonar.cxx.defines]]) and include directories ([[sonar.cxx.includeDirectories]]).
 
 A compilation database is a JSON file, which consist of an array of “command objects”, where each command object specifies one way a translation unit is compiled in the project.
 
@@ -100,7 +100,7 @@ If the includes and macros come from multiple sources, they are processed in the
 4. [[Predefined Macros]]
 
 ```ini
-sonar.cxx.includeDirectoris=1,2,3 // searching files in paths from left to right
+sonar.cxx.includeDirectoris=1,2,3 // searching files in directories from left to right
 sonar.cxx.defines=1,2,3,4         // first macro definition found is used, search from left to right
 ```
 
