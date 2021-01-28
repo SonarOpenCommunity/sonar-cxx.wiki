@@ -2,9 +2,9 @@
 
 The _cxx plugin_ supports reading the [JSON Compilation Database Format Specification] (http://clang.llvm.org/docs/JSONCompilationDatabase.html) to automatically extract the required macros ([[sonar.cxx.defines]]) and include directories ([[sonar.cxx.includeDirectories]]).
 
-A compilation database is a JSON file, which consist of an array of ìcommand objectsî, where each command object specifies one way a translation unit is compiled in the project.
+A compilation database is a JSON file, which consist of an array of ‚Äúcommand objects‚Äù, where each command object specifies one way a translation unit is compiled in the project.
 
-Each command object contains the translation unitís main file, the working directory of the compile run and the actual compile command.
+Each command object contains the translation unit‚Äôs main file, the working directory of the compile run and the actual compile command.
 
 The _cxx plugin_ evaluates the following [directory](https://gcc.gnu.org/onlinedocs/gcc/Directory-Options.html) and [preprocessor](https://gcc.gnu.org/onlinedocs/gcc/Preprocessor-Options.html) command line parameters:
 
@@ -13,7 +13,7 @@ The _cxx plugin_ evaluates the following [directory](https://gcc.gnu.org/onlined
 | `-D` | defines a macro to be used by the preprocessor |
 | `-I` | Add the directory dir to the list of directories to be searched for header files during preprocessing. |
 | `-iquote` | Add the directory dir to the list of directories to be searched for header files during preprocessing. Directories specified with `-iquote` apply only to the quote form of the `#include` directive. The _cxx plugin_ handles it in the same way as `-I`. |
-| `-isystem` | Add the directory dir to the list of directories to be searched for header files during preprocessing. The _cxx plugin_ adds all `-system` dirs after the list of `-I` dirs. |
+| `-isystem` | Add the directory dir to the list of directories to be searched for header files during preprocessing. The _cxx plugin_ adds all `-isystem` dirs after the list of `-I` dirs. |
 | `-idirafter` | Add the directory dir to the list of directories to be searched for header files during preprocessing. The _cxx plugin_ adds all `-idirafter` dirs after the list of `-isystem` dirs. |
 
 # Supported versions
@@ -94,14 +94,14 @@ For global definitions the command object `__global__` is available. Here global
 
 If the includes and macros come from multiple sources, they are processed in the following order:
 
-A. Definitions assigned to a file.
-B. Global definitions.
-C. Definitions from `sonar-project.properties`.
-D. [[Predefined Macros]]
+1. Definitions assigned to a file.
+2. Global definitions.
+3. Definitions from `sonar-project.properties`.
+4. [[Predefined Macros]]
 
 ```ini
-sonar.cxx.includeDirectoris=A,B,C // searching files in paths from left to right
-sonar.cxx.defines=A,B,C,D         // first macro definition found is used, search from left to right
+sonar.cxx.includeDirectoris=1,2,3 // searching files in paths from left to right
+sonar.cxx.defines=1,2,3,4         // first macro definition found is used, search from left to right
 ```
 
 **Sample for sonar-project.properties:**
