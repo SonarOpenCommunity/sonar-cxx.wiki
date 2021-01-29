@@ -1,1 +1,26 @@
-TODO 
+For the _cxx plugin_ the error recovery mode can be defined.
+
+A distinction is made between the two principal methods:
+
+1. **strict:** Data is only transferred to SonarQube if all data is correct and error-free. This method is recommended when the focus is on reliable Quality Gates.
+2. **tolerant:** Data is transferred to SoarQube as quickly as possible, even if it is not necessarily complete and error-free. This method provides the developers with partial results as quickly as possible. Errors are ignored and the analysis is continued.
+
+The parameter `sonar.cxx.errorRecoveryEnabled` has impact on [[scanning the source files|Scan Source Code]] and [[reading report files|Scan Report Files]]:
+
+* `sonar.cxx.errorRecoveryEnabled= True` (**default, tolerant mode**)
+   - **erroneous reports**: analysis is continued in case of errors in a report file
+   - **source code parsing:** syntax errors within a declaration are skipped, analysis is continued with next declaration in source code file (see [[Error Recovery]])
+
+* `sonar.cxx.errorRecoveryEnabled= False` (**strict mode**)
+   - **erroneous reports**: an error in a report file stops the analysis
+   - **source code parsing:** the analysis of the source code file fails after a syntax error, the whole source code file is ignored
+
+# Configure plugin
+
+The configuration of the error recovery mode parameter is done with `sonar.cxx.errorRecoveryEnabled` in the configuration file `sonar-project.properties` or SonarQube UI.
+
+**Sample for sonar-project.properties:**
+
+```ini
+sonar.cxx.errorRecoveryEnabled=True
+```
