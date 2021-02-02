@@ -66,6 +66,8 @@ The version 2.0 of the _cxx plugin_ is basically a completely new plugin. In ver
   - `sonar.cxx.msbuild.charset` => use `sonar.cxx.msbuild.encoding` instead
   - `sonar.cxx.gcc.charset` => use `sonar.cxx.gcc.encoding` instead
   - `sonar.cxx.vc.charset` => use `sonar.cxx.vc.encoding` instead
+  - `sonar.cxx.cpd.ignoreLiterals` => use `sonar.cxx.metric.cpd.ignoreLiterals` instead
+  - `sonar.cxx.cpd.ignoreIdentifiers` => use `sonar.cxx.metric.cpd.ignoreIdentifiers` instead
 
 --- 
 <br>
