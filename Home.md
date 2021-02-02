@@ -17,6 +17,7 @@ This _Wiki_ is a knowledge base for the _cxx plugin_. The documents contain info
 
 # CXX plugin specific extensions
 * [[CXX Repositories]]
+* [[CXX Metrics]]
 
 # Developing the Plugin
 * [Contributing](https://github.com/SonarOpenCommunity/sonar-cxx/blob/master/CONTRIBUTING.md)
