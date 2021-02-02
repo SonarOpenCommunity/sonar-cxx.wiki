@@ -1,6 +1,6 @@
 To evaluate the software, SonarQube calculates [software metrics](https://en.wikipedia.org/wiki/Software_metric) and displays them under **Project > Measures**. The _cxx plugin_ supports besides the [SonarQube standard metrics](https://docs.sonarqube.org/latest/user-guide/metric-definitions/) further CXX specific metrics, which are listed under **Measures > CXX**.
 
-| CXX Metric | Description |
+| Measures > CXX | Description |
 | --- | --- |
 | Public API | Total number of publicly accessible Application Programming Interfaces (API). Files that are to be analyzed are defined via [[sonar.cxx.metric.api.file.suffixes]]. |
 | Public Documented API (%) | Percentage of documented publicly accessible Application Programming Interfaces (API).<br>`Percentage = (Public API -  Public Undocumented API) /  Public API` |
