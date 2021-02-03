@@ -7,7 +7,7 @@ The _cxx plugin_ provides an open interface to integrate any external tool into 
 
 The implementation always works in three steps:
 
-1. Definition of rules and register them with the SonarQube server via an XML file (see [[sonar.cxx.other.rules]].
+1. Definition of rules and register them with the SonarQube server via an XML file (see [[sonar.cxx.other.rules]]).
 2. Activate the rules in a [[Quality Profile|Scan Report Files]].
 3. Create XML reports with the external tool and [[transfer them to SonarQube|Scan-Source-Code]] via the [SonarScanner](https://docs.sonarqube.org/latest/analysis/scan/sonarscanner/).
 
@@ -54,22 +54,22 @@ If the tool and transformation was executed successfully, a report like the exam
 
 ```xml
 <report>
-<error file="C:\MyProject\sample.cpp" line="54" id="TOOL.0815" msg="This declaration is of the non standard type unsigned long long."/>
-<error file="C:\MyProject\sample.cpp" line="54" id="TOOL.0815" msg="This string literal might be more readable if expressed as a raw string literal."/>
+<error file="C:\MyProject\sample.cpp" line="42" id="TOOL.0815" msg="This declaration is of the non standard type unsigned long long."/>
+<error file="C:\MyProject\sample.cpp" line="67" id="TOOL.0819" msg="This string literal might be more readable if expressed as a raw string literal."/>
 </report>
 ```
 
 # Configure plugin
 
-1. Definition of rules and register them with the SonarQube server via an XML file (see [[sonar.cxx.other.rules]].
-2. First check if the file extensions read in by the plugin are set ([[sonar.cxx.file.suffixes]]).
+1. Definition of rules and register them with the SonarQube server via an XML file (see [[sonar.cxx.other.rules]]).
+2. Then check if the file extensions read in by the plugin are set ([[sonar.cxx.file.suffixes]]).
 3. The rules for which you want to generate issue must be activated in the _Quality Profile_ of your project. You can find instructions on how to do this under [[Manage Quality Profiles]].
 4. Set the analysis parameter `sonar.cxx.other.reportPaths` in the configuration file `sonar-project.properties` of your project. The [[Report Paths]] link describes the configuration options.
 5. Execute the [SonarScanner](https://docs.sonarqube.org/latest/analysis/scan/sonarscanner/) to transfer the project with the report to the _SonarQube_ server.
 
 **Sample for sonar-project.properties:**
 ```ini
-sonar.cxx.gcc.reportPaths=sample*.xml
+sonar.cxx.other.reportPaths=sample*.xml
 ```
 
 # Troubleshooting
