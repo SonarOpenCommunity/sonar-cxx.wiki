@@ -125,7 +125,7 @@ In the XML file, the rules must be defined as follows:
     <debtRemediationFunctionBaseOffset>10min</debtRemediationFunctionBaseOffset>
   </rule>
 
-  <!-- another rules... -->
+  <!-- more rules... -->
 </rules>
 ```
 
