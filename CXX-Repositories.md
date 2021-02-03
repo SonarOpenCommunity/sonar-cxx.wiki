@@ -9,7 +9,7 @@ In the SonarQube UI,
 | repository key | repository name | report configuration parameter | description |
 | --- | --- | --- | --- |
 | common-cxx | Common CXX | --- | Common SonarQube rules automatically available for all programming languages. |
-| cxx | SonarQube | --- | cxx plugin [[rules|CXX Rules]] |
+| cxx | SonarQube | --- | [[CXX Rules]] |
 | clangsa | Clang-SA | [[sonar.cxx.clangsa.reportPaths]] | Clang Static Analyzer support (https://clang-analyzer.llvm.org/) |
 | clangtidy | Clang-Tidy | [[sonar.cxx.clangtidy.reportPaths]] | Clang Tidy warnings support (http://clang.llvm.org/extra/clang-tidy/) |
 | compiler-gcc | Compiler-GCC | [[sonar.cxx.gcc.reportPaths]] | GCC/G++ warnings support (https://gcc.gnu.org/) |
