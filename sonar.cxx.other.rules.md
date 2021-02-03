@@ -115,7 +115,7 @@ In the XML file, the rules must be defined as follows:
 ```XML
 <rules>
   <rule>
-    <key>S1442</key>
+    <key>TOOL.S1442</key>
     <name>"alert(...)" should not be used</name>
     <description>alert(...) can be useful for debugging during development, but ...</description>
     <tag>cwe</tag>
