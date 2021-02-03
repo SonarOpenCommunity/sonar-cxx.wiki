@@ -24,7 +24,10 @@ In the XML file, the rules must be defined as follows:
 ```XML
 <rules>
   <rule>
-    <!-- Required key. Max length is 200 characters. -->
+    <!-- Required key. Max length is 200 characters.
+    The rule key must be unique across all rules defined under 'other'!
+    If several tools are integrated via 'other', a tool-specific prefix is recommended.
+    -->
     <key>the-rule-key</key>
 
     <!-- Required name. Max length is 200 characters. -->
@@ -107,7 +110,8 @@ In the XML file, the rules must be defined as follows:
 </rules>
 ```
 
-**Example:**
+# Example of a report file
+
 ```XML
 <rules>
   <rule>
