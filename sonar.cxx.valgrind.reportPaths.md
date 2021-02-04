@@ -22,7 +22,7 @@ In order to run Valgrind/Memcheck and generate a fitting report, make sure:
 Tell Valgrind to generate XML output. The 'tool' option is not necessary as 'memcheck' is the default option. Make sure that the binaries contain debug information. The actual call should look something like this:
 
 ```shell
-valgrind --xml=yes --xml-file=report.xml <program> <arguments>
+valgrind --xml=yes --xml-file=valgrind.xml <program> <arguments>
 ```
 
 # Example of a report file
