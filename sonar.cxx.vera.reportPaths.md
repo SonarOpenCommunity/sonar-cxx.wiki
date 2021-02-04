@@ -18,7 +18,7 @@ In order to run Vera++ and generate a fitting report, make sure:
 
 **Sample command lines:**
 
-Newer versions of Vera++ support the `--c /-checkstyle-report` command line option to create a Checkstyle XML report:
+Newer versions of Vera++ support the `-c / --checkstyle-report` command line option to create a Checkstyle XML report:
 
 ```shell
 vera++ -s -c vera.xml main.cxx
