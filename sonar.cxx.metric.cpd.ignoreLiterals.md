@@ -1,4 +1,4 @@
-The configuration parameter `sonar.cxx.metric.cpd.ignoreLiterals` is used to configure the metrics `Duplications` (Copy Paste Detection). The configuration can be done in the file `sonar-project.properties` or in the SonarQube UI under **Administartion > Configuration > CXX**.
+The configuration parameter `sonar.cxx.metric.cpd.ignoreLiterals` is used to configure the [metrics](https://docs.sonarqube.org/latest/user-guide/metric-definitions/) `Duplications` (Copy Paste Detection). The configuration can be done in the file `sonar-project.properties` or in the SonarQube UI under **Administartion > Configuration > CXX**.
 
 `sonar.cxx.metric.cpd.ignoreLiterals=True` ignores literal (numbers, characters and strings) value differences when evaluating a duplicate block. This means that e.g. foo=42; and foo=43; will be seen as equivalent.
 
