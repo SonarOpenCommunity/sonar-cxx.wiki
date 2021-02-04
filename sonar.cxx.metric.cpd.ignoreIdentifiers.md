@@ -1,4 +1,4 @@
-The configuration parameter `sonar.cxx.metric.cpd.ignoreIdentifiers` is used to configure the metrics `Duplications` (Copy Paste Detection). The configuration can be done in the file `sonar-project.properties` or in the SonarQube UI under **Administartion > Configuration > CXX**.
+The configuration parameter `sonar.cxx.metric.cpd.ignoreIdentifiers` is used to configure the [metrics](https://docs.sonarqube.org/latest/user-guide/metric-definitions/) `Duplications` (Copy Paste Detection). The configuration can be done in the file `sonar-project.properties` or in the SonarQube UI under **Administartion > Configuration > CXX**.
 
 `sonar.cxx.metric.cpd.ignoreIdentifiers=True` ignores identifier value differences when evaluating a duplicate block e.g. variable names, methods names, and so forth.
 
