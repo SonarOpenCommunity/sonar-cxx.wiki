@@ -54,10 +54,12 @@ Error #733: LEAK 7300 direct bytes 0x028365b8-0x0283823c + 48336 indirect bytes
 1. First check if the file extensions read in by the plugin are set ([[sonar.cxx.file.suffixes]]).
 2. The rules for which you want to generate issue must be activated in the _Quality Profile_ of your project. You can find instructions on how to do this under [[Manage Quality Profiles]].
 3. Set the analysis parameter `sonar.cxx.drmemory.reportPaths` in the configuration file `sonar-project.properties` of your project. The [[Report Paths]] link describes the configuration options.
-4. Execute the [SonarScanner](https://docs.sonarqube.org/latest/analysis/scan/sonarscanner/) to transfer the project with the report to the _SonarQube_ server.
+4. Normally the [[File Encoding]] is UTF-8. Use the parameter [[sonar.cxx.drmemory.encoding]] to use another one.
+5. Execute the [SonarScanner](https://docs.sonarqube.org/latest/analysis/scan/sonarscanner/) to transfer the project with the report to the _SonarQube_ server.
 
 **Sample for sonar-project.properties:**
 ```ini
+sonar.cxx.drmemory.encoding=UTF-8
 sonar.cxx.drmemory.reportPaths=c:/logs/**/results.txt
 ```
 
