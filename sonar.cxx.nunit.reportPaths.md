@@ -11,7 +11,7 @@ Meanwhile, NUnit support is part of SonarQube. If possible [sonar.cs.nunit.repor
 # Supported versions
 
 * Link to the tool page: https://nunit.org/
-* The sensor supports rules from NUnit with version 2.
+* The sensor supports NUnit with version 2.
 
 # Create report
 
