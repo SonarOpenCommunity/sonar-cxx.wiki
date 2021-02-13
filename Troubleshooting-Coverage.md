@@ -47,3 +47,8 @@ When multiple sources provide divergent coverage data, they are aggregated. Sinc
   - Line hits are cumulated.
   - The maximum value for the condition coverage is used. Examples: 2/4 + 2/4 = 2/4, 2/4 + 3/4 = 3/4
 
+**Release versus Debug build**
+
+In release build, your code can be optimized aggressively. You can have strange behaviors when debugging a release build. Same kinds of issues occur with code coverage. If you need to use a release build, you may expect some inaccuracies.
+
+> **Hint:** Coverage Tools should always be be used with a debug build!
