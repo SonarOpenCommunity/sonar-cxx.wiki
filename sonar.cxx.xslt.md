@@ -4,7 +4,7 @@ The _cxx plugin_ has a built-in [XLS transformation](https://en.wikipedia.org/wi
 
 # Configure plugin
 
-The XSLT processor takes one or more XML source documents (`.inputs`), plus one XSLT stylesheet (`.stylesheet`), and processes them to produce one or mpre output documents (`.outputs`). The original document is not changed; rather, a new document is created based on the content of an existing one.
+The XSLT processor takes one or more XML source documents (`.inputs`), plus one XSLT stylesheet (`.stylesheet`), and processes them to produce one or more output documents (`.outputs`). The original document is not changed; rather, a new document is created based on the content of an existing one.
 
 | parameter| description |
 | --- | --- |
