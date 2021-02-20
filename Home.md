@@ -10,16 +10,24 @@ This _Wiki_ is a knowledge base for the _cxx plugin_. The documents contain info
 
 # Getting Started
 * [[Scan Source Code]]
-  * [[Detect and fix parsing errors]]
 * [[Scan Report Files]]
-  * [[Troubleshooting Reports]]
-  * [[Troubleshooting Coverage]]  
-* [[Troubleshooting Configuration]]
 
 # CXX plugin specific extensions
 * [[CXX Repositories]]
-* [[CXX Metrics]]
 * [[CXX Rules]]
+* [[CXX Metrics]]
+
+# CXX Custom Rules
+* [[CXX Custom Regex Rules]]
+* [[CXX-Custom XPath Rules]]
+* [[CXX Template Rules for Custom Rules|CXX Custom Template Rules]]
+* writing a Java plugin: [[CXX Custom Rules]]
+
+# Troubleshooting
+* [[Troubleshooting Configuration]]
+* [[Troubleshooting Reports]]
+* [[Troubleshooting Coverage]]  
+* [[Detect and fix parsing errors]]
 
 # Developing the Plugin
 * [Contributing](https://github.com/SonarOpenCommunity/sonar-cxx/blob/master/CONTRIBUTING.md)
@@ -27,5 +35,3 @@ This _Wiki_ is a knowledge base for the _cxx plugin_. The documents contain info
 * [[Design Guidelines]]
 * [[Integration Test Suite]]
 * [[Release Procedure]]
-
-TODO
