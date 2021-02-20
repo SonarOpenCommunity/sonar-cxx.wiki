@@ -19,7 +19,7 @@ This _Wiki_ is a knowledge base for the _cxx plugin_. The documents contain info
 
 # CXX Custom Rules
 * [[CXX Custom Regex Rules]]
-* [[CXX-Custom XPath Rules]]
+* [[CXX Custom XPath Rules]]
 * [[CXX Template Rules for Custom Rules|CXX Custom Template Rules]]
 * writing a Java plugin: [[CXX Custom Rules]]
 
