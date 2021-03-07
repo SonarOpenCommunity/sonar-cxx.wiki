@@ -46,7 +46,7 @@ For easier access, you can add `$install_directory/bin` to the path environment 
 
 **Test with the demo project**
 
-In the directory [samples](https://github.com/SonarOpenCommunity/sonar-cxx/tree/master/sonar-cxx-plugin/src/samples) you will find an sample project that can be used for initial tests. Copy the data into a local directory and run the following command from the project base directory to launch analysis and pass your [authentication token](https://docs.sonarqube.org/latest/user-guide/user-token/):
+In the directory [samples](https://github.com/SonarOpenCommunity/sonar-cxx/tree/master/integration-tests/testdata/hello_world) you will find an sample project that can be used for initial tests. Copy the data into a local directory and run the following command from the project base directory to launch analysis and pass your [authentication token](https://docs.sonarqube.org/latest/user-guide/user-token/):
 
 ```bash
 sonar-scanner -Dsonar.login=myAuthenticationToken
