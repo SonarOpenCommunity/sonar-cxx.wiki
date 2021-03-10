@@ -107,7 +107,7 @@ struct point p = { .y = yvalue, .x = xvalue };
 
 **Microsoft Visual Studio Inline Assembler support**
 
-Visual Studio uses a proprietary __asm keyword which is not standard conform.
+_Visual Studio_ uses a proprietary __asm keyword which is not standard conform.
 Use a preprocessor macro to replace __asm with asm.
 
 Syntax:

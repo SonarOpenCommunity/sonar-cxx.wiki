@@ -68,7 +68,7 @@ After a successful Infer run, a directory is created to store the results of the
 1. First check if the file extensions read in by the _cxx plugin_ are set ([[sonar.cxx.file.suffixes]]).
 2. The rules for which you want to generate issue must be activated in the _Quality Profile_ of your project. You can find instructions on how to do this under [[Manage Quality Profiles]].
 3. Set the analysis parameter `sonar.cxx.infer.reportPaths` in the configuration file `sonar-project.properties` of your project. The [[Report Paths]] link describes the configuration options.
-4. Execute the [SonarScanner](https://docs.sonarqube.org/latest/analysis/scan/sonarscanner/) to transfer the project with the report to the _SonarQube_ server.
+4. Execute the [SonarScanner](https://docs.sonarqube.org/latest/analysis/scan/sonarscanner/) to transfer the project with the report to the _SonarQube Server_.
 
 **Sample for sonar-project.properties:**
 ```ini

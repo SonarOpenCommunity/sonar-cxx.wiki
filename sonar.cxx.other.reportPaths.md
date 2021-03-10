@@ -1,13 +1,13 @@
 # Overview
 
-The _cxx plugin_ provides an open interface to integrate any external tool into SonarQube. In principle, the sensor works similar to the [Generic Issue Import Format](https://docs.sonarqube.org/latest/analysis/generic-issue/), but bypasses its limitations:
+The _cxx plugin_ provides an open interface to integrate any external tool into _SonarQube_. In principle, the sensor works similar to the [Generic Issue Import Format](https://docs.sonarqube.org/latest/analysis/generic-issue/), but bypasses its limitations:
 
-* You can manage the rules within SonarQube; for instance, you can mark them False Positive.
-* You can manage the activation of the rules that raise these issues within SonarQube. Rules are visible on the Rules page or reflected in [Quality Profiles](https://docs.sonarqube.org/latest/instance-administration/quality-profiles/).
+* You can manage the rules within _SonarQube_; for instance, you can mark them False Positive.
+* You can manage the activation of the rules that raise these issues within _SonarQube_. Rules are visible on the Rules page or reflected in [Quality Profiles](https://docs.sonarqube.org/latest/instance-administration/quality-profiles/).
 
 The implementation always works in three steps:
 
-1. Definition of rules and register them with the SonarQube server via an XML file (see [[sonar.cxx.other.rules]]).
+1. Definition of rules and register them with the _SonarQube Server_ via an XML file (see [[sonar.cxx.other.rules]]).
 2. Activate the rules in a [[Quality Profile|Scan Report Files]].
 3. Create XML reports with the external tool and [[transfer them to SonarQube|Scan-Source-Code]] via the [SonarScanner](https://docs.sonarqube.org/latest/analysis/scan/sonarscanner/).
 
@@ -61,11 +61,11 @@ If the tool and transformation was executed successfully, a report like the exam
 
 # Configure _cxx plugin_
 
-1. Definition of rules and register them with the SonarQube server via an XML file (see [[sonar.cxx.other.rules]]).
+1. Definition of rules and register them with the _SonarQube Server_ via an XML file (see [[sonar.cxx.other.rules]]).
 2. Then check if the file extensions read in by the _cxx plugin_ are set ([[sonar.cxx.file.suffixes]]).
 3. The rules for which you want to generate issue must be activated in the _Quality Profile_ of your project. You can find instructions on how to do this under [[Manage Quality Profiles]].
 4. Set the analysis parameter `sonar.cxx.other.reportPaths` in the configuration file `sonar-project.properties` of your project. The [[Report Paths]] link describes the configuration options.
-5. Execute the [SonarScanner](https://docs.sonarqube.org/latest/analysis/scan/sonarscanner/) to transfer the project with the report to the _SonarQube_ server.
+5. Execute the [SonarScanner](https://docs.sonarqube.org/latest/analysis/scan/sonarscanner/) to transfer the project with the report to the _SonarQube Server_.
 
 **Sample for sonar-project.properties:**
 ```ini

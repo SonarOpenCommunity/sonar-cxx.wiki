@@ -4,7 +4,7 @@ This is a [SonarQube](http://www.sonarqube.org/) plugin, which adds support for 
 
 - A full stack of components (preprocessor, lexer and parser) needed to parse, create a model and analyse your sources.
 - A parse error recovery, which allows the _cxx plugin_ to skip only those units of code which could not be parsed successfully (experimental).
-- A nearly complete support of the standards C++03 and C++11, support for a few GNU and Microsoft extensions.
+- A nearly complete support of the standards C++03 and C++11, support for a few _GNU_ and _Microsoft_ extensions.
 - Support for the [multi-language feature](http://www.sonarqube.org/at-long-last-sonarqube-is-a-true-polyglot/) found in SonarQube >= 4.2
 - Calculation of various size metrics (Number of lines/statements/classes/methods, LOC etc.)
 - Feeding of code analysis results for virtually any analyzer, including but not limited to:
@@ -21,8 +21,8 @@ This is a [SonarQube](http://www.sonarqube.org/) plugin, which adds support for 
   - Overall branch coverage (line and branch)
 - Unit test execution metrics
 - Recognition of code duplication
-- Highlighting mode for C++ in SonarQube UI
-- Force include of header files (sonar.cxx.forceIncludes), similar to GCC --include, Visual Studio /FI or cppcheck --include
+- Highlighting mode for C++ in _SonarQube UI_
+- Force include of header files (sonar.cxx.forceIncludes), similar to _GCC_ --include, _Visual Studio_ /FI or cppcheck --include
 - Calculation of the public documented API metrics
 - Calculation of package cycles and package tangle index
 
@@ -35,8 +35,8 @@ the amount of metrics collected:
 - Various external code analyzers:
   - [Cppcheck](http://cppcheck.sourceforge.net/): detects a wide range of problems ranging from performance issues and resource leakage to undefined behaviour. Binary packets are available on/for various platforms. Using the latest release pays off in general; compile from source if in doubt.
   - [RATS](https://code.google.com/p/rough-auditing-tool-for-security/): detects (potential) security problems in code, sensible for code bases with increased security requirements. Use binary packages or compile from source.
-  - [Vera++](http://www.inspirel.com/vera/): focuses on code style issues. There's a binary package for Windows, users of other platforms are likely to compile themselves.
-  - [Valgrind](http://valgrind.org/): Detects various memory management problems at runtime. Basically Linux only; just use the packages from your distribution.
+  - [Vera++](http://www.inspirel.com/vera/): focuses on code style issues. There's a binary package for _Microsoft Windows_, users of other platforms are likely to compile themselves.
+  - [Valgrind](http://valgrind.org/): Detects various memory management problems at runtime. Basically _Linux_ only; just use the packages from your distribution.
   - [Pc-Lint](http://www.gimpel.com/html/pcl.htm). Static analyzer from Gimpel Software
 - [gcov](http://gcc.gnu.org/onlinedocs/gcc/Gcov.html), [gcovr](http://gcovr.com/), [kcov](https://github.com/SimonKagstrom/kcov) and [Bullseye](http://www.bullseye.com/) for coverage determination.   
 

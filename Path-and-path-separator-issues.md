@@ -1,6 +1,6 @@
 > **This description is only valid for _cxx plugin_ version 1.x**
 
-Setting up the _cxx plugin_ and the build chain the most common issues are path issues at the beginning. Using different build chains, differences on the operating systems and the different SonarQube project types are making the things not easier. On this page you find some hints to get your system up and running.
+Setting up the _cxx plugin_ and the build chain the most common issues are path issues at the beginning. Using different build chains, differences on the operating systems and the different _SonarQube_ project types are making the things not easier. On this page you find some hints to get your system up and running.
 
 **General configuration file hints (simple project, single language)**
 
@@ -27,18 +27,18 @@ sonar.cxx.cppcheck.reportPath=build/cppcheck-report.xml
 **General report file hints (simple project, single language)**
 
 * Report files are XML output files from your tools (e.g. XML output from Cppcheck).
-* For all report files use the native path separator of your operating system for path items. This is backslash (\\) on Microsoft Windows and slash (/) on Linux.
-* Prefer using absolute paths in report files this makes troubleshooting much easier.<br>*Hint: Relative paths in report files are always relative to root folder (see also Multi-language and Multi-module projects below). Start relative paths always with ```.\```on Windows or ```./``` on Linux.*
-* Depending on the operating system and SonarQube database settings paths can be case-sensitive (also on case-insensitive operating systems).
+* For all report files use the native path separator of your operating system for path items. This is backslash (\\) on _Microsoft Windows_ and slash (/) on _Linux_.
+* Prefer using absolute paths in report files this makes troubleshooting much easier.<br>*Hint: Relative paths in report files are always relative to root folder (see also Multi-language and Multi-module projects below). Start relative paths always with ```.\```on _Microsoft Windows_ or ```./``` on _Linux_.*
+* Depending on the operating system and _SonarQube Database_ settings paths can be case-sensitive (also on case-insensitive operating systems).
 
-Cppcheck example on Microsoft Windows with absolute path:
+Cppcheck example on _Microsoft Windows_ with absolute path:
 ```XML
 <?xml version="1.0" encoding="UTF-8"?>
 <results>
     <error file="C:\root\src\example.cpp" ... />
 </results>
 ```
-Cppcheck example on Microsoft Windows with relative path:
+Cppcheck example on _Microsoft Windows_ with relative path:
 ```XML
 <?xml version="1.0" encoding="UTF-8"?>
 <results>
@@ -46,11 +46,11 @@ Cppcheck example on Microsoft Windows with relative path:
 </results>
 ```
 
-**Multi-language Projects (SonarQube 4.2 and later)**
+**Multi-language Projects (_SonarQube 4.2_ and later)**
 
-Since SonarQube 4.2, it is possible to run an analysis on a multi-language project. To do so, the ```sonar.language``` property just has to be removed. Conversely, if for some reason you want to perform a single language-only analysis, make sure sonar.language is specified.
+Since _SonarQube 4.2_, it is possible to run an analysis on a multi-language project. To do so, the ```sonar.language``` property just has to be removed. Conversely, if for some reason you want to perform a single language-only analysis, make sure sonar.language is specified.
 
-SonarQube is using the file extension to define which plugin to use (for this plugin ```sonar.cxx.suffixes.sources```). All other rules are equal to single language projects.
+_SonarQube_ is using the file extension to define which plugin to use (for this plugin ```sonar.cxx.suffixes.sources```). All other rules are equal to single language projects.
 
 For more hints see [Analyzing with SonarQube Runner](http://docs.codehaus.org/display/SONAR/Analyzing+with+SonarQube+Runner)
 
@@ -58,8 +58,8 @@ For more hints see [Analyzing with SonarQube Runner](http://docs.codehaus.org/di
 
 ```
 Over the last versions there were a lot of changes and fixes
-for multi-module projects. We recommend to use SonarQube 4.5.1 and
-_cxx plugin_ 0.9.2 or later.
+for multi-module projects. We recommend to use _SonarQube 4.5.1_ and
+_cxx plugin 0.9.2_ or later.
 ```
 
 A multi-module project consists of different sub-projects (modules) which can be defined by defining
@@ -107,8 +107,8 @@ From version 0.9.3 all reports are looked from the project root, instead of the 
 
 For more hints see [Analyzing with SonarQube Runner](http://docs.codehaus.org/display/SONAR/Analyzing+with+SonarQube+Runner)
 
-**sonar-runner advanced usage (SonarQube Runner 2.4 and later)**
+**sonar-runner advanced usage (_SonarQube Runner 2.4_ and later)**
 
-The root folder of the project to analyze can be set through the sonar.projectBaseDir property since SonarQube Runner 2.4 (was previously project.home). This folder must contain a sonar-project.properties file if the mandatory properties (like sonar.projectKey) are not specified on the command line.
+The root folder of the project to analyze can be set through the sonar.projectBaseDir property since _SonarQube Runner 2.4_ (was previously project.home). This folder must contain a sonar-project.properties file if the mandatory properties (like sonar.projectKey) are not specified on the command line.
 
 For more hints see [Analyzing with SonarQube Runner](http://docs.codehaus.org/display/SONAR/Analyzing+with+SonarQube+Runner)

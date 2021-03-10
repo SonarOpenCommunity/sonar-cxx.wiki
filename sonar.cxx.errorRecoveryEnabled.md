@@ -4,8 +4,8 @@ A distinction is made between the two principal methods:
 
 | mode | description |
 | --- | --- |
-| strict | Data is only transferred to SonarQube if all data is correct and error-free. This method is recommended when the focus is on reliable Quality Gates. |
-| tolerant (default) | Data is transferred to SonarQube as quickly as possible, even if it is not necessarily complete and error-free. This method provides the developers with partial results as quickly as possible. Errors are ignored and the analysis is continued. |
+| strict | Data is only transferred to _SonarQube_ if all data is correct and error-free. This method is recommended when the focus is on reliable Quality Gates. |
+| tolerant (default) | Data is transferred to _SonarQube_ as quickly as possible, even if it is not necessarily complete and error-free. This method provides the developers with partial results as quickly as possible. Errors are ignored and the analysis is continued. |
 
 The parameter `sonar.cxx.errorRecoveryEnabled` has impact on [[scanning the source files|Scan Source Code]] and [[reading report files|Scan Report Files]]:
 
@@ -19,7 +19,7 @@ The parameter `sonar.cxx.errorRecoveryEnabled` has impact on [[scanning the sour
 
 # Configure _cxx plugin_
 
-The configuration of the error recovery mode parameter is done with `sonar.cxx.errorRecoveryEnabled` in the configuration file `sonar-project.properties` or SonarQube UI.
+The configuration of the error recovery mode parameter is done with `sonar.cxx.errorRecoveryEnabled` in the configuration file `sonar-project.properties` or _SonarQube UI_.
 
 **Sample for sonar-project.properties:**
 

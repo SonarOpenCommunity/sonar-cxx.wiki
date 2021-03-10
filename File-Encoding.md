@@ -14,7 +14,7 @@ To read in files the encoding is defined as follows:
   - For files without BOM it tries to read the encoding from the **properties** (e.g. `sonar.cxx.clangtidy.charset=UTF8`).
   - If no property is defined, **UTF-8** is used as default.
 
-The list of available encodings depends on your JVM. Every implementation of the Java platform is required to support the following standard charsets:
+The list of available encodings depends on your _JVM_. Every implementation of the _Java_ platform is required to support the following standard charsets:
 
 | Charset | Description |
 |---------|-------------|

@@ -26,13 +26,13 @@ covmerge -c ITCoverage.cov UTCoverage.cov -f ALLCOVERAGE.cov
 ### Microsofts Code Coverage
 
 ***Prerequisites***
-* Visual Studio Premium or Visual Studio Ultimate 2010, 2012 or 2013
+* _Visual Studio Premium_ or _Visual Studio Ultimate_ 2010, 2012 or 2013
 * MSDN: [Using Code Coverage to Determine How Much Code is being Tested](http://msdn.microsoft.com/de-de/library/dd537628.aspx)
-* With Visual Studio 2012 the file CodeCoverage.exe is normally located in 'C:\Program Files (x86)\Microsoft Visual Studio 11.0\Team Tools\Dynamic Code Coverage Tools'.
-* With Visual Studio 2013 the file CodeCoverage.exe is normally located in 'C:\Program Files (x86)\Microsoft Visual Studio 12.0\Team Tools\Dynamic Code Coverage Tools'.
+* With _Visual Studio 2012_ the file CodeCoverage.exe is normally located in 'C:\Program Files (x86)\Microsoft Visual Studio 11.0\Team Tools\Dynamic Code Coverage Tools'.
+* With _Visual Studio 2013_ the file CodeCoverage.exe is normally located in 'C:\Program Files (x86)\Microsoft Visual Studio 12.0\Team Tools\Dynamic Code Coverage Tools'.
 * The *CodeCoverage.exe* runs as master of the unit test runner.
 
-Creating the coverage report for SonarQube is a two step process:
+Creating the coverage report for _SonarQube_ is a two step process:
 
 ***(1) Generate a coverage file with:***
 ```
@@ -54,7 +54,7 @@ CodeCoverage.exe analyze /output:result.xml out1.coverage out2.coverage
 
 ***(3) Read coverage file with SonarQube***
 
-Define the location of your coverage file in the SonarQube configuration file (sonar.cxx.coverage.reportPath) and start the sonar runner to read it.
+Define the location of your coverage file in the _SonarQube_ configuration file (sonar.cxx.coverage.reportPath) and start the sonar runner to read it.
 
 **Hints:**
 * Problems are mostly path problems. Ensure that the source files defined in your report file exist on the machine you are running the sonar runner. Paths in report file could be absolute or relative to configuration file (.\\...).

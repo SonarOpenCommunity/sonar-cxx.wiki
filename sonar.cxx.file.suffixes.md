@@ -2,7 +2,7 @@ The analsis parameter defines a list of suffixes of CXX files to analyze.
 
 The reading in of source files (indexing) is a prerequisite for the subsequent [[reading in and visualisation of reports of external tools|Scan Report Files]]. The programming language sensor is often also called squid sensor.
 
-In SonarQube, each file extension must be uniquely assigned to one programming language. When operating several C/C++ plugins in parallel, this must be taken into account during configuration. To avoid problems on a server with multiple C++ plugins, **the CXX programming language sensor is disabled by default**. 
+In _SonarQube_, each file extension must be uniquely assigned to one programming language. When operating several C/C++ plugins in parallel, this must be taken into account during configuration. To avoid problems on a _SonarQube Server_ with multiple C++ plugins, **the CXX programming language sensor is disabled by default**. 
 
 `sonar-project.properties` sample:
 ```ini

@@ -17,7 +17,7 @@ Setup line endings preferences:
 git config --global core.autocrlf input
 git config --global core.safecrlf true
 
-# For Windows users
+# For _Microsoft Windows_ users
 git config --global core.autocrlf true
 git config --global core.safecrlf true
 ```
@@ -26,7 +26,7 @@ Get sources by executing:
 git clone https://github.com/SonarOpenCommunity/sonar-cxx.git
 ```
 
-Committers must configure their SSH key (see GitHub documentation for Windows and Mac) and clone repository:
+Committers must configure their SSH key (see GitHub documentation for _Microsoft Windows_ and _Mac_) and clone repository:
 ```
 git clone git@github.com:SonarOpenCommunity/sonar-cxx.git
 ```
@@ -35,19 +35,19 @@ git clone git@github.com:SonarOpenCommunity/sonar-cxx.git
 * Install JDK 11 or greater (e.g http://jdk.java.net/archive/).
 * Install Maven 3.6.x or greater (https://maven.apache.org/download.cgi).
 * Execute `mvn clean install` on command line in root folder of your local copy.
-* For development you can use e.g. Eclipse (https://www.eclipse.org/) or NetBeans (https://netbeans.org/).
+* For development you can use e.g. _Eclipse_ (https://www.eclipse.org/) or NetBeans (https://netbeans.org/).
 
-# Setup a local SonarQube instance
+# Setup a local _SonarQube_ instance
 * Install JDK 11 or greater (e.g http://jdk.java.net/archive/).
-* Install a SonarQube version: https://www.sonarqube.org/downloads/
-  * Follow [Try Out SonarQube](https://docs.sonarqube.org/latest/setup/get-started-2-minutes/) guide
-  * Set the parameter `wrapper.java.command` in the file `$SONARQUBE-HOME\conf\wrapper.conf` to the Java version to be used, e.g. `wrapper.java.command=C:\Program Files\Java\openjdk-11.0.2\bin\java.exe`.
+* Install a _SonarQube_ version: https://www.sonarqube.org/downloads/
+  * Follow [Try Out _SonarQube_](https://docs.sonarqube.org/latest/setup/get-started-2-minutes/) guide
+  * Set the parameter `wrapper.java.command` in the file `$SONARQUBE-HOME\conf\wrapper.conf` to the _Java_ version to be used, e.g. `wrapper.java.command=C:\Program Files\Java\openjdk-11.0.2\bin\java.exe`.
 * Install a SonarScanner version, use **Any**: https://docs.sonarqube.org/latest/analysis/scan/sonarscanner/
   * Follow [SonarScanner](https://docs.sonarqube.org/latest/analysis/scan/sonarscanner/) guide
-  * Set the `JAVA_EXEC` environment variable to the Java version to be used before you start the scanner.
+  * Set the `JAVA_EXEC` environment variable to the _Java_ version to be used before you start the scanner.
 * For the _cxx plugin_, see [[Scan Source Code]] and [[Scan Report Files]] for more information.
 
-> **Hint:** SonarQube scanners require version 8 or 11 of the JVM and the SonarQube server requires version 11.<br>**Versions beyond Java 11 are not officially supported.**
+> **Hint:** _SonarQube_ scanners require version 8 or 11 of the _JVM_ and the _SonarQube Server_ requires version 11.<br>**Versions beyond _Java 11_ are not officially supported.**
 
 # Debug
 
@@ -56,14 +56,14 @@ If you want to debug your code there are at least three possibilities:
 1. Best and easiest possibility is to write an Unit Test for your changes. In this case you can run your debugger for your particular Unit Test to debug into your code within the IDE. Any other changes are not needed in this case.
 2. In case you have to **debug code which is executed during analyzer run** you have to prepare and start the sonar-runner for debugging.
  1. Copy your plugin's jar file to `SONAR_HOME/extensions/plugins`
- 2. Start SonarQube normally, (debug is commented out in wrapper.config)
+ 2. Start _SonarQube_ normally, (debug is commented out in wrapper.config)
  3. At a command prompt, cd to the directory of the project you'll be analyzing
  4. Start sonar-runner in debug mode with the following commands<br>`SET SONAR_RUNNER_OPTS=-Xdebug -Xnoagent -Djava.compiler=NONE -Xrunjdwp:transport=dt_socket,server=y,suspend=y,address=8000`
  5. Attach the IDE to the debug process on port 8000, set breakpoints in the source, and debug!
 3. In case you have to **debug code on the sever side** do the following steps:
  1. Copy your plugin's jar file to `SONAR_HOME/extensions/plugins`
  2. Edit `SONAR_HOME/conf/wrapper.conf` and uncomment the line: `wrapper.java.additional.3=-agentlib:jdwp=transport=dt_socket,server=y,address=8000`
- 3. Launch SonarQube normally. The following line will appear in the log: Listening for transport dt_socket at address: 8000
+ 3. Launch _SonarQube_ normally. The following line will appear in the log: Listening for transport dt_socket at address: 8000
  4. Attach the IDE to the debug process on port 8000, set breakpoints in the source, and debug!
 
 See also [Building your plugin](https://docs.sonarqube.org/latest/extend/developing-plugin/)

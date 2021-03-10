@@ -47,7 +47,7 @@ To get an overview about available compiler specific extensions the links below 
 
 ### Example: Microsoft-specific extensions
 
-For Visual Studio 2010 there is an example how to deal with the compiler specific extension. You can use this as an template for your own adaptions.
+For _Visual Studio 2010_ there is an example how to deal with the compiler specific extension. You can use this as an template for your own adaptions.
 
 [Visual Studio 2010 example header file](https://github.com/wenns/sonar-cxx/blob/master/sonar-cxx-plugin/src/main/resources/macros/VS10Macros.h)
 
@@ -59,7 +59,7 @@ To use the header file you have to edit some settings corresponding to your comp
 //#define _LIB 1
 ```
 
-2) Is your project a Windows (_WINDOWS) or Console (_CONSOLE) application?
+2) Is your project a _Microsoft Windows_ (_WINDOWS) or Console (_CONSOLE) application?
 ```
 #define _WINDOWS 1
 //#define _CONSOLE 1
@@ -97,4 +97,4 @@ To use the header file you have to edit some settings corresponding to your comp
 
 7) Include the header file with [[Force Include]].
 
-8) From version 0.9.3, Microsoft compiler settings can be retrieved from build log compilation. The current support is fairly good and should be able to understand most of your build settings and all previous steps can be skipped when using this approach. See [[Compilers]]
+8) From version 0.9.3, _Microsoft_ compiler settings can be retrieved from build log compilation. The current support is fairly good and should be able to understand most of your build settings and all previous steps can be skipped when using this approach. See [[Compilers]]

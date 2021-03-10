@@ -7,7 +7,7 @@ In principle, only **LTS** versions are supported by the _cxx plugin_. Intermedi
 
 <table>
  <tr>
-  <td><b>SonarQube version /<br>C++ Community plugin</b></td>
+  <td><b>SonarQube version /<br>cxx plugin version</b></td>
   <td></td>
   <td></td>
   <td></td>

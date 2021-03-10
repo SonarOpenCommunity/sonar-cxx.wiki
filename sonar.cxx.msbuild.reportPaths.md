@@ -2,12 +2,12 @@
 
 The _cxx plugin_ supports reading the [MSBuild](https://github.com/dotnet/msbuild) .LOG file to automatically extract the required macros ([[sonar.cxx.defines]]) and include directories ([[sonar.cxx.includeDirectories]]).
 
-The [[Predefined Macros]] matching the Visual Studio version are generated and further definitions are read from the .LOG file.
+The [[Predefined Macros]] matching the _Visual Studio_ version are generated and further definitions are read from the .LOG file.
 
 # Supported versions
 
 * Link to the tool page: https://github.com/dotnet/msbuild, https://visualstudio.microsoft.com/
-* Supportig Visual Studio 2010 to 2019.
+* Supportig _Visual Studio_ 2010 to 2019.
 
 # Create .LOG file
 
@@ -49,7 +49,7 @@ Logging verbosity is set to: Detailed.
 2. Set the analysis parameter `sonar.cxx.msbuild.reportPaths` in the configuration file `sonar-project.properties` of your project. The [[Report Paths]] link describes the configuration options.
 3. Normally the [[File Encoding]] is UTF-8. Use the parameter [[sonar.cxx.msbuild.encoding]] to use another one.
 4. [Narrowing the Focus](https://docs.sonarqube.org/latest/project-administration/narrowing-the-focus/) gives more hints how to include and exclude files. At least `sonar.sources` must match the contents of the database.
-5. Execute the [SonarScanner](https://docs.sonarqube.org/latest/analysis/scan/sonarscanner/) to transfer the project with the report to the _SonarQube_ server.
+5. Execute the [SonarScanner](https://docs.sonarqube.org/latest/analysis/scan/sonarscanner/) to transfer the project with the report to the _SonarQube Server_.
 
 If the includes and macros come from multiple sources, they are processed in the following order:
 

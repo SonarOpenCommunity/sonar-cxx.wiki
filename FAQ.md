@@ -4,7 +4,7 @@ This is the list of frequently asked questions and less frequently given answers
 
 ===
 
-**Q: I don't see any violations after running a SonarQube analysis**
+**Q: I don't see any violations after running a _SonarQube_ analysis**
 
 **A:** Possible solutions include: 
 * The _cxx plugin_ does not run any static analysis tools itself, make sure that the reports are generated before the analysis (see [[Running tools]]). 
@@ -13,13 +13,13 @@ This is the list of frequently asked questions and less frequently given answers
 
 ===
 
-**Q: SonarQube fails to start with error messages: Cannot insert duplicate key row in object 'dbo.rules'**
+**Q: _SonarQube_ fails to start with error messages: Cannot insert duplicate key row in object 'dbo.rules'**
 
-**A:** This problem can occur when using MS SQL database configured to be case insensitive. Make sure database is set to be case sensitive and restart SonarQube. For more information check database requirements for SonarQube: [Requirements](http://docs.codehaus.org/display/SONAR/Requirements)
+**A:** This problem can occur when using MS SQL database configured to be case insensitive. Make sure database is set to be case sensitive and restart _SonarQube_. For more information check database requirements for _SonarQube_: [Requirements](http://docs.codehaus.org/display/SONAR/Requirements)
 
 ===
 
-**Q: Why does Sonar alternate between two different values for coverage, although the code didn't change inbetween?**
+**Q: Why does _SonarQube_ alternate between two different values for coverage, although the code didn't change inbetween?**
 
 **A:** This effect can be observed if you feed multiple coverage reports which include coverage data for same source files. To prevent this, merge the coverage report outside Sonar before feeding them.
 
@@ -43,8 +43,8 @@ sonar.exclusions=**/*Test*/**
 
 **Q: Unable to parse UTF-8 with BOM files.**
 
-**A:** Reading files with a specific file encoding is a SonarQube core feature. Normally you set the source file encoding in the project configuration with ```sonar.sourceEncoding```. The list of available encodings depends on your JVM. See http://docs.oracle.com/javase/1.5.0/docs/guide/intl/encoding.doc.html.
-Currently (SonarQube 5.1) file encodings with BOM are not supported by the core. You have to use another encoding or to remove the BOM with a script before reading it with SonarQube.
+**A:** Reading files with a specific file encoding is a _SonarQube_ core feature. Normally you set the source file encoding in the project configuration with ```sonar.sourceEncoding```. The list of available encodings depends on your _JVM_. See http://docs.oracle.com/javase/1.5.0/docs/guide/intl/encoding.doc.html.
+Currently (_SonarQube_ 5.1) file encodings with BOM are not supported by the core. You have to use another encoding or to remove the BOM with a script before reading it with _SonarQube_.
 
 ===
 

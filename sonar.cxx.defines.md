@@ -1,6 +1,6 @@
 List of macros to be used by the preprocessor during analysis. The syntax is the same as `#define` directives, except for the `#define` keyword itself. This is a multiline property, which means:
 
-- if you're using SonarQube's Web UI just write one macro per line
+- if you're using _SonarQube's UI_ just write one macro per line
 - when setting via `sonar-project.properties` file separate macros using `\n\`
 
 > **Hint:** Prefer the usage of the [[sonar.cxx.forceIncludes]] parameter to define more complex multi-line macros.

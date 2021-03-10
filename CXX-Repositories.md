@@ -2,7 +2,7 @@ The rules for which you want to generate issue must be activated in the _Quality
 
 Listed below are the repositories that the _cxx plugin_ provides.
 
-In the SonarQube UI,
+In the _SonarQube UI_,
 * the repositories can be selected via **Rules > Filters > Repositories**.
 * For the repository keys, corresponding tags are also created. These can be used for filtering under **Issues > Filters > Tags**.
 

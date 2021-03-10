@@ -1,6 +1,6 @@
 The _cxx plugin_ has two very universal [Regex](https://en.wikipedia.org/wiki/Regular_expression) rules to create custom rules:
 
-* All Java regular expressions are supported, for a description see [here](http://docs.oracle.com/javase/7/docs/api/java/util/regex/Pattern.html).
+* All _Java_ regular expressions are supported, for a description see [here](http://docs.oracle.com/javase/7/docs/api/java/util/regex/Pattern.html).
 * Optional for all rules an Ant-style matching pattern (*matchFilePattern*) for the path can be defined. In case of an empty *matchFilePattern* all files are used.
 
 Following **matchFilePattern** rules are applied:

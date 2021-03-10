@@ -3,13 +3,13 @@
 Here we are referring to the rules provided by the _cxx plugin_, they can be found under the repository ```c++ SonarQube```. **This does not refer to external tools like cppcheck**
 
 # Rationale
-Run Cxx checks before committing code, following same approach as SonarLint in visual studio or eclipse.
+Run CXX checks before committing code, following same approach as _SonarLint_ in _Visual Studio_ or _Eclipse_.
 
 # Requirements
-Java 7 or above is installed.
+_Java 7_ or above is installed.
 
 # Installation and configuration
-The linter can be download from your SonarQube instance, using the following address: http://localhost:9000/static/cxx/cxx-lint-0.9.5.jar. In this case your SonarQube instance is installed in http://localhost:9000 and the _cxx plugin_ version 0.9.5 is installed in server. In case a different version is installed, cxx-lint-0.9.5.jar will become cxx-lint-0.9.6.jar, cxx-lint-0.9.7.jar, etc.
+The linter can be download from your _SonarQube_ instance, using the following address: http://localhost:9000/static/cxx/cxx-lint-0.9.5.jar. In this case your _SonarQube_ instance is installed in http://localhost:9000 and the _cxx plugin_ version 0.9.5 is installed in server. In case a different version is installed, cxx-lint-0.9.5.jar will become cxx-lint-0.9.6.jar, cxx-lint-0.9.7.jar, etc.
 
 Drop the jar in some place that you have access, for example. c:\tools\cxx-lint-0.9.5.jar
 
@@ -103,7 +103,7 @@ java -jar c:\tools\cxx-lint-0.9.5.jar -f E:\SRC\DIR\tool.cpp -s settings.json
 ```
 
 # Using this in Visual Studio
-If you use Visual Studio, you are in luck. you can install the VSSonarExtension https://visualstudiogallery.msdn.microsoft.com/7fc312c3-f1ab-49f8-b286-dbf7fff37305 that implements this logic.
+If you use _Visual Studio_, you are in luck. you can install the VSSonarExtension https://visualstudiogallery.msdn.microsoft.com/7fc312c3-f1ab-49f8-b286-dbf7fff37305 that implements this logic.
 
 
 

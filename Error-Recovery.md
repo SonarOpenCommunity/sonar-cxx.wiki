@@ -1,11 +1,11 @@
 > **This description is only valid for _cxx plugin_ version 1.x**
 
-To get meaningful *SonarQube* results your code should be syntactically correct code. The _cxx plugin_ has error recovery on declaration level, but do not expect as much guidance as you can get from a C++ compiler.
+To get meaningful _SonarQube_ results your code should be syntactically correct code. The _cxx plugin_ has error recovery on declaration level, but do not expect as much guidance as you can get from a C++ compiler.
 
 **Error recovery:**
 * Syntax errors within a declaration are skipped, analysis is continued with next declaration.
 * For erroneous declarations the parser output the file, line number and closest identifier during analyzer run (e.g. sonar-runner).
-* Rule to detected skipped code do support you to find issues: Enable 'Sonar \ C++ skip parser error' in your *Quality Profile*.
+* Rule to detected skipped code do support you to find issues: Enable `cxx:ParsingErrorRecovery`(C++ skip parser error) in your *Quality Profile*.
 
 **Example:**
 ```C++

@@ -17,7 +17,7 @@ sonar-scanner -X -Dsonar.verbose=true ...
 
  There is also the `sonar.log.level` which controls the quantity / level of logs produced during an analysis. `sonar.verbose` activates DEBUG mode for the analyzer. This is a shortcut of `sonar.log.level=DEBUG`.
 * `sonar.log.level=DEBUG`: Display INFO logs + more details at DEBUG level. Similar to `sonar.verbose=true`
-* `sonar.log.level=TRACE`: Display DEBUG logs + the timings of all ElasticSearch queries and Web API calls executed by the SonarQube Scanner.
+* `sonar.log.level=TRACE`: Display DEBUG logs + the timings of all ElasticSearch queries and Web API calls executed by the _SonarQube Scanner_.
 * `sonar.showProfiling=true/false`: Display logs to see where the analyzer spends time. This parameter is generating a file containing these timing infos in <workingDir>/profiling/<moduleKey>-profiler.xml where <workingDir> is:
    * sonar/profiling/ when analysis is run with Sonar Scanner
    * target/sonar/profiling/ when Maven is used 

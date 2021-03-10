@@ -1,40 +1,40 @@
 First follow the general [[Install the Plugin]] steps. On this page you will find special notes that must be taken into account when upgrading from a previous version:
 
 ***
-                     Before you start, back up your SonarQube Database.
+                     Before you start, back up your _SonarQube Database_.
           Upgrade problems are rare, but you'll want the backup if anything does happen.
 ***
 
 # Upgrade to 2.0.0 (draft)
 
-The version 2.0 of the _cxx plugin_ is basically a completely new plugin. In version 2 the experiences from the previous versions have been considered and there were also numerous API and UI changes on the side of SonarQube that had to be taken into account.
+The version 2.0 of the _cxx plugin_ is basically a completely new plugin. In version 2 the experiences from the previous versions have been considered and there were also numerous API and UI changes on the side of _SonarQube_ that had to be taken into account.
 
 
 
 **Important: In order not to lose the existing `C++ (Community)` Quality Profiles:**
 1. Create a backup of your Quality Profile before installing the version 2.0 of the _cxx plugin_.
 2. Replace `<language>c++</language>` with `<language>cxx</language>` in the backup file using a text editor.
-3. Install the _cxx plugin_ and restart the SonarQube server
+3. Install the _cxx plugin_ and restart the _SonarQube Server_
 4. Restore the modified Quality Profile.
 
 **Important: if you are using [[sonar.cxx.other.rules]]:**
 1. Create a backup of your external rules before installing the _cxx plugin_.
-3. Install the _cxx plugin_ and restart the SonarQube server
-4. On new SonarQube servers restore the external rules before your are scaning a project.
+3. Install the _cxx plugin_ and restart the _SonarQube Server_
+4. On new _SonarQube_ servers restore the external rules before your are scaning a project.
 
 **other hints:**
 * tested and released for **SonarQube 8.7 LTS** with **Java 11** (older versions are no more supported)
   - see also [[Compatibility Matrix]]
 * The _cxx plugin_ uses a **new language key**: `cxx`. The old language key `c++` caused problems with its special characters. This leads to the fact that source code and issues are generally considered as [New Code](https://docs.sonarqube.org/latest/project-administration/new-code-period/) after scanning with version 2 the first time.
-* To avoid problems on a server with multiple C++ plugins, **the CXX programming language sensor is disabled by default** ([[sonar.cxx.api.file.suffixes]]=-). This configuration parameter must therefore be set explicitly (default was previously `.cxx,.cpp,.cc,.c,.hxx,.hpp,.hh,.h`) now.
-* The _cxx plugin_ now uses the name `CXX` in the SonarQube UI, the previous name `C++ (Community)` was too long.
+* To avoid problems on a _SonarQube Server_ with multiple C++ plugins, **the CXX programming language sensor is disabled by default** ([[sonar.cxx.api.file.suffixes]]=-). This configuration parameter must therefore be set explicitly (default was previously `.cxx,.cpp,.cc,.c,.hxx,.hpp,.hh,.h`) now.
+* The _cxx plugin_ now uses the name `CXX` in the _SonarQube UI_, the previous name `C++ (Community)` was too long.
 * The configuration settings of the CXX programming language sensor can be found under **Administration > CXX**.
 * The configuration settings of the CXX report file sensors can be found under **Administration > CXX External Analyzers**.
 * **The _C plugin_ is no longer supported.** In the background, only one grammar was used so far and there was only a special treatment for the C++ keywords. The C++ keywords were replaced by a token with underscores (e.g. `class` => `__class__`). This can be easily modeled by yourself using a force-include and defines.
-* The report sensors of the _cxx plugin_ are able to read in C and C++ code. Code read in this way is displayed in SonarQube as the CXX programming language (language key=cxx). In addition, the CXX report sensors also support [SonarCFamily for C/C++](https://www.sonarsource.com/cpp/). Here C++ (language key=cpp) and C (language key=c) are supported. You have to decide which plugin you want to use for [[indexing the source code|Scan Source Code]]. In SonarQube, each file extension must be uniquely assigned to one programming language. When operating several C/C++ plugins in parallel, this must be taken into account during configuration ([[sonar.cxx.file.suffixes]]). Only <ins>one</ins> programming language sensor can read in a source file!
+* The report sensors of the _cxx plugin_ are able to read in C and C++ code. Code read in this way is displayed in _SonarQube_ as the CXX programming language (language key=cxx). In addition, the CXX report sensors also support [SonarCFamily for C/C++](https://www.sonarsource.com/cpp/). Here C++ (language key=cpp) and C (language key=c) are supported. You have to decide which plugin you want to use for [[indexing the source code|Scan Source Code]]. In SonarQube, each file extension must be uniquely assigned to one programming language. When operating several C/C++ plugins in parallel, this must be taken into account during configuration ([[sonar.cxx.file.suffixes]]). Only <ins>one</ins> programming language sensor can read in a source file!
 * rules from external tools are deactivated in **CXX Default Quality Profile** `Sonar way`
   * [[rules from external tools must be activated before usage|Manage-Quality-Profiles]]
-* In the _cxx plugin_, the **names of the configuration properties have been changed** to match the general naming conventions of SonarQube. The _cxx plugin_ checks if old configuration parameters are used and reports this in the LOG file during the scan:
+* In the _cxx plugin_, the **names of the configuration properties have been changed** to match the general naming conventions of _SonarQube_. The _cxx plugin_ checks if old configuration parameters are used and reports this in the LOG file during the scan:
   - `sonar.cxx.suffixes.headers` => use key `sonar.cxx.file.suffixes` instead.<br>
      For API detection use `sonar.cxx.api.file.suffixes`
   - `sonar.cxx.suffixes.sources` => use key `sonar.cxx.file.suffixes` instead
@@ -82,7 +82,7 @@ The version 2.0 of the _cxx plugin_ is basically a completely new plugin. In ver
 * **cxx-lint** tool no more supported
 * Usage of _C plugin_ in parallel.
   * Please keep in mind that the _C plugin_ is still experimental.
-  * You can use all cxx configuration properties also for the _C plugin_: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
+  * You can use all CXX configuration properties also for the _C plugin_: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
   * You have to set specific (different) file extensions in `sonar.cxx.suffixes.sources` and `sonar.c.suffixes.sources`.
   * Set `sonar.cxx.cFilesPatterns` in the _C plugin_ configuration only (but not in the _cxx plugin_ configuration).
 * Json compilation database support `sonar.cxx.jsonCompilationDatabase` is also experimental only
@@ -95,7 +95,7 @@ The version 2.0 of the _cxx plugin_ is basically a completely new plugin. In ver
   * **[rules from external tools must be activated before usage now](https://github.com/SonarOpenCommunity/sonar-cxx/wiki/Activate-quality-rules)**
 * Usage of _C plugin_ in parallel.
   * Please keep in mind that the _C plugin_ is still experimental.
-  * You can use all cxx configuration properties also for the _C plugin_: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
+  * You can use all CXX configuration properties also for the _C plugin_: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
   * You have to set specific (different) file extensions in `sonar.cxx.suffixes.sources` and `sonar.c.suffixes.sources`.
   * Set `sonar.cxx.cFilesPatterns` in the _C plugin_ configuration only (but not in the _cxx plugin_ configuration).
 * Json compilation database support `sonar.cxx.jsonCompilationDatabase` is also experimental only
@@ -111,7 +111,7 @@ The version 2.0 of the _cxx plugin_ is basically a completely new plugin. In ver
 * project's duplication density value will likely rise with SQ 7.8 (SONAR-12188)
 * Usage of _C plugin_ in parallel.
   * Please keep in mind that the _C plugin_ is still experimental.
-  * You can use all cxx configuration properties also for the _C plugin_: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
+  * You can use all CXX configuration properties also for the _C plugin_: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
   * You have to set specific (different) file extensions in `sonar.cxx.suffixes.sources` and `sonar.c.suffixes.sources`.
   * Set `sonar.cxx.cFilesPatterns` in the _C plugin_ configuration only (but not in the _cxx plugin_ configuration).
 * Json compilation database support `sonar.cxx.jsonCompilationDatabase` is also experimental only
@@ -123,7 +123,7 @@ The version 2.0 of the _cxx plugin_ is basically a completely new plugin. In ver
 * Optimized AST: some nodes are removed from AST. Please verify user defined checks and XPath expressions if they are still working.
 * Usage of _C plugin_ in parallel.
   * Please keep in mind that the _C plugin_ is still experimental.
-  * You can use all cxx configuration properties also for the _C plugin_: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
+  * You can use all CXX configuration properties also for the _C plugin_: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
   * You have to set specific (different) file extensions in `sonar.cxx.suffixes.sources` and `sonar.c.suffixes.sources`.
   * Set `sonar.cxx.cFilesPatterns` in the _C plugin_ configuration only (but not in the _cxx plugin_ configuration).
 * Json compilation database support `sonar.cxx.jsonCompilationDatabase` is also experimental only
@@ -139,7 +139,7 @@ The version 2.0 of the _cxx plugin_ is basically a completely new plugin. In ver
    * cognitive complexity per file is not available (Metrics/Coverage/Cognitive Complexity)
 * Usage of _C plugin_ in parallel.
   * Please keep in mind that the _C plugin_ is still experimental.
-  * You can use all cxx configuration properties also for the _C plugin_: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
+  * You can use all CXX configuration properties also for the _C plugin_: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
   * You have to set specific (different) file extensions in `sonar.cxx.suffixes.sources` and `sonar.c.suffixes.sources`.
   * Set `sonar.cxx.cFilesPatterns` in the _C plugin_ configuration only (but not in the _cxx plugin_ configuration).
 * Json compilation database support `sonar.cxx.jsonCompilationDatabase` is also experimental only
@@ -174,7 +174,7 @@ The version 2.0 of the _cxx plugin_ is basically a completely new plugin. In ver
    * cognitive complexity per file is not available (Metrics/Coverage/Cognitive Complexity)
 * Usage of _C plugin_ in parallel.
   * Please keep in mind that the _C plugin_ is still experimental.
-  * You can use all cxx configuration properties also for the _C plugin_: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
+  * You can use all CXX configuration properties also for the _C plugin_: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
   * You have to set specific (different) file extensions in `sonar.cxx.suffixes.sources` and `sonar.c.suffixes.sources`.
   * Set `sonar.cxx.cFilesPatterns` in the _C plugin_ configuration only (but not in the _cxx plugin_ configuration).
 * Json compilation database support `sonar.cxx.jsonCompilationDatabase` is also experimental only
@@ -190,7 +190,7 @@ The version 2.0 of the _cxx plugin_ is basically a completely new plugin. In ver
    * cognitive complexity per file is not available (Metrics/Coverage/Cognitive Complexity)
 * Usage of _C plugin_ in parallel.
   * Please keep in mind that the _C plugin_ is still experimental.
-  * You can use all cxx configuration properties also for the _C plugin_: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
+  * You can use all CXX configuration properties also for the _C plugin_: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
   * You have to set specific file extensions in `sonar.cxx.suffixes.sources` and `sonar.c.suffixes.sources`.
   * `sonar.cxx.cFilesPatterns` should be set in the _C plugin_ configuration but not in the _cxx plugin_ configuration.
 * Json compilation database support `sonar.cxx.jsonCompilationDatabase` is also experimental only
@@ -206,7 +206,7 @@ The version 2.0 of the _cxx plugin_ is basically a completely new plugin. In ver
    * cognitive complexity per file is not available (Metrics/Coverage/Cognitive Complexity)
 * Usage of _C plugin_ in parallel.
   * Please keep in mind that the _C plugin_ is still experimental.
-  * You can use all cxx configuration properties also for the _C plugin_: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
+  * You can use all CXX configuration properties also for the _C plugin_: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
   * You have to set specific file extensions in `sonar.cxx.suffixes.sources` and `sonar.c.suffixes.sources`.
   * `sonar.cxx.cFilesPatterns` should be set in the _C plugin_ configuration but not in the _cxx plugin_ configuration.
 * Json compilation database support `sonar.cxx.jsonCompilationDatabase` is also experimental only
@@ -228,7 +228,7 @@ The version 2.0 of the _cxx plugin_ is basically a completely new plugin. In ver
    * cognitive complexity per file is not available (Metrics/Coverage/Cognitive Complexity)
 * Usage of _C plugin_ in parallel.
   * Please keep in mind that the _C plugin_ is still experimental.
-  * You can use all cxx configuration properties also for the _C plugin_: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
+  * You can use all CXX configuration properties also for the _C plugin_: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
   * You have to set specific file extensions in `sonar.cxx.suffixes.sources` and `sonar.c.suffixes.sources`.
   * `sonar.cxx.cFilesPatterns` should be set in the _C plugin_ configuration but not in the _cxx plugin_ configuration.
 * Json compilation database support `sonar.cxx.jsonCompilationDatabase` is also experimental only
@@ -248,7 +248,7 @@ The version 2.0 of the _cxx plugin_ is basically a completely new plugin. In ver
    * cognitive complexity per file is not available (Metrics/Coverage/Cognitive Complexity)
 * Usage of _C plugin_ in parallel.
   * Please keep in mind that the _C plugin_ is still experimental.
-  * You can use all cxx configuration properties also for the _C plugin_: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
+  * You can use all CXX configuration properties also for the _C plugin_: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
   * You have to set specific file extensions in `sonar.cxx.suffixes.sources` and `sonar.c.suffixes.sources`.
   * `sonar.cxx.cFilesPatterns` should be set in the _C plugin_ configuration but not in the _cxx plugin_ configuration.
 * Json compilation database support `sonar.cxx.jsonCompilationDatabase` is also experimental only
@@ -278,7 +278,7 @@ The version 2.0 of the _cxx plugin_ is basically a completely new plugin. In ver
 # Upgrade to 0.9.5
 
 * Compatible with SonarQube 4.5.2+, 5.0.x, 5.1.x, 5.3.x, 5.4.x and 5.5.x
-* Java Runtime Environment 7 and 8 are supported. JRE 8 is recommended because of higher system performance.
+* Java Runtime Environment 7 and 8 are supported. _JRE 8_ is recommended because of higher system performance.
 * Undocumented public API detection: documentation for methods marked with "override" is optional now. This results typically in less documentation issues.
 * Improved calculation of metric COMPLEXITY_IN_CLASSES. Values for COMPLEXITY_IN_CLASSES can be different.
 * TooManyLinesOfCodeInFunctionCheck: improved LOC counting, Values can be different.
@@ -286,7 +286,7 @@ The version 2.0 of the _cxx plugin_ is basically a completely new plugin. In ver
 # Upgrade to 0.9.4
 
 * Compatible with SonarQube 4.5.2+, 5.0.x and 5.1.x
-* Java Runtime Environment 7 and 8 are supported. JRE 8 is recommended because of higher system performance.
+* Java Runtime Environment 7 and 8 are supported. _JRE 8_ is recommended because of higher system performance.
 * Default values for `reportPath` values has been removed to get meaningful error messages. In case you were using the defaults you have to explicit define them in the `sonar-project.properties` file now.
 * `forceZeroCoverage`: Depends on which key (`sonar.cxx.coverage.reportPath`, `sonar.cxx.coverage.itReportPath`, `sonar.cxx.coverage.overallReportPath`) is defined in the `sonar-project.properties` file now. Defining `forceZeroCoverage` alone will no more work.
 * It is now possible to define Sqale characteristics for external rules (other) but there are still no predefined values.
@@ -294,7 +294,7 @@ The version 2.0 of the _cxx plugin_ is basically a completely new plugin. In ver
 # Upgrade to 0.9.3
 
 * Compatible with SonarQube 4.5.2+, 5.0.x and 5.1.x
-* Java Runtime Environment 7 and 8 are supported. JRE 8 is recommended because of higher system performance.
+* Java Runtime Environment 7 and 8 are supported. _JRE 8_ is recommended because of higher system performance.
 * External rules (other) does not support Sqale characteristics.
 * Metric COMMENT_BLANK_LINES is deprecated and no more supported ([SONAR-3768](https://jira.codehaus.org/browse/SONAR-3768)).
 * Property `sonar.cxx.coverage.forceZeroCoverage` supports line, integration and overall coverage now. 
@@ -331,5 +331,5 @@ The version 2.0 of the _cxx plugin_ is basically a completely new plugin. In ver
 * Rename configuration setting `sonar.cxx.externalrules.reportPath` to `sonar.cxx.other.reportPath`
 * Rename configuration setting `sonar.cxx.include_directories` to `sonar.cxx.includeDirectories`
 * Upgrade quality profiles: Backup the quality profile as XML. Search and replace in old quality profile `<repositoryKey>cxxexternal</repositoryKey>` with `<repositoryKey>other</repositoryKey>`. Restore it after this replacement again.
-* Folder `..\Sonar\sonar-x.y.z\extensions\rules` is no longer supported. Add file content via settings in the web UI to `sonar.cxx.other.rules` in the C++ community backend settings instead.
+* Folder `..\Sonar\sonar-x.y.z\extensions\rules` is no longer supported. Add file content via settings in the _SonarQube UI_ to `sonar.cxx.other.rules` in the C++ community backend settings instead.
 * Lines of Code (LoC) are counted differentially compared to V0.2: Macro definitions are no more counted as LoC. Leads to changes in LoC and derived metrics.

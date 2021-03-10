@@ -1,6 +1,6 @@
 # Overview
 
-Sensor to read reports from tools creating [xUnit](https://en.wikipedia.org/wiki/XUnit) files. _xUnit_ is the collective name for several unit testing frameworks that derive their structure and functionality from Smalltalk's _SUnit_. The names of many of these frameworks are a variation on "SUnit", usually replacing the "S" with the first letter (or letters) in the name of their intended language ("JUnit" for Java, "RUnit" for R etc.). These frameworks and their common architecture are collectively known as "xUnit". 
+Sensor to read reports from tools creating [xUnit](https://en.wikipedia.org/wiki/XUnit) files. _xUnit_ is the collective name for several unit testing frameworks that derive their structure and functionality from Smalltalk's _SUnit_. The names of many of these frameworks are a variation on "SUnit", usually replacing the "S" with the first letter (or letters) in the name of their intended language ("JUnit" for _Java_, "RUnit" for R etc.). These frameworks and their common architecture are collectively known as "xUnit". 
 
 In combination with the [[XSL transformation|sonar.cxx.xslt]] almost all unit test frameworks can be integrated by the _cxx plugin_.
 
@@ -151,7 +151,7 @@ If the tool was executed successfully, a report like the example below should be
 2. That the paths in the report matches the `sonar.sources` and `sonar.tests` lists in `sonar-project.properties`.
 3. Set the analysis parameter `sonar.cxx.xunit.reportPaths` in the configuration file `sonar-project.properties` of your project. The [[Report Paths]] link describes the configuration options.
 4. If the report needs to be adjusted, use the built-in [XLS transformation](https://en.wikipedia.org/wiki/XSLT), see [[sonar.cxx.xslt]] for more information.
-5. Execute the [SonarScanner](https://docs.sonarqube.org/latest/analysis/scan/sonarscanner/) to transfer the project with the report to the _SonarQube_ server.
+5. Execute the [SonarScanner](https://docs.sonarqube.org/latest/analysis/scan/sonarscanner/) to transfer the project with the report to the _SonarQube Server_.
 
 **Sample for sonar-project.properties:**
 

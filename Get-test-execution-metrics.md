@@ -6,7 +6,7 @@ the steps below:
 1. Get an execution report out of your favorite test framework. See
 [[Test runners]] for examples. The reports has to be JUnitReport-like, for details see [below](#supported-reports).
 
-2. Configure your SonarQube project by setting the property
+2. Configure your _SonarQube_ project by setting the property
 **sonar.cxx.xunit.reportPath** to point to the created report[s] and
 rerun the analysis.
 
@@ -26,7 +26,7 @@ The test execution reports can be imported in two modes: 'simple' and
 'detailed', configurable via the configuration property
 **sonar.cxx.xunit.provideDetails**. In the simple mode, which is the default, the _cxx plugin_ doesn't
 try to assign the testcases found in the execution report to test
-source files in SonarQube, it just aggregates the numbers and assigns
+source files in _SonarQube_, it just aggregates the numbers and assigns
 them to the project, yielding numbers like:
 
 ![Test metrics](images/testmetrics.png)

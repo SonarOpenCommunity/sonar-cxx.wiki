@@ -52,7 +52,7 @@ void test()
 
 ## File RegEx rule
 This rule can be used to create rules which will be triggered when a file matches a given regular expression.
-For each matching file a violation will be created. All Java regular expressions are supported, for a description see [here](http://docs.oracle.com/javase/7/docs/api/java/util/regex/Pattern.html).
+For each matching file a violation will be created. All _Java_ regular expressions are supported, for a description see [here](http://docs.oracle.com/javase/7/docs/api/java/util/regex/Pattern.html).
 
 Example: Create a file warning if a tab character is in the file.
 
@@ -64,7 +64,7 @@ message = "Found a tabulator in the file. Indent with blanks and not with tabula
 
 ## Line RegEx rule
 This rule can be used to create rules which will be triggered when a line matches a given regular expression.
-For each matching line a violation will be created. All Java regular expressions are supported, for a description see [here](http://docs.oracle.com/javase/7/docs/api/java/util/regex/Pattern.html).
+For each matching line a violation will be created. All _Java_ regular expressions are supported, for a description see [here](http://docs.oracle.com/javase/7/docs/api/java/util/regex/Pattern.html).
 
 Example: Create a line warning if '#include "stdafx.h"' is in a header file
 

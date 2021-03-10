@@ -1,6 +1,6 @@
 # Overview
 
-Sensor to read [Cobertura](http://cobertura.github.io/cobertura/) coverage reports. _Cobertura_ is a free Java tool that calculates the percentage of code accessed by tests. It can be used to identify which parts of your Java program are lacking test coverage. It is based on jcoverage.
+Sensor to read [Cobertura](http://cobertura.github.io/cobertura/) coverage reports. _Cobertura_ is a free _Java_ tool that calculates the percentage of code accessed by tests. It can be used to identify which parts of your _Java_ program are lacking test coverage. It is based on jcoverage.
 
 Some C++ tools also generate coverage reports in  _Cobertura_ format, this includes, for example, [gcovr](https://gcovr.com/en/stable/) and [OpenCppCoverage](https://github.com/OpenCppCoverage/OpenCppCoverage/).
 
@@ -54,7 +54,7 @@ gcovr -r . --xml
 
 **OpenCppCoverage sample**
 
-In the root folder containing `Sample.sln`, open a new command line (cmd.exe or Windows PowerShell) and execute the following command:
+In the root folder containing `Sample.sln`, open a new command line (cmd.exe or _Microsoft Windows_ PowerShell) and execute the following command:
 
 ```shell
 OpenCppCoverage --sources Sample --export_type=cobertura -- .\Debug\Sample.exe
@@ -111,7 +111,7 @@ SYSTEM 'http://cobertura.sourceforge.net/xml/coverage-03.dtd'>
 
 1. First check if the file extensions read in by the _cxx plugin_ are set ([[sonar.cxx.file.suffixes]]).
 2. Set the analysis parameter `sonar.cxx.cobertura.reportPaths` in the configuration file `sonar-project.properties` of your project. The [[Report Paths]] link describes the configuration options.
-3. Execute the [SonarScanner](https://docs.sonarqube.org/latest/analysis/scan/sonarscanner/) to transfer the project with the report to the _SonarQube_ server.
+3. Execute the [SonarScanner](https://docs.sonarqube.org/latest/analysis/scan/sonarscanner/) to transfer the project with the report to the _SonarQube Server_.
 
 **Sample for sonar-project.properties:**
 ```ini

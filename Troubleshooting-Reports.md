@@ -12,7 +12,7 @@ When setting up the _cxx plugin_ and build chain, in the beginning the most comm
 
 * The project base directory is normally the directory where you start your analysis and where the `sonar-project.properties` file is located. With [sonar.projectBaseDir](https://docs.sonarqube.org/latest/analysis/analysis-parameters/) you can specify an [Alternative analysis directory](https://docs.sonarqube.org/latest/analysis/scan/sonarscanner/).
 
-* Depending on the operating system and SonarQube database settings paths can be case-sensitive (also on case-insensitive operating systems). Report sensors always try to restore the case-senitive path to avoid problems.
+* Depending on the operating system and _SonarQube Database_ settings paths can be case-sensitive (also on case-insensitive operating systems). Report sensors always try to restore the case-senitive path to avoid problems.
 
 _Cppcheck_ example on _Microsoft Windows_ with an absolute path:
 ```xml

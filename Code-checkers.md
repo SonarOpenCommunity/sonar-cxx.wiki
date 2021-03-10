@@ -1,6 +1,6 @@
 > **This description is only valid for _cxx plugin_ version 1.x**
 
-Here is a quick guide how to run the supported analyzers and generate reports such that it fits SonarQube's needs.
+Here is a quick guide how to run the supported analyzers and generate reports such that it fits _SonarQube_'s needs.
 
 **IMPORTANT**: Quality rules have to be activated in order to enable the import of warnings. Please see [Activate quality rules](https://github.com/SonarOpenCommunity/sonar-cxx/wiki/Activate-quality-rules) for more info.
 
@@ -58,7 +58,7 @@ A Cppcheck run may take a while on a big code base. To cut down analysis times, 
 To extend the set of known Cppcheck rules see [[Extending the code analysis]].
 
 ### Valgrind
-SonarQube can be fed with results of a Valgrind/Memcheck analysis. That's very valuable because:
+_SonarQube_ can be fed with results of a Valgrind/Memcheck analysis. That's very valuable because:
 * due to its dynamic nature, the false positives rate is very low (Given good maintained suppression files, of course)
 * it is able to find serious issues which are often hard to detect otherwise
 
@@ -78,7 +78,7 @@ Newer versions of Vera++ support the ```--checkstyle-report (-c)``` command line
 vera++ -s -c vera3.xml main.cxx
 ```
 
-Another possibility with older versions is to convert the output wit a Perl script. To feed Vera++ analysis results into SonarQube:
+Another possibility with older versions is to convert the output wit a Perl script. To feed Vera++ analysis results into _SonarQube_:
 * Find all the files we want to be analysed
 * Pipe this list into Vera++ and
 * Pipe the resulting output into a Perl script which finally generates the required XML.
@@ -111,7 +111,7 @@ rats -w 3 --xml <sources> > report.xml
 To extend the set of known RATS rules see [[Extending the code analysis]].
 
 ### PC-lint
-The PC-lint XML output needs to be formatted to fit SonarQube.
+The PC-lint XML output needs to be formatted to fit _SonarQube_.
 
 ```
 // XML options for SONAR.
@@ -132,7 +132,7 @@ To extend the set of known PC-lint rules see [[Extending the code analysis]].
 _Note: Rules for this tool are disabled by default, so they need to be enabled in the relevant quality profile before they can be imported into SonarQube._
 
 ### Dr. Memory
-SonarQube can be fed with results of a [Dr. Memory](http://drmemory.org/) analysis.
+_SonarQube_ can be fed with results of a [Dr. Memory](http://drmemory.org/) analysis.
 
 Just launch your program with **Dr. Memory**. The actual call should look something like:
 

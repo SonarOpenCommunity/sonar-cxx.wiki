@@ -3,7 +3,7 @@
 # Activate quality rules
 ## Terminology
 
-Similar to other SonarQube plugins, sonar-cxx implements an internal analyzer aka **sensor** called "SquidSensor". Importing functionality for [external tools](https://github.com/SonarOpenCommunity/sonar-cxx/wiki/Running-tools) is also implemented with corresponding sensors. 
+Similar to other _SonarQube_ plugins, sonar-cxx implements an internal analyzer aka **sensor** called "SquidSensor". Importing functionality for [external tools](https://github.com/SonarOpenCommunity/sonar-cxx/wiki/Running-tools) is also implemented with corresponding sensors. 
 
 Each type of warning, which can be issued by a sensor is represented by a **quality rule**. Rules are grouped into **rules repositories**, whereby there is 1:1 relationship between a sonar-cxx sensor and the rule repository. E.g. sonar-cxx installs the following repositories:
 

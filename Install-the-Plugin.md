@@ -1,5 +1,5 @@
 ***
-                     Before you start, back up your SonarQube Database.
+                     Before you start, back up your _SonarQube Database_.
           Upgrade problems are rare, but you'll want the backup if anything does happen.
 ***
 
@@ -12,7 +12,7 @@
 - Download one of the [released](https://github.com/SonarOpenCommunity/sonar-cxx/releases) JAR packages and copy it into the `SONARQUBE_HOME/extensions/plugins` directory.    Details can be found under [Install a Plugin, Manual Installation](https://docs.sonarqube.org/latest/setup/install-plugin/).
    - `sonar-cxx-plugin-x.y.z.jar`: is the CXX plugin
 
-- Restart the _SonarQube_ server to load and activate the _cxx plugin_.
+- Restart the _SonarQube Server_ to load and activate the _cxx plugin_.
 
 - Navigate to the [Marketplace](https://docs.sonarqube.org/latest/instance-administration/marketplace/) inside of _SonarQube_ (**Administration > Marketplace**). The _Marketplace_ should list `CXX (Community)` on the `Installed` tab.
 
@@ -20,7 +20,7 @@
 
 - If you use the [[sonar.cxx.other.reportPaths]] sensor, you should configure the rules before scanning for the first time. Otherwise, any existing issues will be closed and displayed later in _New Code_.
 
-- Also remember to check the _Quality Profile_ on a new server. [[Are the rules you are using enabled|Manage Quality Profiles]]?
+- Also remember to check the _Quality Profile_ on a new _SonarQube Server_. [[Are the rules you are using enabled|Manage Quality Profiles]]?
 
 **Additional tools:**
 - `sslr-cxx-toolkit-x.y.z.jar`: is an additional tool to create an AST from parsed source code. The tool is useful to create _XPath checks_ and to verify if the plugin can parse the source code.

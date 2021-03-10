@@ -1,11 +1,11 @@
 > **This description is only valid for _cxx plugin_ version 1.x**
 
-The Community C++ Plugin supports feeding compiler warnings as violations into SonarQube. Here is a quick guide how to run the supported compilers and catch needed relevant output.
+The _cxx plugin_ supports feeding compiler warnings as violations into _SonarQube_. Here is a quick guide how to run the supported compilers and catch needed relevant output.
 
 **IMPORTANT**: Quality rules have to be activated in order to enable the import of warnings. Please see [Activate quality rules](https://github.com/SonarOpenCommunity/sonar-cxx/wiki/Activate-quality-rules) for more info.
 
 ### GNU C++ Compiler
-To feed GCC warnings into SonarQube, make sure to:
+To feed GCC warnings into _SonarQube_, make sure to:
 
 1. Add the '-fdiagnostics-show-option' option in your GCC build options (CFLAGS, CPPFLAGS or similar)
 2. Capture the warnings from your build into a file (e.g build.log) using shell redirections or similar
@@ -106,7 +106,7 @@ sonar.cxx.msbuild.charset=UTF-8
 
 will automate much of the plugin configuration, otherwise set using `sonar.cxx.includeDirectories` and `sonar.cxx.defines`.
 
-This feature can be used in any version of visual studio and  it is independent of the Code Analysis described in earlier sections.
+This feature can be used in any version of _Visual Studio_ and  it is independent of the Code Analysis described in earlier sections.
 
 **SonarQube Configuration settings**
 
@@ -141,7 +141,7 @@ _Please see some additional hints here [discussion #616](https://github.com/Sona
 
 To support capturing include and define knowledge from other build systems it is possible to utilize [JSON Compilation Database Format Specification](http://clang.llvm.org/docs/JSONCompilationDatabase.html) support. JSON Compilation Database file is used as intermediate format between tools needing information about build process. File contains list of compiled files and how they were compiled.
 
-Sonar C++ plugin supports capturing of compiler defines (`-D`) and include configurations (`-I`) from compiler command lines. These settings are then only affecting analysis of specified file.
+_cxx plugin_ supports capturing of compiler defines (`-D`) and include configurations (`-I`) from compiler command lines. These settings are then only affecting analysis of specified file.
 
 In below example `hello.cpp` is compiled with `-DHELLO` and `world.cpp` is compiled with `-DWORLD`:
 
@@ -160,9 +160,9 @@ In below example `hello.cpp` is compiled with `-DHELLO` and `world.cpp` is compi
 ]
 ```
 
-This specifies that `HELLO` define is only defined by Sonar C++ plugin when analyzing `hello.cpp` file. Similarly `WORLD` is defined only for `world.cpp`.
+This specifies that `HELLO` define is only defined by _cxx plugin_ when analyzing `hello.cpp` file. Similarly `WORLD` is defined only for `world.cpp`.
 
-To improve define and include knowledge further Sonar C++ plugin includes extension to define includes and defines for all unknown files (like header files) and then allow full definition of both compiler internal and external defines and includes with `defines` and `includes` fields. To define defines and includes for unknown files filename `__global__` is used.
+To improve define and include knowledge further the _cxx plugin_ includes extension to define includes and defines for all unknown files (like header files) and then allow full definition of both compiler internal and external defines and includes with `defines` and `includes` fields. To define defines and includes for unknown files filename `__global__` is used.
 
 ```jsonc
 [
@@ -203,7 +203,7 @@ To improve define and include knowledge further Sonar C++ plugin includes extens
 ]
 ```
 
-To enable Sonar C++ analysis to utilize JSON compilation database support setting `sonar.cxx.jsonCompilationDatabase` needs to be defined in `sonar-project.properties`.
+To enable CXX analysis to utilize JSON compilation database support setting `sonar.cxx.jsonCompilationDatabase` needs to be defined in `sonar-project.properties`.
 
 ```properties
 sonar.cxx.jsonCompilationDatabase=compile_commands.json

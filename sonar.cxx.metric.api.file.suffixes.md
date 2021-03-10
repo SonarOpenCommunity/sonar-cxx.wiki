@@ -1,6 +1,6 @@
-The configuration parameter `sonar.cxx.metric.api.file.suffixes` is used to configure the [[CXX Metrics]] `Public API ...`. The configuration can be done in the file `sonar-project.properties` or in the SonarQube UI under **Administartion > Configuration > CXX**.
+The configuration parameter `sonar.cxx.metric.api.file.suffixes` is used to configure the [[CXX Metrics]] `Public API ...`. The configuration can be done in the file `sonar-project.properties` or in the _SonarQube UI_ under **Administartion > Configuration > CXX**.
 
-For files with the file extensions specified, 'Public API' is searched for and a metric is created. The metric is displayed in the SonarQube UI under **Project > Measures > CXX**.
+For files with the file extensions specified, 'Public API' is searched for and a metric is created. The metric is displayed in the _SonarQube UI_ under **Project > Measures > CXX**.
 
 **Example:**
 ```ini

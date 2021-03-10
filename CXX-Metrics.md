@@ -1,4 +1,4 @@
-To evaluate the software, SonarQube calculates [software metrics](https://en.wikipedia.org/wiki/Software_metric) and displays them under **Project > Measures**. The _cxx plugin_ supports besides the [SonarQube standard metrics](https://docs.sonarqube.org/latest/user-guide/metric-definitions/) further CXX specific metrics, which are listed under **Measures > CXX**.
+To evaluate the software, _SonarQube_ calculates [software metrics](https://en.wikipedia.org/wiki/Software_metric) and displays them under **Project > Measures**. The _cxx plugin_ supports besides the [SonarQube standard metrics](https://docs.sonarqube.org/latest/user-guide/metric-definitions/) further CXX specific metrics, which are listed under **Measures > CXX**.
 
 | Measures > CXX | Description |
 | --- | --- |

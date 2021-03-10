@@ -46,7 +46,7 @@ C:\MyProject\Sample.cpp:2:5: error: use of undeclared identifier 'gets' [clang-d
 2. The rules for which you want to generate issue must be activated in the _Quality Profile_ of your project. You can find instructions on how to do this under [[Manage Quality Profiles]].
 3. Set the analysis parameter `sonar.cxx.clangtidy.reportPaths` in the configuration file `sonar-project.properties` of your project. The [[Report Paths]] link describes the configuration options.
 4. Normally the [[File Encoding ]] of _Clang-Tidy_ reports is UTF-8. Use the parameter [[sonar.cxx.clangtidy.encoding]] to use another one.
-5. Execute the [SonarScanner](https://docs.sonarqube.org/latest/analysis/scan/sonarscanner/) to transfer the project with the report to the _SonarQube_ server.
+5. Execute the [SonarScanner](https://docs.sonarqube.org/latest/analysis/scan/sonarscanner/) to transfer the project with the report to the _SonarQube Server_.
 
 **Sample for sonar-project.properties:**
 ```ini

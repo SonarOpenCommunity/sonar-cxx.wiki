@@ -4,14 +4,14 @@
 
 Talking about coverage the most important question is: what coverage your are talking about? There are different kinds of coverage measurement and each tool has a slightly different way doing it and displaying the results. If you are looking for a very good introduction read [Code Coverage Analysis](http://www.bullseye.com/coverage.html) on the [Bullseye](http://www.bullseye.com) page.
 
-SonarQube API provides the possibility to set the covered lines (setHits) and covered conditions (setConditions). All other metrics are derived from these settings:
+_SonarQube API_ provides the possibility to set the covered lines (setHits) and covered conditions (setConditions). All other metrics are derived from these settings:
 
 * __Line coverage__: On a given line of code, Line coverage simply answers the following question: Has this line of code been executed during the execution of the unit tests?
 * __Conditions by line / Covered conditions by line__: These are the number of conditions by line and number of covered conditions by line.
 * __Branch coverage__: On each line of code containing some boolean expressions, the branch coverage simply answers the following question: 'Has each boolean expression been evaluated both to true and false?'. This is the density of possible branches in flow control structures that have been followed during unit tests execution.
 * __Coverage__: It is a mix of Line coverage and Branch coverage. Its goal is to provide an even more accurate answer to the following question: How much of the source code has been covered by the unit tests?
 
-For more details and exact calculation see [Metric Definitions](http://docs.codehaus.org/display/SONAR/Metric+definitions#Metricdefinitions-Tests) on the SonarQube page.
+For more details and exact calculation see [Metric Definitions](http://docs.codehaus.org/display/SONAR/Metric+definitions#Metricdefinitions-Tests) on the _SonarQube_ page.
 
 ### Setup the _cxx plugin_
 
@@ -34,37 +34,37 @@ The _cxx plugin_ accepts three different formats for the test coverage reports, 
 * The XML format used by [Bullseye](http://www.bullseye.com/).
 * The XML format used by [Microsoft Visual Studio](http://msdn.microsoft.com/de-de/library/dd537628.aspx).
 
-SonarQube V6.7.x will assign zero line coverage to source files without coverage reports, which results in a more realistic overall Technical Debt value. 
+_SonarQube V6.7.x_ will assign zero line coverage to source files without coverage reports, which results in a more realistic overall Technical Debt value. 
 
 ### Notes for BullseyeCoverage users:
-SonarQube <3.2 provides metrics for line coverage and branch coverage. Bullseye users have function and branch/decision coverage instead. The _cxx plugin_ converts the branch/decision coverage directly into branch coverage however line coverage is far more complex and cannot be correlated directly into function coverage.
+_SonarQube_ <3.2 provides metrics for line coverage and branch coverage. Bullseye users have function and branch/decision coverage instead. The _cxx plugin_ converts the branch/decision coverage directly into branch coverage however line coverage is far more complex and cannot be correlated directly into function coverage.
 
-Line coverage imported from a bullseye report means than function coverage + line branch coverage (this second occurs since SonarQube will not display branch coverage if there isn't a line it associated with it). This means also that overall coverage will be affected in SonarQube and cannot be compared directly to Bullseye results. The following pictures illustrates this for a small example project.
+Line coverage imported from a bullseye report means than function coverage + line branch coverage (this second occurs since _SonarQube_ will not display branch coverage if there isn't a line it associated with it). This means also that overall coverage will be affected in _SonarQube_ and cannot be compared directly to Bullseye results. The following pictures illustrates this for a small example project.
 
 ![Coverage visualisation for Bullseye users](images/CovBrowser.png)
 
-### Notes for Visual Studio coverage users
+### Notes for _Visual Studio_ coverage users
 
 Prerequisites
-* Visual Studio Premium or Visual Studio Ultimate 2010 to 2017 Enterprise edition.
+* _Visual Studio Premium_ or _Visual Studio Ultimate_ 2010 to 2017 Enterprise edition.
 * MSDN: [Using Code Coverage to Determine How Much Code is being Tested](http://msdn.microsoft.com/de-de/library/dd537628.aspx) The English version is [here](https://docs.microsoft.com/en-us/visualstudio/test/using-code-coverage-to-determine-how-much-code-is-being-tested).
 
-Visual Studio provides block or line coverage:
-* __block coverage__:  A block is a piece of code with exactly one entry and exit point. If the program’s control flow passes through a block during a test run, that block is counted as covered. The number of times the block is used has no effect on the result. The block coverage is only on function level available. Block coverage is not supported by SonarQube.
+_Visual Studio_ provides block or line coverage:
+* __block coverage__:  A block is a piece of code with exactly one entry and exit point. If the program’s control flow passes through a block during a test run, that block is counted as covered. The number of times the block is used has no effect on the result. The block coverage is only on function level available. Block coverage is not supported by _SonarQube_.
 * __line coverage__: Counts the number of executed lines of code. A line could be covered (covered="yes"), not covered (covered="no") or partial covered (covered="partial").
 
-Mapping this to the SonarQube model results in:
+Mapping this to the _SonarQube_ model results in:
 * Condition coverage within the code is not available.
-* SonarQube does not support partial covered lines. Partial covered lines are marked as covered.
+* _SonarQube_ does not support partial covered lines. Partial covered lines are marked as covered.
 
 See below an example for coverage results calling with **myFunc(0, 1)**:
 The partial covered line 21 is marked as covered in SonarQube. This results also in another line coverage:
-* Visual Studio: covered [lines] 8; covered [%] 61,54%
-* SonarQube: covered [lines] 9; covered [%] 69,2%
+* _Visual Studio_: covered [lines] 8; covered [%] 61,54%
+* _SonarQube_: covered [lines] 9; covered [%] 69,2%
 
-![Coverage visualization for Visual Studio users](images/VisualStudioCoverage.png)
+![Coverage visualization for _Visual Studio_ users](images/VisualStudioCoverage.png)
 
-Resulting Visual Studio XML coverage file:
+Resulting _Visual Studio_ XML coverage file:
 
 ```XML
 <?xml version="1.0" encoding="UTF-8" ?>
@@ -144,9 +144,9 @@ ctcpost MON.sym MON.dat -p profile.txt
 
 What we are asking here is that ctcpost takes the symbolfile MON.sym and the datafile MON.dat as input and produces an Execution Profile Listing to the file profile.txt.
 
-#### Read coverage file with SonarQube
+#### Read coverage file with _SonarQube_
 
-To get the results of our test to sonarqube we add the following line to configuration file sonar-project.properties:
+To get the results of our test to _SonarQube_ we add the following line to configuration file sonar-project.properties:
 ```
 sonar.cxx.coverage.reportPath=profile.txt
 ```

@@ -27,7 +27,7 @@ After the reports are created, the project [[can be scanned|Scan Source Code]] a
 
 **Sample:**
 ```ini
-# must be unique in a given SonarQube instance
+# must be unique in a given _SonarQube_ instance
 sonar.projectKey=my:project
 
 # mandatory: files to be handled by the _cxx plugin_
@@ -43,9 +43,9 @@ sonar.cxx.cppcheck.reportPaths=report.xml
 
 # Supported programming languages
 
-The _cxx plugin_ itself is able to read in C and C++ code. Code read in this way is displayed in SonarQube as the CXX programming language (language key=`cxx`). In addition, the CXX report sensors also support [SonarCFamily for C/C++](https://www.sonarsource.com/cpp/). Here C++ (language key=`cpp`) and C (language key=`c`) are supported.
+The _cxx plugin_ itself is able to read in C and C++ code. Code read in this way is displayed in _SonarQube_ as the CXX programming language (language key=`cxx`). In addition, the CXX report sensors also support [SonarCFamily for C/C++](https://www.sonarsource.com/cpp/). Here C++ (language key=`cpp`) and C (language key=`c`) are supported.
 
-Both plugins can be run in parallel on one server (see hints below).
+Both plugins can be run in parallel on one _SonarQube Server_ (see hints below).
 
 | Language | SonarQube UI | language key | plugin |
 | --- | --- | --- | --- |
@@ -54,9 +54,9 @@ Both plugins can be run in parallel on one server (see hints below).
 | C | C | c | SonarCFamily for C/C++ |
 
 > **Hints:** 
-> * You have to decide which plugin you want to use for [[indexing the source code|Scan Source Code]]. In SonarQube, each file extension must be uniquely assigned to one programming language. When operating several C/C++ plugins in parallel, this must be taken into account during configuration ([[sonar.cxx.file.suffixes]]).
+> * You have to decide which plugin you want to use for [[indexing the source code|Scan Source Code]]. In _SonarQube_, each file extension must be uniquely assigned to one programming language. When operating several C/C++ plugins in parallel, this must be taken into account during configuration ([[sonar.cxx.file.suffixes]]).
 > * Only <ins>one</ins> programming language sensor can read in a source file!
-> * Language keys must be unique within SonarQube, therefore each programming language sensor must define its own key, even if it is the same programming language.
+> * Language keys must be unique within _SonarQube_, therefore each programming language sensor must define its own key, even if it is the same programming language.
 
 # Supported C++ tools
 

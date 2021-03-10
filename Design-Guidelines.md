@@ -1,6 +1,6 @@
 Changes on the _cxx plugin_ should follow the below design guidelines:
 
-- the main purpose of the _cxx plugin_ is to forward reports from 3rd party tools to SonarQube
+- the main purpose of the _cxx plugin_ is to forward reports from 3rd party tools to _SonarQube_
   - we don't like to reinvent the wheel
 - the _cxx plugin_ expects to be fed with syntactically correct code
   - use an external compiler to get detailed syntax and semantic issues
@@ -10,7 +10,7 @@ Changes on the _cxx plugin_ should follow the below design guidelines:
 
 **erroneous configuration:**
 - in case of an erroneous configuration the scanner should stop with an error
-  - should not create a new snapshot on the SonarQube server
+  - should not create a new snapshot on the _SonarQube Server_
 - configuration errors are recorded in the scanner LOG file
 - configuration errors should not lead to technical debt
 

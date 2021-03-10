@@ -1,17 +1,17 @@
 > **This description is only valid for _cxx plugin_ version 1.x**
 
-****Note: Defining rules in extensions/rules folder in SonarQube server is no longer supported by the _cxx plugin_****
+****Note: Defining rules in extensions/rules folder in _SonarQube Server_ is no longer supported by the _cxx plugin_****
 
 ## Deprecated: Extending rules in supported code analysers
 
-If you're using a patched or not-yet-supported version of an integrated code checker (like Cppcheck), you probably want to see those new checks in SonarQube, too. To do this, you have 2 different approachs available.
+If you're using a patched or not-yet-supported version of an integrated code checker (like Cppcheck), you probably want to see those new checks in _SonarQube_, too. To do this, you have 2 different approachs available.
 
 ### Using a xml definition ###
 
 1. Define those rules using the XML format described further below in a temporary file.
-2. Paste the content of file into the relevant configuration property in the SonarQube server. For example for cppcheck.
+2. Paste the content of file into the relevant configuration property in the _SonarQube Server_. For example for cppcheck.
    ![UI Settings](images/custom-rules-configuation.png)
-3. Restart the SonarQube server (This is the drawback of this method).
+3. Restart the _SonarQube Server_ (This is the drawback of this method).
 4. Make sure the newly added rules are visible in the quality profile; enable them
 5. Run the analysis
 
@@ -157,7 +157,7 @@ Deprecated but still supported:
 ```
 
 ### Deprecated: SQALE characteristics (only V0.9.4, V0.9.5) ###
-Starting with the version 0.9.4 it is also possible to define SQALE characteristics for other rules. To define the SQALE characteristics an extra XML file has to be defined and assigned to ```sonar.cxx.other.sqales```. Assign the XML file on server side to the configuration property on the page 'C++ settings / (2) Code analysis' and restart the server to enable it (same as with rule definitions). The XML file must fit the [XML schema for SQALE characteristics](https://github.com/wenns/sonar-cxx/blob/master/sonar-cxx-plugin/src/main/resources/com/sonar/sqale/cxx-model-project.xsd). For more complex examples have a look to the folder [SQALE](https://github.com/wenns/sonar-cxx/blob/master/sonar-cxx-plugin/src/main/resources/com/sonar/sqale/).
+Starting with the version 0.9.4 it is also possible to define SQALE characteristics for other rules. To define the SQALE characteristics an extra XML file has to be defined and assigned to ```sonar.cxx.other.sqales```. Assign the XML file on _SonarQube Server_ side to the configuration property on the page 'C++ settings / (2) Code analysis' and restart the _SonarQube Server_ to enable it (same as with rule definitions). The XML file must fit the [XML schema for SQALE characteristics](https://github.com/wenns/sonar-cxx/blob/master/sonar-cxx-plugin/src/main/resources/com/sonar/sqale/cxx-model-project.xsd). For more complex examples have a look to the folder [SQALE](https://github.com/wenns/sonar-cxx/blob/master/sonar-cxx-plugin/src/main/resources/com/sonar/sqale/).
 
 Example:
 
@@ -195,7 +195,7 @@ Example:
 Example of Levels 1 and 2 of a [SQALE Quality Model](http://www.sqale.org/wp-content/uploads/2010/08/SQALE-Method-EN-V1-0.pdf):
 
 ### Using Template Rules ###
-This method allows the creation of rules on the fly, no need to for server restart. To do this follow these steps.
+This method allows the creation of rules on the fly, no need to for _SonarQube Server_ restart. To do this follow these steps.
 
 1. Locate the relevant custom rule for the code checker you want to extend.
 ![Custom Rules Settings](images/create-custom-rule.png)
@@ -206,9 +206,9 @@ This method allows the creation of rules on the fly, no need to for server resta
 *These rules can be created using the rest api, see [https://github.com/jmecsoftware/QualityProfileEditorPlugin](https://github.com/jmecsoftware/QualityProfileEditorPlugin "Quality Editor Plugin") as an example*
 
 ## Usage of unsupported code checkers ##
-If you're using a code checker which is **not** supported by the _cxx plugin_, this feature is for you. It allows to feed violations into SonarQube in a code checker agnostic way. To do this follow the steps below:
+If you're using a code checker which is **not** supported by the _cxx plugin_, this feature is for you. It allows to feed violations into _SonarQube_ in a code checker agnostic way. To do this follow the steps below:
 
-1. Create a XML file describing the rules and place it in code analysis settings of the _cxx plugin_ in the SonarQube server under the property sonar.cxx.other.rules
+1. Create a XML file describing the rules and place it in code analysis settings of the _cxx plugin_ in the _SonarQube Server_ under the property sonar.cxx.other.rules
    ![UI Settings](images/external-custom-rules-configuation.png)
    Use the format described above. You can import multiple custom rules by clicking the Add value and save the settings
 
@@ -284,7 +284,7 @@ Below you find a list of code analyzers which have already been integrated using
 This will generate the following files:
 <ul>
 <li>
-<b>cpplint.xml</b>: that should be copied to web ui as per above and server restarted after save
+<b>cpplint.xml</b>: that should be copied to _SonarQube UI_ as per above and _SonarQube Server_ restarted after save
 </li>
 <li>
 <b>cpplint_mod.py</b>: that should be used to check the code
@@ -319,7 +319,7 @@ to sonar web ui, as per above and restart server.
 <code>python <a href="">intelInspectorReport_2_cppcheckReport.py</a>
 in.csv out.xml <path to project> <test executable></code>
 The out.xml can be then used during the analysis to feed the Intel Inspector results into
-SonarQube.
+_SonarQube_.
 </li>
 </td>
 </tr>
@@ -328,7 +328,7 @@ SonarQube.
 
 ## Writing your own rules using SSLR, aka custom cxx-rules
 
-You can write custom rules based in SSLR and in Cxx Api, to do this you need to create your own plugin and create a dependency in you pom.xml to the _cxx plugin_ version you are using. And extend your checks with CustomCxxRulesDefinition
+You can write custom rules based in SSLR and in CXX API, to do this you need to create your own plugin and create a dependency in you pom.xml to the _cxx plugin_ version you are using. And extend your checks with CustomCxxRulesDefinition
 
 ```
     <dependency>
@@ -363,7 +363,7 @@ public class MyCustomRulesDefinition extends CustomCxxRulesDefinition {
 ```
 
 ### Installation and usage
-Follows a normal procedure for any SonarQube plugin, drop in extensions/plugins in you Sonar server and restart. After this enable the rules and run a new analysis.
+Follows a normal procedure for any _SonarQube_ plugin, drop in extensions/plugins in you _SonarQube Server_ and restart. After this enable the rules and run a new analysis.
 
 ### Sample code
 You can use the https://github.com/SonarOpenCommunity/cxx-custom-checks-example-plugin as a base for your rules, kudos @felipebz

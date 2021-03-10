@@ -63,10 +63,10 @@ In principle, a distinction can be made between parameters for the configuration
 | key | description |
 | --- | --- |
 | [[sonar.cxx.gcc.encoding]] | Defines the encoding to be used to read the files from `sonar.cxx.gcc.reportPaths` (default is `UTF-8`). |
-| [[sonar.cxx.gcc.regex]] | Java regular expressions to parse the `GCC` warnings. You can use the named-capturing groups `<file>`, `<line>`, `<column>`, `<id>` and `<message>`. |
+| [[sonar.cxx.gcc.regex]] | _Java_ regular expressions to parse the `GCC` warnings. You can use the named-capturing groups `<file>`, `<line>`, `<column>`, `<id>` and `<message>`. |
 | [[sonar.cxx.gcc.reportPaths]] | Comma-separated paths (absolute or relative to the project base directory) to `*.log` files with `GCC` warnings. Ant patterns are accepted for relative paths. |
 | [[sonar.cxx.vc.encoding]] | Defines the encoding to be used to read the files from `sonar.cxx.vc.reportPaths` (default is `UTF-8`). |
-| [[sonar.cxx.vc.regex]] | Java regular expressions to parse the `Visual Studio` warnings. You can use the named-capturing groups `<file>`, `<line>`, `<column>`, `<id>` and `<message>`. |
+| [[sonar.cxx.vc.regex]] | _Java_ regular expressions to parse the `Visual Studio` warnings. You can use the named-capturing groups `<file>`, `<line>`, `<column>`, `<id>` and `<message>`. |
 | [[sonar.cxx.vc.reportPaths]] | Comma-separated paths (absolute or relative to the project base directory) to `*.log` files with `Visual Studio` warnings. Ant patterns are accepted for relative paths. |
 
 ### Tools
