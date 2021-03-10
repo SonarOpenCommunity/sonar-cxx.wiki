@@ -1,6 +1,6 @@
 # Force Include
 
-The C++ community plugin provides _force-including_ of header files. _Force-including_ files is sometimes a useful method for defining macros, types or compiler-specific extensions.
+The _cxx plugin_ provides _force-including_ of header files. _Force-including_ files is sometimes a useful method for defining macros, types or compiler-specific extensions.
 
 This option has the same effect as specifying the file with double quotation marks in an `#include` directive on the first line of every source file  When you add multiple files, they are included in the file to be compiled in the order in which they are listed, from left to right.
 

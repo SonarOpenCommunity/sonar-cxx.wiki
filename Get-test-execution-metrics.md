@@ -1,6 +1,6 @@
-> **This description is only valid for plugin version 1.x**
+> **This description is only valid for _cxx plugin_ version 1.x**
 
-To collect test execution metrics with the C++ Community plugin follow
+To collect test execution metrics with the _cxx plugin_ follow
 the steps below:
 
 1. Get an execution report out of your favorite test framework. See
@@ -24,7 +24,7 @@ conversion. A couple of ready-made stylesheets are available
 ## Simple and detailed modes
 The test execution reports can be imported in two modes: 'simple' and
 'detailed', configurable via the configuration property
-**sonar.cxx.xunit.provideDetails**. In the simple mode, which is the default, the plugin doesn't
+**sonar.cxx.xunit.provideDetails**. In the simple mode, which is the default, the _cxx plugin_ doesn't
 try to assign the testcases found in the execution report to test
 source files in SonarQube, it just aggregates the numbers and assigns
 them to the project, yielding numbers like:
@@ -39,11 +39,11 @@ ability to drill down to test execution details. To also gain it, do the followi
 [SonarQube analysis parameters](http://docs.sonarqube.org/display/SONAR/Analysis+Parameters) for
 details).
 
-2. Now help the plugin to assign the testcases found in the reports to
+2. Now help the _cxx plugin_ to assign the testcases found in the reports to
 the tests you configured in the previous step. There are two ways to
 do that:
 
-a. Check that your test sources can be parsed by the plugin (use the
+a. Check that your test sources can be parsed by the _cxx plugin_ (use the
 log file to control that). Run the analysis and make sure all
 testcases can be assigned, i.e. the log file doesn't contain messages
 like:
@@ -81,7 +81,7 @@ Done right, this allows drilling down to the details:
 ## Supported reports
 JUnitReport is not really a standard. There are many flavors out
 there, which usually differ in subtle details. The reports supported
-by this plugin look like follows:
+by this _cxx plugin_ look like follows:
 
 ```XML
 ...
@@ -111,9 +111,9 @@ For details consult the
 (written using 'Relax NG Compact' syntax)
 
 **Hints:**
-* The *filename* attribute is optional and plugin specific
+* The *filename* attribute is optional and _cxx plugin_ specific
 * The *testsuite*-tags can be nested
-* The root-tag can be also *testsuites*, the plugin just ignores that and processes enclosed *testsuite*-tags.
+* The root-tag can be also *testsuites*, the _cxx plugin_ just ignores that and processes enclosed *testsuite*-tags.
 
 ## Boost reports
 

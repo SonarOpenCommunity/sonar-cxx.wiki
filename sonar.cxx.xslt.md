@@ -2,7 +2,7 @@
 
 The _cxx plugin_ has a built-in [XLS transformation](https://en.wikipedia.org/wiki/XSLT). This is especially handy when XML data needs to be converted before being [[read in with the plugin|Scan Report Files]]. It is ensured that the XLST sensor is executed before the report sensors.
 
-# Configure plugin
+# Configure _cxx plugin_
 
 The XSLT processor takes one or more XML source documents (`.inputs`), plus one XSLT stylesheet (`.stylesheet`), and processes them to produce one or more output documents (`.outputs`). The original document is not changed; rather, a new document is created based on the content of an existing one.
 

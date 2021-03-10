@@ -1,6 +1,6 @@
-> **This description is only valid for plugin version 1.x**
+> **This description is only valid for _cxx plugin_ version 1.x**
 
-To get meaningful *SonarQube* results your code should be syntactically correct code. The C++ community plugin has error recovery on declaration level, but do not expect as much guidance as you can get from a C++ compiler.
+To get meaningful *SonarQube* results your code should be syntactically correct code. The _cxx plugin_ has error recovery on declaration level, but do not expect as much guidance as you can get from a C++ compiler.
 
 **Error recovery:**
 * Syntax errors within a declaration are skipped, analysis is continued with next declaration.

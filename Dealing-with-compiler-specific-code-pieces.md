@@ -1,6 +1,6 @@
-> **This description is only valid for plugin version 1.x**
+> **This description is only valid for _cxx plugin_ version 1.x**
 
-C++ community plugin implements a C++03 and C++11 compatible grammar but most compilers support additional compiler specific extensions. To get no syntax errors and meaningful results you have to workaround these extensions.
+_cxx plugin_ implements a C++ compatible grammar but most compilers support additional compiler specific extensions. To get no syntax errors and meaningful results you have to workaround these extensions.
 
 To keep the compiler grammar as simple as possible it was a conscious design decision to support such extensions mainly with macro definitions and not an extension of the grammar. There are only some exceptions to this, where preprocessor directives won't work, see [[Supported compiler specific extensions]].
 
@@ -39,7 +39,7 @@ struct example {
    int a;
 };
 ```
-There are two ways to add preprocessor directives to the C++ community plugin. Via the ```sonar.cxx.defines``` or the ```sonar.cxx.forceIncludes``` configuration property, see [[Supported configuration properties]] for details. In most cases it is easier to write once a header file for the target build environment and reuse this header file with force include in all projects.
+There are two ways to add preprocessor directives to the _cxx plugin_. Via the ```sonar.cxx.defines``` or the ```sonar.cxx.forceIncludes``` configuration property, see [[Supported configuration properties]] for details. In most cases it is easier to write once a header file for the target build environment and reuse this header file with force include in all projects.
 
 To get an overview about available compiler specific extensions the links below can help you:
 * [Microsoft-Specific Modifiers](http://msdn.microsoft.com/en-us/library/6bh0054z.aspx)

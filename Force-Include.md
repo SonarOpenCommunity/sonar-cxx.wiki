@@ -1,6 +1,6 @@
-> **This description is only valid for plugin version 1.x**
+> **This description is only valid for _cxx plugin_ version 1.x**
 
-The C++ community plugin provides "force-including" of header files. This method of “force-including” files is sometimes a useful way of defining macros, types or compiler built-ins.
+The _cxx plugin_ provides "force-including" of header files. This method of “force-including” files is sometimes a useful way of defining macros, types or compiler built-ins.
 
 This configuration property has the same effect as specifying the file with double quotation marks in an #include directive on the first line of every source file. If you add multiple files they are included in the order they are listed from left to right.
 

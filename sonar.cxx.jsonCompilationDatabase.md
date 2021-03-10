@@ -85,9 +85,9 @@ For global definitions the command object `__global__` is available. Here global
 ]
 ```
 
-# Configure plugin
+# Configure _cxx plugin_
 
-1. First check if the file extensions read in by the plugin are set ([[sonar.cxx.file.suffixes]]).
+1. First check if the file extensions read in by the _cxx plugin_ are set ([[sonar.cxx.file.suffixes]]).
 2. Set the analysis parameter `sonar.cxx.jsonCompilationDatabase` in the configuration file `sonar-project.properties` of your project. You have to define a single file with absolute or relative path (see [[Report Paths]] for more hints).
 3. [Narrowing the Focus](https://docs.sonarqube.org/latest/project-administration/narrowing-the-focus/) gives more hints how to include and exclude files. At least `sonar.sources` must match the contents of the database.
 4. Execute the [SonarScanner](https://docs.sonarqube.org/latest/analysis/scan/sonarscanner/) to transfer the project with the report to the _SonarQube_ server.

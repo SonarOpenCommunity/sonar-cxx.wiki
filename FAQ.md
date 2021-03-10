@@ -1,4 +1,4 @@
-> **This description is only valid for plugin version 1.x**
+> **This description is only valid for _cxx plugin_ version 1.x**
 
 This is the list of frequently asked questions and less frequently given answers:
 
@@ -7,7 +7,7 @@ This is the list of frequently asked questions and less frequently given answers
 **Q: I don't see any violations after running a SonarQube analysis**
 
 **A:** Possible solutions include: 
-* The C++ Community Plugin does not run any static analysis tools itself, make sure that the reports are generated before the analysis (see [[Running tools]]). 
+* The _cxx plugin_ does not run any static analysis tools itself, make sure that the reports are generated before the analysis (see [[Running tools]]). 
 * Be certain the properties are correctly set and the used paths are absolute or relative to the project root.
 * Be sure that the tools are run in the same location as the analysis. And that you don't move reports between locations with different paths. To ensure that you're not facing a path mismatch issue, run the analysis with debug enabled (using -X parameter) and check the output.
 

@@ -1,4 +1,4 @@
-> **This description is only valid for plugin version 1.x**
+> **This description is only valid for _cxx plugin_ version 1.x**
 
 Here is a quick guide how to run the supported analyzers and generate reports such that it fits SonarQube's needs.
 

@@ -1,4 +1,4 @@
-> **This description is only valid for plugin version 1.x**
+> **This description is only valid for _cxx plugin_ version 1.x**
 
 ### Gcov / gcovr
 
@@ -10,7 +10,7 @@
 gcovr -r WHERE_SONAR_SCANNER_WILL_RUN -x --object-directory=ABSOLUTE_PATH_TO_GCOV_FILES_FOLDER > report.xml
 ```
 **Hints:**
-* sonar-cxx plugin requires gcov coverage reports with paths in the generated xml reports.
+* _cxx plugin_ requires gcov coverage reports with paths in the generated xml reports.
 
 ### Bullseye
 Create the XML coverage report with:

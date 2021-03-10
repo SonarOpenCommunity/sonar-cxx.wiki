@@ -1,6 +1,6 @@
-> **This description is only valid for plugin version 1.x**
+> **This description is only valid for _cxx plugin_ version 1.x**
 
-****Note: Defining rules in extensions/rules folder in SonarQube server is no longer supported by this plugin****
+****Note: Defining rules in extensions/rules folder in SonarQube server is no longer supported by the _cxx plugin_****
 
 ## Deprecated: Extending rules in supported code analysers
 
@@ -206,9 +206,9 @@ This method allows the creation of rules on the fly, no need to for server resta
 *These rules can be created using the rest api, see [https://github.com/jmecsoftware/QualityProfileEditorPlugin](https://github.com/jmecsoftware/QualityProfileEditorPlugin "Quality Editor Plugin") as an example*
 
 ## Usage of unsupported code checkers ##
-If you're using a code checker which is **not** supported by the plugin, this feature is for you. It allows to feed violations into SonarQube in a code checker agnostic way. To do this follow the steps below:
+If you're using a code checker which is **not** supported by the _cxx plugin_, this feature is for you. It allows to feed violations into SonarQube in a code checker agnostic way. To do this follow the steps below:
 
-1. Create a XML file describing the rules and place it in code analysis settings of the plugin in the SonarQube server under the property sonar.cxx.other.rules
+1. Create a XML file describing the rules and place it in code analysis settings of the _cxx plugin_ in the SonarQube server under the property sonar.cxx.other.rules
    ![UI Settings](images/external-custom-rules-configuation.png)
    Use the format described above. You can import multiple custom rules by clicking the Add value and save the settings
 
@@ -328,7 +328,7 @@ SonarQube.
 
 ## Writing your own rules using SSLR, aka custom cxx-rules
 
-You can write custom rules based in SSLR and in Cxx Api, to do this you need to create your own plugin and create a dependency in you pom.xml to the Cxx Plugin version you are using. And extend your checks with CustomCxxRulesDefinition
+You can write custom rules based in SSLR and in Cxx Api, to do this you need to create your own plugin and create a dependency in you pom.xml to the _cxx plugin_ version you are using. And extend your checks with CustomCxxRulesDefinition
 
 ```
     <dependency>
@@ -363,7 +363,7 @@ public class MyCustomRulesDefinition extends CustomCxxRulesDefinition {
 ```
 
 ### Installation and usage
-Follows a normal procedure for any Sonar plugin, drop in extensions/plugins in you Sonar server and restart. After this enable the rules and run a new analysis.
+Follows a normal procedure for any SonarQube plugin, drop in extensions/plugins in you Sonar server and restart. After this enable the rules and run a new analysis.
 
 ### Sample code
 You can use the https://github.com/SonarOpenCommunity/cxx-custom-checks-example-plugin as a base for your rules, kudos @felipebz

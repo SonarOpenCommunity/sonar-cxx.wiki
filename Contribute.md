@@ -1,4 +1,4 @@
-> **This description is only valid for plugin version 1.x**
+> **This description is only valid for _cxx plugin_ version 1.x**
 
 **You are welcome to contribute. Help is needed!**
 

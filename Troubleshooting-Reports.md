@@ -1,4 +1,4 @@
-When setting up the plugin and build chain, in the beginning the most common problems are file path issues. Using different tools and build chains, differences in operating systems and _SonarQube_ versions do not make things easier. On this page you will find some hints to get your system up and running.
+When setting up the _cxx plugin_ and build chain, in the beginning the most common problems are file path issues. Using different tools and build chains, differences in operating systems and _SonarQube_ versions do not make things easier. On this page you will find some hints to get your system up and running.
 
 **General report file hints**
 
@@ -31,7 +31,7 @@ _Cppcheck_ example on _Microsoft Windows_ with an relative path. The path is rel
 
 If issues are not displayed, check whether the source file in the report exists on the computer on which the scanner is running.
 
-The scanner always performs an indexing first, where all source files belonging to the plugin are read (see [[sonar.cxx.file.suffixes]]). In a second step, the reports are read and the issues are assigned. If a source file or a line does not exist, no issue will be created.
+The scanner always performs an indexing first, where all source files belonging to the _cxx plugin_ are read (see [[sonar.cxx.file.suffixes]]). In a second step, the reports are read and the issues are assigned. If a source file or a line does not exist, no issue will be created.
 
 If [[debug information is enabled|Get-debug-information]] during scanning, the following entries are in the .LOG file:
 1. indexing took place

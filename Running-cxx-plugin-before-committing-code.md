@@ -1,6 +1,6 @@
-> **This description is only valid for plugin version 1.x**
+> **This description is only valid for _cxx plugin_ version 1.x**
 
-Here we are referring to the rules provided by the plugin, they can be found under the repository ```c++ SonarQube```. **This does not refer to external tools like cppcheck**
+Here we are referring to the rules provided by the _cxx plugin_, they can be found under the repository ```c++ SonarQube```. **This does not refer to external tools like cppcheck**
 
 # Rationale
 Run Cxx checks before committing code, following same approach as SonarLint in visual studio or eclipse.
@@ -9,7 +9,7 @@ Run Cxx checks before committing code, following same approach as SonarLint in v
 Java 7 or above is installed.
 
 # Installation and configuration
-The linter can be download from your SonarQube instance, using the following address: http://localhost:9000/static/cxx/cxx-lint-0.9.5.jar. In this case your SonarQube instance is installed in http://localhost:9000 and the Cxx Plugin version 0.9.5 is installed in server. In case a different version is installed, cxx-lint-0.9.5.jar will become cxx-lint-0.9.6.jar, cxx-lint-0.9.7.jar, etc.
+The linter can be download from your SonarQube instance, using the following address: http://localhost:9000/static/cxx/cxx-lint-0.9.5.jar. In this case your SonarQube instance is installed in http://localhost:9000 and the _cxx plugin_ version 0.9.5 is installed in server. In case a different version is installed, cxx-lint-0.9.5.jar will become cxx-lint-0.9.6.jar, cxx-lint-0.9.7.jar, etc.
 
 Drop the jar in some place that you have access, for example. c:\tools\cxx-lint-0.9.5.jar
 

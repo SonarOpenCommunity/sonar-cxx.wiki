@@ -12,7 +12,7 @@ This _Wiki_ is a knowledge base for the _cxx plugin_. The documents contain info
 * [[Scan Source Code]]
 * [[Scan Report Files]]
 
-# CXX plugin specific extensions
+# _cxx plugin_ specific extensions
 * [[CXX Analysis Parameters]]
 * [[CXX Repositories]]
 * [[CXX Rules]]
@@ -30,7 +30,7 @@ This _Wiki_ is a knowledge base for the _cxx plugin_. The documents contain info
 * [[Troubleshooting Coverage]]  
 * [[Detect and fix parsing errors]]
 
-# Developing the Plugin
+# Developing the _cxx plugin_
 * [Contributing](https://github.com/SonarOpenCommunity/sonar-cxx/blob/master/CONTRIBUTING.md)
 * [[Build the Plugin]]
 * [[Design Guidelines]]

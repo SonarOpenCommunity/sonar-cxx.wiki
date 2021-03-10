@@ -1,4 +1,4 @@
-> **This description is only valid for plugin version 1.x**
+> **This description is only valid for _cxx plugin_ version 1.x**
 
 ### It is not all the same
 
@@ -13,9 +13,9 @@ SonarQube API provides the possibility to set the covered lines (setHits) and co
 
 For more details and exact calculation see [Metric Definitions](http://docs.codehaus.org/display/SONAR/Metric+definitions#Metricdefinitions-Tests) on the SonarQube page.
 
-### Setup the C++ Community Plugin
+### Setup the _cxx plugin_
 
-To collect C++ test coverage metrics with C++ Community Plugin, you have to:
+To collect C++ test coverage metrics with _cxx plugin_, you have to:
 
 1. Create a coverage report with an external tool (or many of them). For some examples how to use your favorite coverage tracer see [[Coverage tracers]].
 2. Configure your project to point to the report and rerun the analysis.
@@ -26,9 +26,9 @@ Three types of test coverage are supported:  _Unit test_, _Integration test_ and
 * **sonar.cxx.coverage.itReportPath** for integration test coverage (until V0.9.8)
 * **sonar.cxx.coverage.overallReportPath** for overall test coverage (until V0.9.8)
 
-The plugin handles the three coverage types independent from each other and will do no aggregation for e.g. overall test coverage. Your external tool suite is responsible for combining the different coverage reports and providing three reports.
+The _cxx plugin_ handles the three coverage types independent from each other and will do no aggregation for e.g. overall test coverage. Your external tool suite is responsible for combining the different coverage reports and providing three reports.
 
-The C++ Community plugin accepts three different formats for the test coverage reports, which will be recognized automatically:
+The _cxx plugin_ accepts three different formats for the test coverage reports, which will be recognized automatically:
 
 * Cobertura XML: the format introduced by [Cobertura](http://cobertura.github.io/cobertura/).
 * The XML format used by [Bullseye](http://www.bullseye.com/).
@@ -37,7 +37,7 @@ The C++ Community plugin accepts three different formats for the test coverage r
 SonarQube V6.7.x will assign zero line coverage to source files without coverage reports, which results in a more realistic overall Technical Debt value. 
 
 ### Notes for BullseyeCoverage users:
-SonarQube <3.2 provides metrics for line coverage and branch coverage. Bullseye users have function and branch/decision coverage instead. The C++ Community plugin converts the branch/decision coverage directly into branch coverage however line coverage is far more complex and cannot be correlated directly into function coverage.
+SonarQube <3.2 provides metrics for line coverage and branch coverage. Bullseye users have function and branch/decision coverage instead. The _cxx plugin_ converts the branch/decision coverage directly into branch coverage however line coverage is far more complex and cannot be correlated directly into function coverage.
 
 Line coverage imported from a bullseye report means than function coverage + line branch coverage (this second occurs since SonarQube will not display branch coverage if there isn't a line it associated with it). This means also that overall coverage will be affected in SonarQube and cannot be compared directly to Bullseye results. The following pictures illustrates this for a small example project.
 

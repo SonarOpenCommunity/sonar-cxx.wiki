@@ -43,9 +43,9 @@ Logging verbosity is set to: Detailed.
   ...
 ```
 
-# Configure plugin
+# Configure _cxx plugin_
 
-1. First check if the file extensions read in by the plugin are set ([[sonar.cxx.file.suffixes]]).
+1. First check if the file extensions read in by the _cxx plugin_ are set ([[sonar.cxx.file.suffixes]]).
 2. Set the analysis parameter `sonar.cxx.msbuild.reportPaths` in the configuration file `sonar-project.properties` of your project. The [[Report Paths]] link describes the configuration options.
 3. Normally the [[File Encoding]] is UTF-8. Use the parameter [[sonar.cxx.msbuild.encoding]] to use another one.
 4. [Narrowing the Focus](https://docs.sonarqube.org/latest/project-administration/narrowing-the-focus/) gives more hints how to include and exclude files. At least `sonar.sources` must match the contents of the database.

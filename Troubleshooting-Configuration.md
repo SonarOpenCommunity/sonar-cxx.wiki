@@ -1,4 +1,4 @@
-When setting up the plugin and build chain, in the beginning the most common problems are file path issues. Using different tools and build chains, differences in operating systems and _SonarQube_ versions do not make things easier. On this page you will find some hints to get your system up and running.
+When setting up the _cxx plugin_ and build chain, in the beginning the most common problems are file path issues. Using different tools and build chains, differences in operating systems and _SonarQube_ versions do not make things easier. On this page you will find some hints to get your system up and running.
 
 In the _SonarQube documentation_ you will find general information about [Analysis Parameters](https://docs.sonarqube.org/latest/analysis/analysis-parameters/). In addition, the following instructions must be observed.
 

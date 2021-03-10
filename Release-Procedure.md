@@ -13,7 +13,7 @@ When time passes and you get the feeling its time for a new release, things are 
   * [Travis CI](https://travis-ci.org/SonarOpenCommunity/sonar-cxx) is green.
   * [AppVeyor CI](https://travis-ci.org/SonarOpenCommunity/sonar-cxx) is green.
   * Additionally: make sure the integration tests do pass for all SQ versions, which are mentioned in the compatibility matrix.
-* The source code quality of the plugin is acceptable.
+* The source code quality of the _cxx plugin_ is acceptable.
   * [Use SonarQube as a tool for that](https://sonarcloud.io/dashboard?id=org.sonarsource.sonarqube-plugins.cxx%3Acxx) is green.
 * The [sample project](https://github.com/SonarOpenCommunity/sonar-cxx/tree/master/sonar-cxx-plugin/src/samples) still works with the latest build.
 * Make sure the sslr-cxx-toolkit works (can be started, parses complex files and doesnt throw exceptions)
@@ -26,11 +26,11 @@ When time passes and you get the feeling its time for a new release, things are 
   * compose a list of fixed bugs
   * compose a list of enhancements
   * don't forget to thank to the contributors
-* change the plugin version in the pom.xml, make sure the version string contains no 'SNAPSHOT'
+* change the _cxx plugin_ version in the pom.xml, make sure the version string contains no 'SNAPSHOT'
 * build and attach the resulting jars to the release on GitHub
 * make a tag in git
-* change the plugin version in the pom.xml to <next-version>-SNAPSHOT
+* change the _cxx plugin_ version in the pom.xml to <next-version>-SNAPSHOT
 * push the changes and the new tag to GitHub
 * publish the release
 * adjust the 'recent release'-Link in Readme.md
-* tweet/Announce
+* tweet/announce

@@ -1,11 +1,11 @@
-Changes on the plugin should follow the below design guidelines:
+Changes on the _cxx plugin_ should follow the below design guidelines:
 
-- the main purpose of the plugin is to forward reports from 3rd party tools to SonarQube
+- the main purpose of the _cxx plugin_ is to forward reports from 3rd party tools to SonarQube
   - we don't like to reinvent the wheel
-- the plugin expects to be fed with syntactically correct code
+- the _cxx plugin_ expects to be fed with syntactically correct code
   - use an external compiler to get detailed syntax and semantic issues
-- the plugin is responsible for syntax highlighting
-- the plugin is responsible to create software metrics
+- the _cxx plugin_ is responsible for syntax highlighting
+- the _cxx plugin_ is responsible to create software metrics
 - we always try to follow the KISS principle
 
 **erroneous configuration:**

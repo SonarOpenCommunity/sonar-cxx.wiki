@@ -1,6 +1,6 @@
-> **This description is only valid for plugin version 1.x**
+> **This description is only valid for _cxx plugin_ version 1.x**
 
-Setting up the plugin and the build chain the most common issues are path issues at the beginning. Using different build chains, differences on the operating systems and the different SonarQube project types are making the things not easier. On this page you find some hints to get your system up and running.
+Setting up the _cxx plugin_ and the build chain the most common issues are path issues at the beginning. Using different build chains, differences on the operating systems and the different SonarQube project types are making the things not easier. On this page you find some hints to get your system up and running.
 
 **General configuration file hints (simple project, single language)**
 
@@ -59,7 +59,7 @@ For more hints see [Analyzing with SonarQube Runner](http://docs.codehaus.org/di
 ```
 Over the last versions there were a lot of changes and fixes
 for multi-module projects. We recommend to use SonarQube 4.5.1 and
-Cxx Plugin 0.9.2 or later.
+_cxx plugin_ 0.9.2 or later.
 ```
 
 A multi-module project consists of different sub-projects (modules) which can be defined by defining
@@ -103,7 +103,7 @@ sonar.sources=sources
 
 **Import reports in multi module configuration**
 
-From version 0.9.3 all reports are looked from the project root, instead of the module base dir. This change makes the plugin behavior consistent between all types of different configurations.
+From version 0.9.3 all reports are looked from the project root, instead of the module base dir. This change makes the _cxx plugin_ behavior consistent between all types of different configurations.
 
 For more hints see [Analyzing with SonarQube Runner](http://docs.codehaus.org/display/SONAR/Analyzing+with+SonarQube+Runner)
 

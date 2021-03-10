@@ -12,13 +12,13 @@ The version 2.0 of the _cxx plugin_ is basically a completely new plugin. In ver
 
 
 **Important: In order not to lose the existing `C++ (Community)` Quality Profiles:**
-1. Create a backup of your Quality Profile before installing the version 2.0 of the plugin.
+1. Create a backup of your Quality Profile before installing the version 2.0 of the _cxx plugin_.
 2. Replace `<language>c++</language>` with `<language>cxx</language>` in the backup file using a text editor.
 3. Install the _cxx plugin_ and restart the SonarQube server
 4. Restore the modified Quality Profile.
 
 **Important: if you are using [[sonar.cxx.other.rules]]:**
-1. Create a backup of your external rules before installing the plugin.
+1. Create a backup of your external rules before installing the _cxx plugin_.
 3. Install the _cxx plugin_ and restart the SonarQube server
 4. On new SonarQube servers restore the external rules before your are scaning a project.
 
@@ -30,11 +30,11 @@ The version 2.0 of the _cxx plugin_ is basically a completely new plugin. In ver
 * The _cxx plugin_ now uses the name `CXX` in the SonarQube UI, the previous name `C++ (Community)` was too long.
 * The configuration settings of the CXX programming language sensor can be found under **Administration > CXX**.
 * The configuration settings of the CXX report file sensors can be found under **Administration > CXX External Analyzers**.
-* **The C plugin is no longer supported.** In the background, only one grammar was used so far and there was only a special treatment for the C++ keywords. The C++ keywords were replaced by a token with underscores (e.g. `class` => `__class__`). This can be easily modeled by yourself using a force-include and defines.
+* **The _C plugin_ is no longer supported.** In the background, only one grammar was used so far and there was only a special treatment for the C++ keywords. The C++ keywords were replaced by a token with underscores (e.g. `class` => `__class__`). This can be easily modeled by yourself using a force-include and defines.
 * The report sensors of the _cxx plugin_ are able to read in C and C++ code. Code read in this way is displayed in SonarQube as the CXX programming language (language key=cxx). In addition, the CXX report sensors also support [SonarCFamily for C/C++](https://www.sonarsource.com/cpp/). Here C++ (language key=cpp) and C (language key=c) are supported. You have to decide which plugin you want to use for [[indexing the source code|Scan Source Code]]. In SonarQube, each file extension must be uniquely assigned to one programming language. When operating several C/C++ plugins in parallel, this must be taken into account during configuration ([[sonar.cxx.file.suffixes]]). Only <ins>one</ins> programming language sensor can read in a source file!
 * rules from external tools are deactivated in **CXX Default Quality Profile** `Sonar way`
   * [[rules from external tools must be activated before usage|Manage-Quality-Profiles]]
-* In the _cxx plugin_, the **names of the configuration properties have been changed** to match the general naming conventions of SonarQube. The plugin checks if old configuration parameters are used and reports this in the LOG file during the scan:
+* In the _cxx plugin_, the **names of the configuration properties have been changed** to match the general naming conventions of SonarQube. The _cxx plugin_ checks if old configuration parameters are used and reports this in the LOG file during the scan:
   - `sonar.cxx.suffixes.headers` => use key `sonar.cxx.file.suffixes` instead.<br>
      For API detection use `sonar.cxx.api.file.suffixes`
   - `sonar.cxx.suffixes.sources` => use key `sonar.cxx.file.suffixes` instead
@@ -76,28 +76,28 @@ The version 2.0 of the _cxx plugin_ is basically a completely new plugin. In ver
 
 * tested and released for **SonarQube 6.7 LTS** with Java 8 and  **SonarQube 7.9 LTS** with Java 11
    - see also [[Compatibility Matrix]] (not tested with Java 9, 10 and 12)
-* rules from external tools are deactivated in plugin default profile
+* rules from external tools are deactivated in _cxx plugin_ default profile
   * **[rules from external tools must be activated before usage now](https://github.com/SonarOpenCommunity/sonar-cxx/wiki/Activate-quality-rules)**
 * **customRules** no more supported
 * **cxx-lint** tool no more supported
-* Usage of C plugin in parallel.
-  * Please keep in mind that the C plugin is still experimental.
-  * You can use all cxx configuration properties also for the C plugin: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
+* Usage of _C plugin_ in parallel.
+  * Please keep in mind that the _C plugin_ is still experimental.
+  * You can use all cxx configuration properties also for the _C plugin_: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
   * You have to set specific (different) file extensions in `sonar.cxx.suffixes.sources` and `sonar.c.suffixes.sources`.
-  * Set `sonar.cxx.cFilesPatterns` in the C plugin configuration only (but not in the Cxx plugin configuration).
+  * Set `sonar.cxx.cFilesPatterns` in the _C plugin_ configuration only (but not in the _cxx plugin_ configuration).
 * Json compilation database support `sonar.cxx.jsonCompilationDatabase` is also experimental only
 
 # Upgrade to 1.3.1
 
 * tested and released for **SonarQube 6.7 LTS** with Java 8 and  **SonarQube 7.9 LTS** with Java 11
    - see also [[Compatibility Matrix]] (not tested with Java 9, 10 and 12)
-* rules from external tools are deactivated in plugin default profile
+* rules from external tools are deactivated in _cxx plugin_ default profile
   * **[rules from external tools must be activated before usage now](https://github.com/SonarOpenCommunity/sonar-cxx/wiki/Activate-quality-rules)**
-* Usage of C plugin in parallel.
-  * Please keep in mind that the C plugin is still experimental.
-  * You can use all cxx configuration properties also for the C plugin: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
+* Usage of _C plugin_ in parallel.
+  * Please keep in mind that the _C plugin_ is still experimental.
+  * You can use all cxx configuration properties also for the _C plugin_: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
   * You have to set specific (different) file extensions in `sonar.cxx.suffixes.sources` and `sonar.c.suffixes.sources`.
-  * Set `sonar.cxx.cFilesPatterns` in the C plugin configuration only (but not in the Cxx plugin configuration).
+  * Set `sonar.cxx.cFilesPatterns` in the _C plugin_ configuration only (but not in the _cxx plugin_ configuration).
 * Json compilation database support `sonar.cxx.jsonCompilationDatabase` is also experimental only
 
 # Upgrade to 1.3.0
@@ -107,13 +107,13 @@ The version 2.0 of the _cxx plugin_ is basically a completely new plugin. In ver
 * static code analysis checks are removed:
   * BooleanEqualityComparisonCheck, CollapsibleIfCandidateCheck, CommentedCodeCheck, HardcodedAccountCheck, HardcodedIpCheck, MagicNumberCheck, MissingCurlyBracesCheck, NestedStatementsCheck, ReservedNamesCheck, SafetyTagCheck, StringLiteralDuplicatedCheck, SwitchLastCaseIsDefaultCheck, UnnamedNamespaceInHeaderCheck, UseCorrectIncludeCheck, UseCorrectTypeCheck, UselessParenthesesCheck, UsingNamespaceInHeaderCheck
   * use external tools like CppCheck, Clang, .... instead
-* cxx-lint tool is no more part of cxx plugin
+* cxx-lint tool is no more part of _cxx plugin_
 * project's duplication density value will likely rise with SQ 7.8 (SONAR-12188)
-* Usage of C plugin in parallel.
-  * Please keep in mind that the C plugin is still experimental.
-  * You can use all cxx configuration properties also for the C plugin: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
+* Usage of _C plugin_ in parallel.
+  * Please keep in mind that the _C plugin_ is still experimental.
+  * You can use all cxx configuration properties also for the _C plugin_: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
   * You have to set specific (different) file extensions in `sonar.cxx.suffixes.sources` and `sonar.c.suffixes.sources`.
-  * Set `sonar.cxx.cFilesPatterns` in the C plugin configuration only (but not in the Cxx plugin configuration).
+  * Set `sonar.cxx.cFilesPatterns` in the _C plugin_ configuration only (but not in the _cxx plugin_ configuration).
 * Json compilation database support `sonar.cxx.jsonCompilationDatabase` is also experimental only
 
 # Upgrade to 1.2.2
@@ -121,11 +121,11 @@ The version 2.0 of the _cxx plugin_ is basically a completely new plugin. In ver
 * Compatible with SonarQube 6.7 LTS, 7.0, 7.1, 7.2, 7.3, 7.4, 7.5 and 7.6
 * Java Runtime Environment 8 is supported (Java 9 is not supported).
 * Optimized AST: some nodes are removed from AST. Please verify user defined checks and XPath expressions if they are still working.
-* Usage of C plugin in parallel.
-  * Please keep in mind that the C plugin is still experimental.
-  * You can use all cxx configuration properties also for the C plugin: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
+* Usage of _C plugin_ in parallel.
+  * Please keep in mind that the _C plugin_ is still experimental.
+  * You can use all cxx configuration properties also for the _C plugin_: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
   * You have to set specific (different) file extensions in `sonar.cxx.suffixes.sources` and `sonar.c.suffixes.sources`.
-  * Set `sonar.cxx.cFilesPatterns` in the C plugin configuration only (but not in the Cxx plugin configuration).
+  * Set `sonar.cxx.cFilesPatterns` in the _C plugin_ configuration only (but not in the _cxx plugin_ configuration).
 * Json compilation database support `sonar.cxx.jsonCompilationDatabase` is also experimental only
   * `sonar.cxx.scanOnlySpecifiedSources` is no more supported. There were conflicts with `sonar.sources` and `sonar.tests`.
 
@@ -137,11 +137,11 @@ The version 2.0 of the _cxx plugin_ is basically a completely new plugin. In ver
 * Cognitive Complexity support. There are two known limitations:
    * recursion is not handled
    * cognitive complexity per file is not available (Metrics/Coverage/Cognitive Complexity)
-* Usage of C plugin in parallel.
-  * Please keep in mind that the C plugin is still experimental.
-  * You can use all cxx configuration properties also for the C plugin: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
+* Usage of _C plugin_ in parallel.
+  * Please keep in mind that the _C plugin_ is still experimental.
+  * You can use all cxx configuration properties also for the _C plugin_: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
   * You have to set specific (different) file extensions in `sonar.cxx.suffixes.sources` and `sonar.c.suffixes.sources`.
-  * Set `sonar.cxx.cFilesPatterns` in the C plugin configuration only (but not in the Cxx plugin configuration).
+  * Set `sonar.cxx.cFilesPatterns` in the _C plugin_ configuration only (but not in the _cxx plugin_ configuration).
 * Json compilation database support `sonar.cxx.jsonCompilationDatabase` is also experimental only
   * `sonar.cxx.scanOnlySpecifiedSources` is no more supported. There were conflicts with `sonar.sources` and `sonar.tests`.
 
@@ -149,7 +149,7 @@ The version 2.0 of the _cxx plugin_ is basically a completely new plugin. In ver
 
 * Compatible with SonarQube 6.7 LTS, 7.0, 7.1, 7.2, 7.3 and 7.4
 * Java Runtime Environment 8 is supported (Java 9 is not supported).
-* Ensure that a rule is enabled if you get no results. In new SQ versions the default profile is read-only. The cxx plugin does not enable all rules per default.
+* Ensure that a rule is enabled if you get no results. In new SQ versions the default profile is read-only. The _cxx plugin_ does not enable all rules per default.
 * GCC and MSVC compiler sensor can be used at the same time now
   - **BREAKING CHANGE :** `sonar.cxx.compiler` settings are no more supported!
      - use `sonar.cxx.vc` to read MSVC reports
@@ -172,11 +172,11 @@ The version 2.0 of the _cxx plugin_ is basically a completely new plugin. In ver
 * Cognitive Complexity support. There are two known limitations:
    * recursion is not handled
    * cognitive complexity per file is not available (Metrics/Coverage/Cognitive Complexity)
-* Usage of C plugin in parallel.
-  * Please keep in mind that the C plugin is still experimental.
-  * You can use all cxx configuration properties also for the C plugin: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
+* Usage of _C plugin_ in parallel.
+  * Please keep in mind that the _C plugin_ is still experimental.
+  * You can use all cxx configuration properties also for the _C plugin_: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
   * You have to set specific (different) file extensions in `sonar.cxx.suffixes.sources` and `sonar.c.suffixes.sources`.
-  * Set `sonar.cxx.cFilesPatterns` in the C plugin configuration only (but not in the Cxx plugin configuration).
+  * Set `sonar.cxx.cFilesPatterns` in the _C plugin_ configuration only (but not in the _cxx plugin_ configuration).
 * Json compilation database support `sonar.cxx.jsonCompilationDatabase` is also experimental only
   * `sonar.cxx.scanOnlySpecifiedSources` is no more supported. There were conflicts with `sonar.sources` and `sonar.tests`.
 
@@ -184,15 +184,15 @@ The version 2.0 of the _cxx plugin_ is basically a completely new plugin. In ver
 
 * Compatible with SonarQube 6.7 LTS, 7.0, 7.1 and 7.2
 * Java Runtime Environment 8 is supported (Java 9 is not supported).
-* Ensure that a rule is enabled if you get no results. In new SQ versions the default profile is read-only. The cxx plugin does not enable all rules per default.
+* Ensure that a rule is enabled if you get no results. In new SQ versions the default profile is read-only. The _cxx plugin_ does not enable all rules per default.
 * Cognitive Complexity support. There are two known limitations:
    * recursion is not handled
    * cognitive complexity per file is not available (Metrics/Coverage/Cognitive Complexity)
-* Usage of C plugin in parallel.
-  * Please keep in mind that the C plugin is still experimental.
-  * You can use all cxx configuration properties also for the C plugin: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
+* Usage of _C plugin_ in parallel.
+  * Please keep in mind that the _C plugin_ is still experimental.
+  * You can use all cxx configuration properties also for the _C plugin_: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
   * You have to set specific file extensions in `sonar.cxx.suffixes.sources` and `sonar.c.suffixes.sources`.
-  * `sonar.cxx.cFilesPatterns` should be set in the C plugin configuration but not in the Cxx plugin configuration.
+  * `sonar.cxx.cFilesPatterns` should be set in the _C plugin_ configuration but not in the _cxx plugin_ configuration.
 * Json compilation database support `sonar.cxx.jsonCompilationDatabase` is also experimental only
   * `sonar.cxx.scanOnlySpecifiedSources` is no more supported. There were conflicts with `sonar.sources` and `sonar.tests`.
 
@@ -200,15 +200,15 @@ The version 2.0 of the _cxx plugin_ is basically a completely new plugin. In ver
 
 * Compatible with SonarQube 6.7 LTS, 7.0 and 7.1
 * Java Runtime Environment 8 is supported (Java 9 is not support).
-* Ensure that a rule is enabled if you get no results. In new SQ versions the default profile is read-only. The cxx plugin does not enable all rules per default.
+* Ensure that a rule is enabled if you get no results. In new SQ versions the default profile is read-only. The _cxx plugin_ does not enable all rules per default.
 * Cognitive Complexity support. There are two known limitations:
    * recursion is not handled
    * cognitive complexity per file is not available (Metrics/Coverage/Cognitive Complexity)
-* Usage of C plugin in parallel.
-  * Please keep in mind that the C plugin is still experimental.
-  * You can use all cxx configuration properties also for the C plugin: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
+* Usage of _C plugin_ in parallel.
+  * Please keep in mind that the _C plugin_ is still experimental.
+  * You can use all cxx configuration properties also for the _C plugin_: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
   * You have to set specific file extensions in `sonar.cxx.suffixes.sources` and `sonar.c.suffixes.sources`.
-  * `sonar.cxx.cFilesPatterns` should be set in the C plugin configuration but not in the Cxx plugin configuration.
+  * `sonar.cxx.cFilesPatterns` should be set in the _C plugin_ configuration but not in the _cxx plugin_ configuration.
 * Json compilation database support `sonar.cxx.jsonCompilationDatabase` is also experimental only
   * `sonar.cxx.scanOnlySpecifiedSources` is no more supported. There were conflicts with `sonar.sources` and `sonar.tests`.
 
@@ -216,41 +216,41 @@ The version 2.0 of the _cxx plugin_ is basically a completely new plugin. In ver
 
 * Compatible with SonarQube 6.7 LTS
 * Java Runtime Environment 8 is supported (Java 9 is not support).
-* Ensure that a rule is enabled if you get no results. In new SQ versions the default profile is read-only. The cxx plugin does not enable all rules per default.
+* Ensure that a rule is enabled if you get no results. In new SQ versions the default profile is read-only. The _cxx plugin_ does not enable all rules per default.
 * There are some changes in the SQ core API, **starting with SQ 6.2:**
    * The property `sonar.cxx.forceZeroCoverage` is no more supported. There is now a SQ core support basing on `EXECUTABLE_LINES_DATA`.
    * Calculation of coverage values is slightly different now (coverage is typically a little bit higher).
 * `sonar.cxx.coverage.itReportPath` and `sonar.cxx.coverage.overallReportPath` are no more supported by the SQ core. There is no replacement available.
-   * Documentation metrics are no more supported by SQ. We added plugin specific metrics for `PUBLIC_API`, `PUBLIC_DOCUMENTED_API_DENSITY`, `PUBLIC_UNDOCUMENTED_API` as replacement. History of SQ values is lost.
+   * Documentation metrics are no more supported by SQ. We added _cxx plugin_ specific metrics for `PUBLIC_API`, `PUBLIC_DOCUMENTED_API_DENSITY`, `PUBLIC_UNDOCUMENTED_API` as replacement. History of SQ values is lost.
    * the following metrics are no more supported: `FILE_COMPLEXITY_DISTRIBUTION`, `COMPLEXITY_IN_FUNCTIONS`, `COMPLEXITY_IN_CLASSES` and `FUNCTION_COMPLEXITY_DISTRIBUTION`
 * Cognitive Complexity support. There are two known limitations:
    * recursion is not handled
    * cognitive complexity per file is not available (Metrics/Coverage/Cognitive Complexity)
-* Usage of C plugin in parallel.
-  * Please keep in mind that the C plugin is still experimental.
-  * You can use all cxx configuration properties also for the C plugin: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
+* Usage of _C plugin_ in parallel.
+  * Please keep in mind that the _C plugin_ is still experimental.
+  * You can use all cxx configuration properties also for the _C plugin_: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
   * You have to set specific file extensions in `sonar.cxx.suffixes.sources` and `sonar.c.suffixes.sources`.
-  * `sonar.cxx.cFilesPatterns` should be set in the C plugin configuration but not in the Cxx plugin configuration.
+  * `sonar.cxx.cFilesPatterns` should be set in the _C plugin_ configuration but not in the _cxx plugin_ configuration.
 * Json compilation database support `sonar.cxx.jsonCompilationDatabase` is also experimental only
 
 # Upgrade to 0.9.8
 
 * Compatible with SonarQube 5.6 LTS, 6.0, 6.1, 6.2, 6.3, 6.4, 6.5, 6.6, 6.7 LTS
 * Java Runtime Environment 8 is supported (Java 9 is not support).
-* Ensure that a rule is enabled if you get no results. In new SQ versions the default profile is read-only. The cxx plugin does not enable all rules per default.
+* Ensure that a rule is enabled if you get no results. In new SQ versions the default profile is read-only. The _cxx plugin_ does not enable all rules per default.
 * There are some changes in the SQ core API, **starting with SQ 6.2:**
    * The property `sonar.cxx.forceZeroCoverage` is no more supported. There is now a SQ core support basing on `EXECUTABLE_LINES_DATA`.
    * Calculation of coverage values is slightly different now (coverage is typically a little bit higher).
    * `sonar.cxx.coverage.itReportPath` and `sonar.cxx.coverage.overallReportPath` are no more supported by the SQ core. There is no replacement available.
-   * Documentation metrics are no more supported by SQ. We added plugin specific metrics for `PUBLIC_API`, `PUBLIC_DOCUMENTED_API_DENSITY`, `PUBLIC_UNDOCUMENTED_API` as replacement. History of SQ values is lost.
+   * Documentation metrics are no more supported by SQ. We added _cxx plugin_ specific metrics for `PUBLIC_API`, `PUBLIC_DOCUMENTED_API_DENSITY`, `PUBLIC_UNDOCUMENTED_API` as replacement. History of SQ values is lost.
 * Cognitive Complexity support. There are two known limitations:
    * recursion is not handled
    * cognitive complexity per file is not available (Metrics/Coverage/Cognitive Complexity)
-* Usage of C plugin in parallel.
-  * Please keep in mind that the C plugin is still experimental.
-  * You can use all cxx configuration properties also for the C plugin: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
+* Usage of _C plugin_ in parallel.
+  * Please keep in mind that the _C plugin_ is still experimental.
+  * You can use all cxx configuration properties also for the _C plugin_: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
   * You have to set specific file extensions in `sonar.cxx.suffixes.sources` and `sonar.c.suffixes.sources`.
-  * `sonar.cxx.cFilesPatterns` should be set in the C plugin configuration but not in the Cxx plugin configuration.
+  * `sonar.cxx.cFilesPatterns` should be set in the _C plugin_ configuration but not in the _cxx plugin_ configuration.
 * Json compilation database support `sonar.cxx.jsonCompilationDatabase` is also experimental only
 
 # Upgrade to 0.9.7
@@ -301,7 +301,7 @@ The version 2.0 of the _cxx plugin_ is basically a completely new plugin. In ver
 * Since SonarQube 5.0, there is a built-in support for SCM information on source files. In case you don't want to use it set `sonar.scm.disabled=true` to your project configuration to disable [SCM support](http://docs.sonarqube.org/display/SONAR/SCM+support).
 * Support of new syntax highlighter API ([SONAR-3893](https://jira.codehaus.org/browse/SONAR-3893)): Formatting of source code is different.
 * Cppcheck/inconclusive messages: there is [inconclusive] at the beginning of the message now.
-* C++ Community plugin rules visible under 'c++ SonarQube'. Some of the rules has changed rule keys. Especially template rules are not activated by default. Please check listed rules below if they have the same state in your profile as before:
+* _cxx plugin_ rules visible under 'c++ SonarQube'. Some of the rules has changed rule keys. Especially template rules are not activated by default. Please check listed rules below if they have the same state in your profile as before:
   * FileCyclomaticComplexity => FileComplexity
   * InvalidFileEncoding => FileEncoding
   * UseFileHeader => FileHeader

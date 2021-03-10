@@ -17,7 +17,7 @@ The parameter `sonar.cxx.errorRecoveryEnabled` has impact on [[scanning the sour
    - **erroneous reports**: an error in a report file stops the analysis
    - **source code parsing:** the analysis of the source code file fails after a syntax error, the whole source code file is ignored
 
-# Configure plugin
+# Configure _cxx plugin_
 
 The configuration of the error recovery mode parameter is done with `sonar.cxx.errorRecoveryEnabled` in the configuration file `sonar-project.properties` or SonarQube UI.
 

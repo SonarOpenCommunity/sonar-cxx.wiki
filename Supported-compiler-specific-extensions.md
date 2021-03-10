@@ -1,6 +1,6 @@
-> **This description is only valid for plugin version 1.x**
+> **This description is only valid for _cxx plugin_ version 1.x**
 
-C++ community plugin implements a C++03 and C++11 compatible grammar. Additional below listed compiler specific extensions are supported:
+_cxx plugin_ implements a C++ compatible grammar. Additional below listed compiler specific extensions are supported:
 
 ### Preprocessor
 
@@ -124,7 +124,7 @@ __asm {
    shl eax, cl
 }
 __asm mov array[6], bx ;
-__asm mov array[6], bx // without ; at the end is currently not supported by Cxx Plugin
+__asm mov array[6], bx // without ; at the end is currently not supported by cxx plugin
 ```
 
 

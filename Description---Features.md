@@ -1,9 +1,9 @@
-> **This description is only valid for plugin version 1.x**
+> **This description is only valid for _cxx plugin_ version 1.x**
 
 This is a [SonarQube](http://www.sonarqube.org/) plugin, which adds support for C++ language. It provides following features:
 
 - A full stack of components (preprocessor, lexer and parser) needed to parse, create a model and analyse your sources.
-- A parse error recovery, which allows the plugin to skip only those units of code which could not be parsed successfully (experimental).
+- A parse error recovery, which allows the _cxx plugin_ to skip only those units of code which could not be parsed successfully (experimental).
 - A nearly complete support of the standards C++03 and C++11, support for a few GNU and Microsoft extensions.
 - Support for the [multi-language feature](http://www.sonarqube.org/at-long-last-sonarqube-is-a-true-polyglot/) found in SonarQube >= 4.2
 - Calculation of various size metrics (Number of lines/statements/classes/methods, LOC etc.)
@@ -27,7 +27,7 @@ This is a [SonarQube](http://www.sonarqube.org/) plugin, which adds support for 
 - Calculation of package cycles and package tangle index
 
 ## Dependencies
-The plugin doesn't have obligatory dependencies.
+The _cxx plugin_ doesn't have obligatory dependencies.
 
 However, you may need the following tools in order to extend 
 the amount of metrics collected:
@@ -42,7 +42,7 @@ the amount of metrics collected:
 
 ## Known Limitations
 - Not all of C++ can be parsed by now. You may hit parse errors when analyzing your project.
-- The plugin expects to be fed with syntactically correct code. This is a conscious design decision: we do not want to reimplement a compiler and try to follow the KISS principle. Do not expect as much guidance as you can get from a c++ compiler.
-- The plugin doesn't know about standard include paths. You have to configure them manually using the property **sonar.cxx.includeDirectories**
+- The _cxx plugin_ expects to be fed with syntactically correct code. This is a conscious design decision: we do not want to reimplement a compiler and try to follow the KISS principle. Do not expect as much guidance as you can get from a c++ compiler.
+- The _cxx plugin_ doesn't know about standard include paths. You have to configure them manually using the property **sonar.cxx.includeDirectories**
 - Have also a look at the [issue tracker](https://github.com/wenns/sonar-cxx/issues?state=open)
  

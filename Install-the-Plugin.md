@@ -12,7 +12,7 @@
 - Download one of the [released](https://github.com/SonarOpenCommunity/sonar-cxx/releases) JAR packages and copy it into the `SONARQUBE_HOME/extensions/plugins` directory.    Details can be found under [Install a Plugin, Manual Installation](https://docs.sonarqube.org/latest/setup/install-plugin/).
    - `sonar-cxx-plugin-x.y.z.jar`: is the CXX plugin
 
-- Restart the _SonarQube_ server to load and activate the plugin.
+- Restart the _SonarQube_ server to load and activate the _cxx plugin_.
 
 - Navigate to the [Marketplace](https://docs.sonarqube.org/latest/instance-administration/marketplace/) inside of _SonarQube_ (**Administration > Marketplace**). The _Marketplace_ should list `CXX (Community)` on the `Installed` tab.
 

@@ -1,9 +1,9 @@
-> **This description is only valid for plugin version 1.x**
+> **This description is only valid for _cxx plugin_ version 1.x**
 
-The C++ Community Plugin uses the following properties during analysis. See [here](
-https://docs.sonarqube.org/latest/analysis/overview/) for the ways how to pass them to the plugin.
+The _cxx plugin_ uses the following properties during analysis. See [here](
+https://docs.sonarqube.org/latest/analysis/overview/) for the ways how to pass them to the _cxx plugin_.
 
-Beside the general SonarQube [Analysis Parameters](https://docs.sonarqube.org/latest/analysis/analysis-parameters/) the latest released plugin supports the parameter below:
+Beside the general SonarQube [Analysis Parameters](https://docs.sonarqube.org/latest/analysis/analysis-parameters/) the latest released _cxx plugin_ supports the parameter below:
 
 * [sonar.cxx.suffixes.sources](https://github.com/SonarOpenCommunity/sonar-cxx/wiki/Supported-configuration-properties#sonarcxxsuffixessources)
 * [sonar.cxx.suffixes.headers](https://github.com/SonarOpenCommunity/sonar-cxx/wiki/Supported-configuration-properties#sonarcxxsuffixesheaders)
@@ -78,8 +78,8 @@ ___
 <br>
 *Default:* `---`
 
-Comma separated list of directories where the plugin will be looking for included files.
-* Note: the plugin doesn't know any standard include paths. If they should be used, configure them manually using this property.
+Comma separated list of directories where the _cxx plugin_ will be looking for included files.
+* Note: the _cxx plugin_ doesn't know any standard include paths. If they should be used, configure them manually using this property.
 
 <br>
 <br>
@@ -534,7 +534,7 @@ ___
 <br>
 *Default:* `---`
 
-Enable Sonar C++ analysis to utilize JSON compilation database support. Specifies file to be used as JSON compilation database. JSON compilation database is used to improve C++ symbol and include directory knowledge. Sonar C++ plugin also supports extension to allow importing of used compiler's internal symbols and includes.
+Enable Sonar C++ analysis to utilize JSON compilation database support. Specifies file to be used as JSON compilation database. JSON compilation database is used to improve C++ symbol and include directory knowledge. _cxx plugin_ also supports extension to allow importing of used compiler's internal symbols and includes.
 
 For more information please see: [JSON compilation database format specification support](https://github.com/SonarOpenCommunity/sonar-cxx/wiki/Compilers#json-compilation-database-format-specification-support)
 <br>
@@ -549,7 +549,7 @@ ___
 <br>
 *History:* `no more supported with v1.0.0+`
 
-When using JSON compilation database support limit Sonar C++ plugin analysis to specified files in JSON compilation database. This setting can be used to limit analysis to only compiled files.
+When using JSON compilation database support limit _cxx plugin_ analysis to specified files in JSON compilation database. This setting can be used to limit analysis to only compiled files.
 <br>
 <br>
 *Example:*
@@ -611,31 +611,31 @@ Function size threshold to consider a function to be too big. The threshold is f
      * use `sonar.cxx.gcc` to read GCC reports
      * use `sonar.cxx.msbuild` to read includes and defines from MSBuild log file
 * Setting `sonar.cxx.missingIncludeWarnings` is no more available. Turn debug info on to get information.
-* Usage of C plugin in parallel.
-  * Please keep in mind that the C plugin is still experimental.
-  * You can use all cxx configuration properties also for the C plugin: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
+* Usage of _C plugin_ in parallel.
+  * Please keep in mind that the _C plugin_ is still experimental.
+  * You can use all cxx configuration properties also for the _C plugin_: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
   * You have to set specific (different) file extensions in `sonar.cxx.suffixes.sources` and `sonar.c.suffixes.sources`.
-  * Set `sonar.cxx.cFilesPatterns` in the C plugin configuration (but not in the Cxx plugin configuration).
+  * Set `sonar.cxx.cFilesPatterns` in the _C plugin_ configuration (but not in the _cxx plugin_ configuration).
 * Json compilation database support `sonar.cxx.jsonCompilationDatabase` is experimental only
 
 **Hints V1.1.0:**
 
-* Usage of C plugin in parallel.
-  * Please keep in mind that the C plugin is still experimental.
-  * You can use all cxx configuration properties also for the C plugin: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
+* Usage of _C plugin_ in parallel.
+  * Please keep in mind that the _C plugin_ is still experimental.
+  * You can use all cxx configuration properties also for the _C plugin_: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
   * You have to set specific file extensions in `sonar.cxx.suffixes.sources` and `sonar.c.suffixes.sources`.
-  * `sonar.cxx.cFilesPatterns` should be set in the C plugin configuration but not in the Cxx plugin configuration.
+  * `sonar.cxx.cFilesPatterns` should be set in the _C plugin_ configuration but not in the _cxx plugin_ configuration.
 * Json compilation database support `sonar.cxx.jsonCompilationDatabase` is also experimental only
   * `sonar.cxx.scanOnlySpecifiedSources` is no more supported. There were conflicts with `sonar.sources` and `sonar.tests`.
 * new configuration properties: `sonar.cxx.funccomplexity.threshold` and `sonar.cxx.funcsize.threshold`
 
 **Hints V1.0.0:**
 
-* Usage of C plugin in parallel.
-  * Please keep in mind that the C plugin is still experimental.
-  * You can use all cxx configuration properties also for the C plugin: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
+* Usage of _C plugin_ in parallel.
+  * Please keep in mind that the _C plugin_ is still experimental.
+  * You can use all cxx configuration properties also for the _C plugin_: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
   * You have to set specific file extensions in `sonar.cxx.suffixes.sources` and `sonar.c.suffixes.sources`.
-  * `sonar.cxx.cFilesPatterns` should be set in the C plugin configuration but not in the Cxx plugin configuration.
+  * `sonar.cxx.cFilesPatterns` should be set in the _C plugin_ configuration but not in the _cxx plugin_ configuration.
 * Json compilation database support `sonar.cxx.jsonCompilationDatabase` is also experimental only
   * `sonar.cxx.scanOnlySpecifiedSources` is no more supported. There were conflicts with `sonar.sources` and `sonar.tests`.
 
@@ -643,11 +643,11 @@ Function size threshold to consider a function to be too big. The threshold is f
 * There are some changes in the SQ core API, **starting with SQ 6.2:**
    * The property `sonar.cxx.forceZeroCoverage` is no more supported. There is now a SQ core support basing on `EXECUTABLE_LINES_DATA`.
 * `sonar.cxx.coverage.itReportPath` and `sonar.cxx.coverage.overallReportPath` are no more supported by the SQ core. There is no replacement available.
-* Usagage of C plugin in parallel.
-  * Please keep in mind that the C plugin is still experimental.
-  * You can use all cxx configuration properties also for the C plugin: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
+* Usagage of _C plugin_ in parallel.
+  * Please keep in mind that the _C plugin_ is still experimental.
+  * You can use all cxx configuration properties also for the _C plugin_: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
   * You have to set specific file extensions in `sonar.cxx.suffixes.sources`.
-  * `sonar.cxx.cFilesPatterns` should be set in the C plugin configuration but not in the Cxx plugin configuration.
+  * `sonar.cxx.cFilesPatterns` should be set in the _C plugin_ configuration but not in the _cxx plugin_ configuration.
 * Json compilation database support `sonar.cxx.jsonCompilationDatabase` is also experimental only.
 
 **Hints V0.9.8:**
@@ -658,11 +658,11 @@ Function size threshold to consider a function to be too big. The threshold is f
 * There are some changes in the SQ core API, **starting with SQ 6.2:**
    * The property `sonar.cxx.forceZeroCoverage` is no more supported. There is now a SQ core support basing on `EXECUTABLE_LINES_DATA`.
 * `sonar.cxx.coverage.itReportPath` and `sonar.cxx.coverage.overallReportPath` are no more supported by the SQ core. There is no replacement available.
-* Usagage of C plugin in parallel.
-  * Please keep in mind that the C plugin is still experimental.
-  * You can use all cxx configuration properties also for the C plugin: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
+* Usagage of _C plugin_ in parallel.
+  * Please keep in mind that the _C plugin_ is still experimental.
+  * You can use all cxx configuration properties also for the _C plugin_: use `sonar.c.xxx` instead of `sonar.cxx.xxx`
   * You have to set specific file extensions in `sonar.cxx.suffixes.sources`.
-  * `sonar.cxx.cFilesPatterns` should be set in the C plugin configuration but not in the Cxx plugin configuration.
+  * `sonar.cxx.cFilesPatterns` should be set in the _C plugin_ configuration but not in the _cxx plugin_ configuration.
 * Json compilation database support `sonar.cxx.jsonCompilationDatabase` is also experimental only.
 
 **Hints V0.9.7:**
