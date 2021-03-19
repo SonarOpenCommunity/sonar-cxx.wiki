@@ -1,22 +1,22 @@
 ***
-                     Before you start, back up your _SonarQube Database_.
+                     Before you start, back up your SonarQube Database.
           Upgrade problems are rare, but you'll want the backup if anything does happen.
 ***
 
 - Use the _cxx plugin_ [[Compatibility Matrix]] to select the correct plugin version for the _SonarQube_ version you are using. _SonarQube_ versions are based on different Java versions and also have different APIs and UIs.
 
-  > **Hint:** The _CXX plugin_ competes with the _SonarCFamily plugin_ and is therefore not supported by _SonarSource_ in the Marketplace.
+  > **Hint:** The _cxx plugin_ competes with the _SonarCFamily plugin_ and is therefore not supported by _SonarSource_ in the Marketplace.
 
 - Before upgrading an existing version, be sure to read [[Upgrade-the-Plugin]].
 
 - Download one of the [released](https://github.com/SonarOpenCommunity/sonar-cxx/releases) JAR packages and copy it into the `SONARQUBE_HOME/extensions/plugins` directory.    Details can be found under [Install a Plugin, Manual Installation](https://docs.sonarqube.org/latest/setup/install-plugin/).
-   - `sonar-cxx-plugin-x.y.z.jar`: is the CXX plugin
+   - `sonar-cxx-plugin-x.y.z.jar`: is the _cxx plugin_
 
 - Restart the _SonarQube Server_ to load and activate the _cxx plugin_.
 
 - Navigate to the [Marketplace](https://docs.sonarqube.org/latest/instance-administration/marketplace/) inside of _SonarQube_ (**Administration > Marketplace**). The _Marketplace_ should list `CXX (Community)` on the `Installed` tab.
 
-- Discover and update the CXX-specific properties in: **Administration > General Settings > CXX** and **Administration > General Settings > CXX External Analyzers**
+- Discover and update the CXX-specific properties in: **Administration > General Settings > CXX** and **Administration > General Settings > CXX External Analyzers**.
 
 - If you use the [[sonar.cxx.other.reportPaths]] sensor, you should configure the rules before scanning for the first time. Otherwise, any existing issues will be closed and displayed later in _New Code_.
 
