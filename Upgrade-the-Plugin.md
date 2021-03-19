@@ -26,7 +26,7 @@ The version 2.0 of the _cxx plugin_ is basically a completely new plugin. In ver
 * tested and released for **SonarQube 8.7 LTS** with **Java 11** (older versions are no more supported)
   - see also [[Compatibility Matrix]]
 * The _cxx plugin_ uses a **new language key**: `cxx`. The old language key `c++` caused problems with its special characters. This leads to the fact that source code and issues are generally considered as [New Code](https://docs.sonarqube.org/latest/project-administration/new-code-period/) after scanning with version 2 the first time.
-* To avoid problems on a _SonarQube Server_ with multiple C++ plugins, **the CXX programming language sensor is disabled by default** ([[sonar.cxx.metric.api.file.suffixes]]=-). This configuration parameter must therefore be set explicitly (default was previously `.cxx,.cpp,.cc,.c,.hxx,.hpp,.hh,.h`) now.
+* To avoid problems on a _SonarQube Server_ with multiple C++ plugins, **the CXX programming language sensor is disabled by default** ([[sonar.cxx.file.suffixes]]=-). This configuration parameter must therefore be set explicitly now (default was previously `.cxx,.cpp,.cc,.c,.hxx,.hpp,.hh,.h`).
 * The _cxx plugin_ now uses the name `CXX` in the _SonarQube UI_, the previous name `C++ (Community)` was too long.
 * The configuration settings of the CXX programming language sensor can be found under **Administration > CXX**.
 * The configuration settings of the CXX report file sensors can be found under **Administration > CXX External Analyzers**.
