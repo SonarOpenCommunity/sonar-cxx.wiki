@@ -70,7 +70,7 @@ In principle, only **LTS** versions are supported by the _cxx plugin_. Intermedi
   <td>X</td>
  </tr>
  <tr>
-  <td><b>8.x.y (LTS)</b></td>
+  <td><b>8.9.0 (LTS)</b></td>
   <td>-</td>
   <td>-</td>
   <td>-</td>
