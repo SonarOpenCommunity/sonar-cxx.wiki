@@ -99,3 +99,90 @@ The list contains the tools supported by the _cxx plugin_, sorted by their field
 * If scanning is failing, check items listed under [[Troubleshooting Configuration]].
 * If no issues are displayed for your source code in _SonarQube_, check the items listed under [[Troubleshooting Reports]].
 * In the case of incomplete scans, [[Detect and fix parsing errors]] gives advice on how to fix this.
+
+# Understanding the scanner .log file
+
+The listing below shows an example of the contents of a scanner .log file and describes the specific steps. In order to get all required information, the [[debug information should be switched on|Get-Debug-Information]] during scanning.
+
+In the first section you get information about the used scanner and the properties used by the scanner. Here you can also find the _Java_ version and the version of the _SonarQube Server_.
+
+```
+01 INFO: SonarScanner 4.5.0.2216
+02 INFO: Java 11.0.2 Oracle Corporation (64-bit)
+03 INFO: Scanner configuration file: /tmp/sonar-scanner-4.5.0.2216/conf/sonar-scanner.properties
+04 INFO: Project root configuration file: /home/projects/cppcheck_sample/sonar-project.properties
+05 INFO: Analyzing on SonarQube server 8.7.0
+```
+
+Under `Plugins` all available plugins are listed including their version number. Here you should also find the _cxx plugin_ (C++ (Community) plugin).
+
+```
+07 DEBUG: Plugins:
+08 DEBUG:   * C++ (Community) 2.0.0.1234 (cxx)
+```
+
+The `Project key` defines the key to be used for the project on the _SonarQube Server_. Especially important is `base dir`: all relative paths are resolved relative to this directory.
+
+```
+10 INFO: Project key: cppcheck_sample
+11 INFO: Base dir: /home/projects/cppcheck_sample
+12 INFO: Working dir: /home/projects/cppcheck_sample/.scannerwork
+13 DEBUG: Project global encoding: UTF-8, default locale: en_US
+```
+
+The programming languages available on the _SonarQube Server_ are listed under `Available languages`. The entries under `Declared extensions` list the file extensions assigned to a programming language. Each file extension must be uniquely assigned to one programming language.
+
+```
+15 DEBUG: Available languages:
+16 DEBUG:   * CXX => "cxx"
+17 DEBUG: Declared extensions of language CXX were converted to sonar.lang.patterns.cxx : **/*.cxx,**/*.cpp,**/*.cc,**/*.c,**/*.hxx,**/*.hpp,**/*.hh,**/*.h
+```
+
+The first step in the analysis of a project is always the `Indexing files`. Here the files are assigned to a programming language on the basis of the file extensions. Files that are not listed here are not displayed in the _SonarQube UI_. A description of how the files are filtered can be found at [Narrowing the Focus](https://docs.sonarqube.org/latest/project-administration/narrowing-the-focus/). The _cxx plugin_ sensors work with the language keys `cxx`, `cpp` and `c`.
+
+```
+19 INFO: Indexing files...
+20 INFO: Project configuration:
+21 DEBUG: 'src/component1.hh' indexed with language 'cxx'
+22 DEBUG: 'src/component1.cc' indexed with language 'cxx'
+23 DEBUG: 'src/main.cc' indexed with language 'cxx'
+24 INFO: 3 files indexed
+```
+
+Under `Quality profile for cxx` the active _Quality Profile_ for the project is displayed. Make sure that the rules you want to display are also [[activated in this Quality Profile|Manage Quality Profiles]].
+
+```
+26 INFO: Quality profile for cxx: MyProfile
+```
+
+`Run sensors on project` first checks which sensors should be run. Sensors that are not configured are ignored. Finally a list of sensors follows which are called one after the other during the following steps. If a sensor you want to use is listed under 'skipped', check the configuration settings again.
+
+```
+28 INFO: ------------- Run sensors on project
+29 DEBUG: 'CXX Bullseye coverage report import' skipped because one of the required properties is missing
+30 DEBUG: Sensors : CXX -> CXX Cppcheck report import -> Zero Coverage Sensor
+```
+
+Each call to a sensor always starts with `Sensor Name` and always ends with `Sensor Name (done)`. The report sensors always show first the _Ant pattern_ used and where to search for report files. Under `Found files` the number of found reports is displayed. Then the reports are displayed individually with `Processing report` and the number of `saved issues`. If an error occurs, it always applies to the previously listed report. Note that report senors can only assign information to previously indexed files. Relative paths are always resolved relative to _project base dir_.
+
+```
+32 INFO: Sensor CXX Cppcheck report import [cxx]
+33 DEBUG: Searching 'sonar.cxx.cppcheck.reportPaths' files with Ant pattern '[cppcheck.xml]'
+34 DEBUG: Search files(s) in path(s): '/home/projects/cppcheck_sample/cppcheck.xml'
+35 DEBUG: Found '1' file(s)
+36 INFO: Processing report '/home/projects/cppcheck_sample/cppcheck.xml'
+37 INFO: Processing successful, saved new issues=10
+38 INFO: Sensor CXX Cppcheck report import [cxx] (done) | time=104ms
+```
+
+If the analysis and reading of the reports was successful, there is an `EXECUTION SUCCESS` at the end .of the .log file. More information about scanning source files can be found under [[Scan Source Code]].
+
+```
+40 INFO Analysis total time: 11.435 s
+41 INFO: ------------------------------------------------------------------------
+42 INFO: EXECUTION SUCCESS
+43 INFO: ------------------------------------------------------------------------
+44 INFO: Total time: 13.426s
+45 INFO: Final Memory: 7M/27M
+46 INFO: ------------------------------------------------------------------------
+```
