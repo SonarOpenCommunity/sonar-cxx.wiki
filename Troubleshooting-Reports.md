@@ -1,8 +1,49 @@
+In the _SonarQube documentation_ you will find general information about [Analysis Parameters](https://docs.sonarqube.org/latest/analysis/analysis-parameters/). In addition, the following instructions must be observed.
+
+# Invalid Configuration Parameters
+
+If the scanning of a project fails, the .log file should be checked first. It is recommended to [[switch on the debug information|Get Debug Information]]. Look for `ERROR` and `WARN` entries, these usually already give hints on what needs to be changed in the configuration.
+
+When upgrading to a newer version of the _cxx plugin_ it can happen that the names of configuration parameters have changed. The _cxx plugin_ checks if you are using deprecated configuration parameters and displays corresponding error messages in the .log file.
+
+```
+11 WARN CXX property 'sonar.cxx.cppcheck.reportPath' is no longer supported. Use 'sonar.cxx.cppcheck.reportPaths' instead.
+```
+
+# Missing Issues
+
+If issues are not displayed:
+
+* Ensure that the rule is activated in the [Quality Profile](https://docs.sonarqube.org/latest/instance-administration/quality-profiles/) you are using. [[Manage Quality Profiles]] shows you how to do this.
+* Check whether the source file in the report exists on the computer on which the scanner is running. If a source file or a line does not exist, no issue will be created (see 'File Indexing' below).
+
+# File Indexing
+
+Make sure that your source files are read (indexed).
+
+The first thing to do is to make sure that the file extensions are mapped correctly (see [[sonar.cxx.file.suffixes]]). The entries under `Declared extensions` list the file extensions assigned to a programming language. Each file extension must be uniquely assigned to one programming language.
+
+```
+17 DEBUG: Declared extensions of language CXX were converted to sonar.lang.patterns.cxx : **/*.cxx,**/*.cpp,**/*.cc,**/*.c,**/*.hxx,**/*.hpp,**/*.hh,**/*.h
+```
+
+The first step in the analysis of a project is always the `Indexing files`. Here the files are assigned to a programming language on the basis of the file extensions. Files that are not listed here are not displayed in the _SonarQube UI_. A description of how the files are filtered can be found at [Narrowing the Focus](https://docs.sonarqube.org/latest/project-administration/narrowing-the-focus/).
+
+```
+19 INFO: Indexing files...
+20 INFO: Project configuration:
+21 DEBUG: 'src/component1.cc' indexed with language 'cxx'
+...
+24 INFO: 3 files indexed
+```
+
+# File Path Issues
+
 When setting up the _cxx plugin_ and build chain, in the beginning the most common problems are file path issues. Using different tools and build chains, differences in operating systems and _SonarQube_ versions do not make things easier. On this page you will find some hints to get your system up and running.
 
 **General report file hints**
 
-* Report files are XML output files from your tools (e.g. XML output from _Cppcheck_).
+* Report files are XML, JSON, TXT output files from your tools (e.g. XML output from _Cppcheck_).
 
 * For all report files use the native path separator of your operating system for path items. This is backslash (`\\`) on _Microsoft Windows_ and slash (`/`) on _Linux_.
 
@@ -27,36 +68,4 @@ _Cppcheck_ example on _Microsoft Windows_ with an relative path. The path is rel
 <results>
     <error file=".\src\example.cpp" ... />
 </results>
-```
-
-If issues are not displayed, check whether the source file in the report exists on the computer on which the scanner is running.
-
-The scanner always performs an indexing first, where all source files belonging to the _cxx plugin_ are read (see [[sonar.cxx.file.suffixes]]). In a second step, the reports are read and the issues are assigned. If a source file or a line does not exist, no issue will be created.
-
-If [[debug information is enabled|Get-debug-information]] during scanning, the following entries are in the .LOG file:
-1. indexing took place
-2. sensor was started
-3. sensor was able to read report
-4. sensor finished without errors/warnings
-
-TODO update to v2.0
-
-```
-19:09:46.685 DEBUG: Available languages:
-19:09:46.685 DEBUG:   * CXX (Community) => "cxx"
-...
-19:09:49.622 DEBUG: Declared extensions of language CXX (Community) were converted to sonar.lang.patterns.c++ : **/*.c,**/*.cpp,**/*.h,**/*.hh,**/*.hpp,**/*.inl
-...
-19:09:49.636 DEBUG: 'src\example.cpp' indexed with language 'cxx'
-...
-19:09:51.839 INFO: Sensor C++ (Community) CppCheckSensor [cxx]
-19:09:51.839 INFO: Searching reports by relative path with basedir '...' and search prop 'sonar.cxx.cppcheck.reportPaths'
-19:09:51.840 DEBUG: Normalized report includes to '[...]'
-19:09:51.840 DEBUG: Scanner uses normalized report path(s): '...'
-19:09:51.848 INFO: Parser will parse '1' report file(s)
-19:09:51.849 INFO: Processing report '...'
-19:09:51.849 DEBUG: Parsing 'Cppcheck V2' format
-...
-19:09:51.878 INFO: CXX-CPPCHECK processed = 48
-19:09:51.882 INFO: Sensor C++ (Community) CppCheckSensor [cxx] (done) | time=43ms
 ```

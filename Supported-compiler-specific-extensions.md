@@ -1,5 +1,3 @@
-> **This description is only valid for _cxx plugin_ version 1.x**
-
 _cxx plugin_ implements a C++ compatible grammar. Additional below listed compiler specific extensions are supported:
 
 ### Preprocessor
@@ -16,7 +14,6 @@ Results in:
 fprintf(stderr, "success!", );
 ```
 
-
 **GCC's special meaning of token paste operator**
 
 If variable argument is left out then the comma before the paste operator will be deleted.
@@ -31,7 +28,6 @@ Results in:
 fprintf(stderr, "success!");
 ```
 
-
 ### Parser
 
 **GCC's statement expression**
@@ -44,7 +40,6 @@ Example:
        ({int _a = (a), _b = (b); _a > _b ? _a : _b; })
 ```
 
-
 **GCC's Conditionals with Omitted Operands**
 
 There is a GCC extension which allows the middle operand in a conditional expression to be omitted. Therefore, the expression 'x ? : y' has the value of x if that is nonzero; otherwise, the value of y.
@@ -53,7 +48,6 @@ Example:
 ```C++
 ... = x ? : y;
 ```
-
 
 **GCC's Case Ranges**
 
@@ -67,7 +61,6 @@ switch(c) {
 }
 ```
 
-
 **ISO C99: Compound Literals**
 
 ISO C99 supports compound literals. A compound literal looks like a cast containing an initializer. Its value is an object of the type specified in the cast, containing the elements specified in the initializer; it is an lvalue.
@@ -77,7 +70,6 @@ Example:
 struct foo {int a; char b[2];} structure;
 structure = ((struct foo) {x + y, 'a', 0});
 ```     
-
 
 **ISO C99: Designated Initializers**
 
@@ -103,8 +95,6 @@ struct point { int x, y; };
 struct point p = { .y = yvalue, .x = xvalue };
 ```
 
-
-
 **Microsoft Visual Studio Inline Assembler support**
 
 _Visual Studio_ uses a proprietary __asm keyword which is not standard conform.
@@ -127,11 +117,9 @@ __asm mov array[6], bx ;
 __asm mov array[6], bx // without ; at the end is currently not supported by cxx plugin
 ```
 
-
-
 **Microsoft Visual Studio Attributted ATL support**
 
-There is a special flavor of ATL called 'Attributed ATL' or ATL and Attributes. The attributes were added to make programming ATL simpler. The attributes would typically lead to source code insertion.
+There is a special flavor of ATL called _Attributed ATL_ or _ATL and Attributes_. The attributes were added to make programming ATL simpler. The attributes would typically lead to source code insertion.
 
 Example:
 ```C++

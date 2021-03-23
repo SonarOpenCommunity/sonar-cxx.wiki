@@ -1,10 +1,8 @@
-> **This description is only valid for _cxx plugin_ version 1.x**
-
 _cxx plugin_ implements a C++ compatible grammar but most compilers support additional compiler specific extensions. To get no syntax errors and meaningful results you have to workaround these extensions.
 
 To keep the compiler grammar as simple as possible it was a conscious design decision to support such extensions mainly with macro definitions and not an extension of the grammar. There are only some exceptions to this, where preprocessor directives won't work, see [[Supported compiler specific extensions]].
 
-In the description below you find some typical practices to mock the extensions or to replace them with supported alternatives.
+In the following description you will find some typical procedures to remove the extensions or replace them with supported alternatives.
 
 Additional data types are typically replaced with known data types:
 ```C++
@@ -15,7 +13,7 @@ after preprocessing this will result in:
 ```C++
 int n=0;
 ```
-Things like additional function calling conventions should be mocked:
+Things like additional function calling conventions should be removed with a `#define`:
 ```C++
 #define __stdcall
 void __stdcall example() {
@@ -26,7 +24,7 @@ after preprocessing this will result in:
 void example() {
 }
 ```
-For more complex attributes often variadic macros provide a solution:
+For more complex issues, variadic macros often provide a solution:
 ```C++
 #define __declspec(...)
 __declspec(align(32)) struct example {
@@ -42,59 +40,12 @@ struct example {
 There are two ways to add preprocessor directives to the _cxx plugin_. Via the ```sonar.cxx.defines``` or the ```sonar.cxx.forceIncludes``` configuration property, see [[Supported configuration properties]] for details. In most cases it is easier to write once a header file for the target build environment and reuse this header file with force include in all projects.
 
 To get an overview about available compiler specific extensions the links below can help you:
-* [Microsoft-Specific Modifiers](http://msdn.microsoft.com/en-us/library/6bh0054z.aspx)
-* [GNU compiler extensions to the C++ language](http://gcc.gnu.org/onlinedocs/gcc-4.9.0/gcc/C_002b_002b-Extensions.html)
+* [Microsoft-Specific Modifiers](https://docs.microsoft.com/en-us/cpp/cpp/microsoft-specific-modifiers)
+* [GNU compiler extensions to the C++ language](https://gcc.gnu.org/onlinedocs/gcc-10.2.0/gcc/C_002b_002b-Extensions.html#C_002b_002b-Extensions)
 
-### Example: Microsoft-specific extensions
+### Force Include Examples
 
-For _Visual Studio 2010_ there is an example how to deal with the compiler specific extension. You can use this as an template for your own adaptions.
+For some compilers there is already an example how to deal with the compiler specific extensions. You can use this as an template for your own adaptions.
 
-[Visual Studio 2010 example header file](https://github.com/wenns/sonar-cxx/blob/master/sonar-cxx-plugin/src/main/resources/macros/VS10Macros.h)
-
-To use the header file you have to edit some settings corresponding to your compiler settings:
-
-1) Is your project an application (none), a DLL(_DLL) or a static library (_LIB)?
-```
-#define _DLL 1
-//#define _LIB 1
-```
-
-2) Is your project a _Microsoft Windows_ (_WINDOWS) or Console (_CONSOLE) application?
-```
-#define _WINDOWS 1
-//#define _CONSOLE 1
-```
-
-3) Does your project use Unicode (UNICODE) or Multi-Byte (_MBCS) character set
-```
-#define UNICODE 1
-#define _UNICODE 1
-//#define _MBCS 1
-```
-
-4) Are you using the MFC?
-<br>Build Settings for an MFC DLL
-- Regular, statically linked to MFC: _WINDLL, _USRDLL
-- Regular, using the shared MFC DLL: _WINDLL, _USRDLL, _AFXDLL
-- Extension DLL: _WINDLL, _AFXDLL, _AFXEXT
-```
-//#define _WINDLL 1
-//#define _USRDLL 1
-#define _AFXDLL 1
-//#define _AFXEXT 1
-```
-
-5) Are you using the ATL?
-- Dynamic Link to ATL: _ATL_DLL
-- Static Link to ATL: _ATL_STATIC_REGISTRY
-```
-#define _ATL_DLL 1
-//#define _ATL_STATIC_REGISTRY 1
-```
-
-6) Add your other preprocessor definitions
-<br>Copy your settings from the visual studio project (Project\Properties\Configuration Properties\C/C++\Preprocessor). Have also a look to the 'Inherited values' (Edit\Inherited values).
-
-7) Include the header file with [[Force Include]].
-
-8) From version 0.9.3, _Microsoft_ compiler settings can be retrieved from build log compilation. The current support is fairly good and should be able to understand most of your build settings and all previous steps can be skipped when using this approach. See [[Compilers]]
+* [Visual Studio example](https://github.com/SonarOpenCommunity/sonar-cxx/blob/master/cxx-sensors/src/main/resources/macros/VS10Macros.h)
+* [GNU Compiler Collection example](https://github.com/SonarOpenCommunity/sonar-cxx/blob/master/cxx-sensors/src/main/resources/macros/GxxMacros.h)
