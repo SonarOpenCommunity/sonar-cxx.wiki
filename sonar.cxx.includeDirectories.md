@@ -1,5 +1,7 @@
 Comma-separated list of directories where the _cxx plugin_ preprocessor looks for include files.
 
+* **Hint:** Since the _cxx plugin_ only reads macros from the include files in order to parse the code syntactically in a correct way, it is often better to [[provide the missing macros|sonar.cxx.defines]] instead of reading in all include files. Reading many include files (e.g. STL, Boost, MFC, ATL, ...) often slows down the analysis considerably. The recommendation is to include only include files for your own code.
+
 **General include directory hints**
 
 * the location of your configuration file `sonar-project.properties` defines the **project base directory**
