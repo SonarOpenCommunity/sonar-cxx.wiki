@@ -71,9 +71,9 @@ If everything has worked, you should see an output like the one below:
 * If scanning is failing, check items listed under [[Troubleshooting Configuration]].
 * In the case of incomplete scans, [[Detect and fix parsing errors]] gives advice on how to fix this.
 
-# Understanding the scanner .log file
+# Understanding the scanner .LOG file
 
-The listing below shows an example of the contents of a scanner .log file and describes the specific steps. In order to get all required information, the [[debug information should be switched on|Get-Debug-Information]] during scanning.
+The listing below shows an example of the contents of a scanner .LOG file and describes the specific steps. In order to get all required information, the [[debug information should be switched on|Get-Debug-Information]] during scanning.
 
 In the first section you get information about the used scanner and the properties used by the scanner. Here you can also find the _Java_ version and the version of the _SonarQube Server_.
 
@@ -145,7 +145,7 @@ Each call to a sensor always starts with `Sensor Name` and always ends with `Sen
 42 INFO: Sensor CXX [cxx] (done) | time=808ms
 ```
 
-If the analysis and reading of the reports was successful, there is an `EXECUTION SUCCESS` at the end .of the .log file. More information about importing report files can be found under [[Scan Report Files]].
+If the analysis and reading of the reports was successful, there is an `EXECUTION SUCCESS` at the end .of the .LOG file. More information about importing report files can be found under [[Scan Report Files]].
 
 ```
 44 INFO Analysis total time: 11.435 s

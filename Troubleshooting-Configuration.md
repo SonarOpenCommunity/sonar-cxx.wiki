@@ -2,9 +2,9 @@ In the _SonarQube documentation_ you will find general information about [Analys
 
 # Invalid Configuration Parameters
 
-If the scanning of a project fails, the .log file should be checked first. It is recommended to [[switch on the debug information|Get Debug Information]]. Look for `ERROR` and `WARN` entries, these usually already give hints on what needs to be changed in the configuration.
+If the scanning of a project fails, the .LOG file should be checked first. It is recommended to [[switch on the debug information|Get Debug Information]]. Look for `ERROR` and `WARN` entries, these usually already give hints on what needs to be changed in the configuration.
 
-When upgrading to a newer version of the _cxx plugin_ it can happen that the names of configuration parameters have changed. The _cxx plugin_ checks if you are using deprecated configuration parameters and displays corresponding error messages in the .log file.
+When upgrading to a newer version of the _cxx plugin_ it can happen that the names of configuration parameters have changed. The _cxx plugin_ checks if you are using deprecated configuration parameters and displays corresponding error messages in the .LOG file.
 
 ```
 10 WARN CXX property 'sonar.cxx.forceZeroCoverage' is no longer supported.

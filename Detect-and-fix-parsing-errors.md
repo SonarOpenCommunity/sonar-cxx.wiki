@@ -1,6 +1,6 @@
 To get meaningful results there should be no syntax errors in your code. This page contains a step-by-step instruction how to find and fix these kind of problems.
 
-In case the _cxx plugin_ is not able to parse the code this will result in warnings like the following at the end of the scanner .log file:
+In case the _cxx plugin_ is not able to parse the code this will result in warnings like the following at the end of the scanner .LOG file:
 
 ```
 90 INFO: Executing post-job 'Final report'
@@ -56,7 +56,7 @@ int func()
 
 **Missing include paths**
 
-In most cases you also have to provide include paths. The _cxx plugin_ doesn't know any standard include paths and also no project specific paths. Copy the paths from your build environment and project to [[sonar.cxx.includeDirectories]]. In the .log file you will find messages like:
+In most cases you also have to provide include paths. The _cxx plugin_ doesn't know any standard include paths and also no project specific paths. Copy the paths from your build environment and project to [[sonar.cxx.includeDirectories]]. In the .LOG file you will find messages like:
 
 ```
 ... DEBUG: ...: preprocessor cannot find include file ...
