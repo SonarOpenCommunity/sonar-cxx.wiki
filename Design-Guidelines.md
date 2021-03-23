@@ -29,17 +29,17 @@ Changes on the _cxx plugin_ should follow the below design guidelines:
 
 **source code parsing:**
 - we support a tolerant and strict error handling mode [[sonar.cxx.errorRecoveryEnabled]]
-   - in tolerant mode (True) syntax errors within a declaration are skipped, analysis is continued with next declaration in source code file
-   - in strict mode (False) analysis of source code file fails after a syntax error. Source code file is ignored.
+   - in tolerant mode (_True_) syntax errors within a declaration are skipped, analysis is continued with next declaration in source code file
+   - in strict mode (_False_) analysis of source code file fails after a syntax error. Source code file is ignored.
 
 **erroneous reports:**
 - we support a tolerant and strict error handling mode [[sonar.cxx.errorRecoveryEnabled]]
-   - in tolerant mode (True) analysis continue in case of errors in a report file
-   - in strict mode (False) an error in a report file will stop the analysis
+   - in tolerant mode (_True_) analysis continue in case of errors in a report file
+   - in strict mode (_False_) an error in a report file will stop the analysis
 
 **logging**
 - avoid too much .LOG output, even in DEBUG mode
 - add only the absolutely necessary messages to track the internal steps of the plugin
 - do not repeat information
-- information that is also available in the SonarQube UI should not be written to the .LOG file (e.g. every single added issue)
+- information that is also available in the _SonarQube UI_ should not be written to the .LOG file (e.g. every single added issue)
 - special states and error conditions should all be output (e.g. can't open file, rule does not exist)
