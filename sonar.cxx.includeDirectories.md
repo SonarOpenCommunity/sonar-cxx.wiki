@@ -41,4 +41,4 @@ sonar.cxx.includeDirectories=C:/3rdParty/include,MyInclude
 
 **Automatically extract include directories from the build system**
 
-The _cxx plugin_ can also automatically extract the directories from [MSBuild](https://github.com/dotnet/msbuild) .LOG files or [JSON Compilation Databases](https://clang.llvm.org/docs/JSONCompilationDatabase.html). More information can be found at the respective parameter [[sonar.cxx.msbuild.reportPaths]] or [[sonar.cxx.jsonCompilationDatabase]].
+The _cxx plugin_ can also automatically extract include directories and macros from [MSBuild](https://github.com/dotnet/msbuild) .LOG files or [JSON Compilation Databases](https://clang.llvm.org/docs/JSONCompilationDatabase.html). More information can be found at the respective parameter [[sonar.cxx.msbuild.reportPaths]] or [[sonar.cxx.jsonCompilationDatabase]].
