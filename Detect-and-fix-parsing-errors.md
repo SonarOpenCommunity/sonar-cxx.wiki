@@ -50,7 +50,7 @@ In contrast, data types often do not have to be known to produce syntactically c
 ```C++
 int func()
 {
-    TYPE a; // syntactically correct
+    TYPE a; // syntactically correct, even without declaration
 }
 ```
 
