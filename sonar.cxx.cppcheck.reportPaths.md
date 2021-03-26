@@ -7,7 +7,7 @@ Sensor to read reports from the [Cppckeck](http://cppcheck.sourceforge.net/) too
 # Supported versions
 
 * Link to the tool page: http://cppcheck.sourceforge.net/
-* The sensor supports rules from _Cppcheck_ with version 2.2.
+* The sensor supports rules from _Cppcheck_ with version 2.4.1.
 * The report must be generated with XML file version 2 (`--xml-version=2`).
 
 # Create report
