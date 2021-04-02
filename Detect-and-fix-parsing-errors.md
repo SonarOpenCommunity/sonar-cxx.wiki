@@ -79,7 +79,7 @@ _cxx plugin_ implements a C++ standard compatible grammar but most compilers sup
 
 **Incomplete support of C++ specification**
 
-In case there are still problems check if your code fits to the latest C++ standard. In case the _cxx plugin_ does not support the code you can try to mock it, but in most cases you can only [raise an issue](https://github.com/SonarOpenCommunity/sonar-cxx/issues) in this forum to ask for an extension of the grammar.
+In case there are still problems check if your code fits to the latest C++ standard. In case the _cxx plugin_ does not support the code you can try to [[replace it with macros| Dealing with compiler specific code pieces]], but in most cases you can only [raise an issue](https://github.com/SonarOpenCommunity/sonar-cxx/issues) in this forum to ask for an extension of the grammar.
 
 ```
 ... DEBUG: ... skip declaration: ...
