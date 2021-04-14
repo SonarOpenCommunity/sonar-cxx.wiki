@@ -43,14 +43,15 @@ sonar.cxx.cppcheck.reportPaths=report.xml
 
 # Supported programming languages
 
-The _cxx plugin_ itself is able to read in C and C++ code. Code read in this way is displayed in _SonarQube_ as the CXX programming language (language key=`cxx`). In addition, the CXX report sensors also support [SonarCFamily for C/C++](https://www.sonarsource.com/cpp/). Here C++ (language key=`cpp`) and C (language key=`c`) are supported.
+The _cxx plugin_ itself is able to read in C and C++ code. Code read in this way is displayed in _SonarQube_ as the CXX programming language (language key=`cxx`). In addition, the CXX report sensors also support [SonarCFamily for C/C++](https://www.sonarsource.com/cpp/) and [C++ (CppDepend)](https://www.cppdepend.com/sonarplugin).
 
-Both plugins can be run in parallel on one _SonarQube Server_ (see hints below).
+The plugins can be run in parallel on a _SonarQube Server_ (see hints below).
 
 | Language | SonarQube UI | language key | plugin |
 | --- | --- | --- | --- |
 | C / C++ | CXX | cxx | cxx plugin |
 | C++ | C++ | cpp | SonarCFamily for C/C++ |
+| C++ | C++ (CppDepend) | c++ | CppDepend C\C++ Plugin |
 | C | C | c | SonarCFamily for C/C++ |
 
 > **Hints:** 
