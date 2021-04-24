@@ -44,7 +44,7 @@ The backslash character is an escape character in Java String literals as well. 
 
 Use an online regex tool like https://regex101.com/ to create and test your regex (flavor=Java). Selecting **Tools>Code Generator** will then give you a corresponding _Java_ string.
 
-1. Create an _Java regular expression_. 
+1. Create a _Java regular expression_. 
 2. Generate a _Java string_ from the regular expression.
-3. Use this string in the rule.
+3. Use this _Java string_ in the rule.
 
