@@ -32,9 +32,9 @@ The _cxx plugin_ has a few built-in rules. These are available in the repository
 
 ## Regex Rules
 
-There is a set of special characters also known as metacharacters present in a regular expression.
+All regex Rules are using Java regular expressions.
 
-When you want to allow the characters as is instead of interpreting them with their special meanings, you need to escape them. By escaping these characters, you force them to be treated as ordinary characters when matching a string with a given regular expression.
+There is a set of special characters also known as metacharacters present in a regular expression. When you want to allow the characters as is instead of interpreting them with their special meanings, you need to escape them. By escaping these characters, you force them to be treated as ordinary characters when matching a string with a given regular expression.
 
 The metacharacters that we usually need to escape in this manner are:
 
@@ -43,3 +43,8 @@ The metacharacters that we usually need to escape in this manner are:
 The backslash character is an escape character in Java String literals as well. Therefore, you need to double the backslash character when using it to precede any character (including the `\` character itself).
 
 Use an online regex tool like https://regex101.com/ to create and test your regex (flavor=Java). Selecting **Tools>Code Generator** will then give you a corresponding _Java_ string.
+
+1. Create an _Java regular expression_. 
+2. Generate a _Java string_ from the regular expression.
+3. Use this string in the rule.
+
