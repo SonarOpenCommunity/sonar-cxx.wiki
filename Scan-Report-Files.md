@@ -27,10 +27,10 @@ After the reports are created, the project [[can be scanned|Scan Source Code]] a
 
 **Sample:**
 ```ini
-# must be unique in a given _SonarQube_ instance
+# must be unique in a given SonarQube instance
 sonar.projectKey=my:project
 
-# mandatory: files to be handled by the _cxx plugin_
+# mandatory: files to be handled by the cxx plugin
 sonar.cxx.file.suffixes=.h,.cpp
 
 # cppcheck sensor configuration
