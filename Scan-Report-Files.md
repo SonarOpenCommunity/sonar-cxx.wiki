@@ -156,7 +156,7 @@ Under `Quality profile for cxx` the active _Quality Profile_ for the project is 
 26 INFO: Quality profile for cxx: MyProfile
 ```
 
-`Run sensors on project` first checks which sensors should be run. Sensors that are not configured are ignored. Finally a list of sensors follows which are called one after the other during the following steps. If a sensor you want to use is listed under 'skipped', check the configuration settings again.
+The step `Run sensors on project` first checks which sensors should be run. Sensors that are not configured are ignored. Finally a list of sensors follows which are called one after the other during the following steps. If a sensor you want to use is listed under 'skipped', check the configuration settings again.
 
 ```
 28 INFO: ------------- Run sensors on project
