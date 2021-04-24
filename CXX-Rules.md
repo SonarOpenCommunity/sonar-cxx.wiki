@@ -32,7 +32,7 @@ The _cxx plugin_ has a few built-in rules. These are available in the repository
 
 ## Regex Rules
 
-All regex Rules are using Java regular expressions.
+All _regex rules_ are using _Java_ regular expressions.
 
 There is a set of special characters also known as metacharacters present in a regular expression. When you want to allow the characters as is instead of interpreting them with their special meanings, you need to escape them. By escaping these characters, you force them to be treated as ordinary characters when matching a string with a given regular expression.
 
