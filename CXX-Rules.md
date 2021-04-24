@@ -41,3 +41,5 @@ The metacharacters that we usually need to escape in this manner are:
 **`<([{\^-=$!|]})?*+.>`**
 
 The backslash character is an escape character in Java String literals as well. Therefore, you need to double the backslash character when using it to precede any character (including the `\` character itself).
+
+Use an online regex tool like https://regex101.com/ to create and test your regex. Selecting **Tools>Code Generator** will then give you a corresponding _Java_ string.
