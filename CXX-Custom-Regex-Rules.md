@@ -1,7 +1,28 @@
 The _cxx plugin_ has two very universal [Regex](https://en.wikipedia.org/wiki/Regular_expression) rules to create custom rules:
 
-* All _Java_ regular expressions are supported, for a description see [here](http://docs.oracle.com/javase/7/docs/api/java/util/regex/Pattern.html).
-* Optional for all rules an Ant-style matching pattern (*matchFilePattern*) for the path can be defined. In case of an empty *matchFilePattern* all files are used.
+* All _Java_ regular expressions are supported.
+* Optional for all rules an Ant-style matching pattern (*matchFilePattern*) for the path can be defined.
+  * In case of an empty *matchFilePattern* all files are used.
+
+# Regular Expressions
+
+All _regex rules_ are using _Java_ regular expressions. For a description see [here](http://docs.oracle.com/javase/7/docs/api/java/util/regex/Pattern.html).
+
+There is a set of special characters also known as metacharacters present in a regular expression. When you want to allow the characters as is instead of interpreting them with their special meanings, you need to escape them. By escaping these characters, you force them to be treated as ordinary characters when matching a string with a given regular expression.
+
+The metacharacters that we usually need to escape in this manner are:
+
+**`<([{\^-=$!|]})?*+.>`**
+
+The backslash character is an escape character in _Java String_ literals as well. Therefore, you need to double the backslash character when using it to precede any character (including the `\` character itself).
+
+Use an online regex tool like https://regex101.com/ to create and test your regex (flavor=Java). Selecting **Tools>Code Generator** will then give you a corresponding _Java_ string.
+
+1. Create a _Java regular expression_. 
+2. Generate a _Java String_ from the regular expression.
+3. Use this _Java String_ in the rule.
+
+# Ant-style pattern
 
 Following **matchFilePattern** rules are applied:
 
@@ -55,20 +76,3 @@ class MyClass {
 };
 ```
 
-# Regular Expressions
-
-All _regex rules_ are using _Java_ regular expressions.
-
-There is a set of special characters also known as metacharacters present in a regular expression. When you want to allow the characters as is instead of interpreting them with their special meanings, you need to escape them. By escaping these characters, you force them to be treated as ordinary characters when matching a string with a given regular expression.
-
-The metacharacters that we usually need to escape in this manner are:
-
-**`<([{\^-=$!|]})?*+.>`**
-
-The backslash character is an escape character in _Java String_ literals as well. Therefore, you need to double the backslash character when using it to precede any character (including the `\` character itself).
-
-Use an online regex tool like https://regex101.com/ to create and test your regex (flavor=Java). Selecting **Tools>Code Generator** will then give you a corresponding _Java_ string.
-
-1. Create a _Java regular expression_. 
-2. Generate a _Java String_ from the regular expression.
-3. Use this _Java String_ in the rule.
