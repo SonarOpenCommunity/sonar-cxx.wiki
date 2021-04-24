@@ -120,7 +120,7 @@ The first step in the analysis of a project is always the `Indexing files`. Here
 24 INFO: 3 files indexed
 ```
 
-`Run sensors on project` first checks which sensors should be run. Sensors that are not configured are ignored. Finally a list of sensors follows which are called one after the other during the following steps.
+The step `Run sensors on project` first checks which sensors should be run. Sensors that are not configured are ignored. Finally a list of sensors follows which are called one after the other during the following steps.
 
 ```
 28 INFO: ------------- Run sensors on project
