@@ -47,10 +47,10 @@ For each matching file a violation will be created.
 
 Example: Create a file warning if a tab character is in the file.
 
-```Java
-matchFilePattern = "";
-regularExpression = "\t";
-message = "Found a tabulator in the file. Indent with blanks and not with tabulators!";
+```
+matchFilePattern:
+regularExpression: \t
+message: Found a tabulator in the file. Indent with blanks and not with tabulators!
 ```
 
 # Line RegEx rule
@@ -59,10 +59,10 @@ For each matching line a violation will be created.
 
 Example: Create a line warning if '#include "stdafx.h"' is in a header file
 
-```Java
-matchFilePattern = "/**/*.h"; // all files with .h file extension
-regularExpression = "#include\\s+\"stdafx\\.h\"";
-message = "Found '#include \"stdafx.h\"' in a header file!";
+```
+matchFilePattern: /**/*.h
+regularExpression: #include\s+"stdafx\.h"
+message: Found #include "stdafx.h" in a header file!
 ```
 
 ```C++
