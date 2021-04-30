@@ -14,13 +14,9 @@ The metacharacters that we usually need to escape in this manner are:
 
 **`<([{\^-=$!|]})?*+.>`**
 
-The backslash character is an escape character in _Java String_ literals as well. Therefore, you need to double the backslash character when using it to precede any character (including the `\` character itself).
+Use an online regex tool like https://regex101.com/ to create and test your regex (flavor=Java).
 
-Use an online regex tool like https://regex101.com/ to create and test your regex (flavor=Java). Selecting **Tools>Code Generator** will then give you a corresponding _Java_ string.
-
-1. Create a _Java regular expression_. 
-2. Generate a _Java String_ from the regular expression.
-3. Use this _Java String_ in the rule.
+> **Hint:** The backslash character `\` does not have to be doubled when entering a regular expression in the _SonarQube UI_!
 
 # Ant-style pattern
 
