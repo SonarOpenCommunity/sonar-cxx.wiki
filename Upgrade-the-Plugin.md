@@ -5,7 +5,7 @@ First follow the general [[Install the Plugin]] steps. On this page you will fin
           Upgrade problems are rare, but you'll want the backup if anything does happen.
 ***
 
-# Upgrade to 2.0.0 (draft)
+# Upgrade to 2.0.0
 
 The version 2.0 of the _cxx plugin_ is basically a completely new plugin. In version 2 the experiences from the previous versions have been considered and there were also numerous API and UI changes on the side of _SonarQube_ that had to be taken into account.
 
@@ -23,7 +23,7 @@ The version 2.0 of the _cxx plugin_ is basically a completely new plugin. In ver
 4. On new _SonarQube_ servers restore the external rules **before** your are scaning a project. If you don’t do that issues are closed and reopened in _New Code_.  
 
 **other hints:**
-* tested and released for **SonarQube 8.7 LTS** with **Java 11** (older versions are no more supported)
+* tested and released for **SonarQube 7.9 LTS** and **SonarQube 8.9 LTS** with **Java 11** (other versions are not supported)
   - see also [[Compatibility Matrix]]
 * The _cxx plugin_ uses a **new language key**: `cxx`. The old language key `c++` caused problems with its special characters. This leads to the fact that source code and issues are generally considered as [New Code](https://docs.sonarqube.org/latest/project-administration/new-code-period/) after scanning with version 2 the first time.
 * To avoid problems on a _SonarQube Server_ with multiple C++ plugins, **the CXX programming language sensor is disabled by default** ([[sonar.cxx.file.suffixes]]=-). This configuration parameter must therefore be set explicitly now (default was previously `.cxx,.cpp,.cc,.c,.hxx,.hpp,.hh,.h`).
