@@ -66,7 +66,7 @@ message: Found #include "stdafx.h" in a header file!
 ```
 
 ```C++
-#include "stdafx.h" // warning "Found '#include "stdafx.h"' in a header file!"
+#include "stdafx.h" // warning "Found #include "stdafx.h" in a header file!"
 
 class MyClass {
 };
