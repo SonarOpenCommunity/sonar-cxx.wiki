@@ -61,7 +61,7 @@ Example: Create a line warning if '#include "stdafx.h"' is in a header file
 
 ```
 matchFilePattern: /**/*.h
-regularExpression: #include\s+"stdafx\.h"
+regularExpression: ^\s+#include\s+\"stdafx\.h\"
 message: Found #include "stdafx.h" in a header file!
 ```
 
