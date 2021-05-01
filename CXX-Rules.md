@@ -38,7 +38,7 @@ There is a set of special characters also known as metacharacters present in a r
 
 The metacharacters that we usually need to escape in this manner are:
 
-**`<([{\^-=$!|]})?*+.>`**
+**`<([{\^-=$!|]})?*+.>"`**
 
 Use an online regex tool like https://regex101.com/ to create and test your regex (flavor=Java).
 
