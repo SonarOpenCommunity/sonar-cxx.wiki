@@ -22,7 +22,7 @@ In principle, only **LTS** versions are supported by the _cxx plugin_. Intermedi
   <td><b>v0.9.8</b></td>
   <td><b>v1.3.0</b></td>
   <td><b>v1.3.3</b></td>
-  <td><b>v2.0.0*</b></td>
+  <td><b>v2.0.0</b></td>
  </tr>
  <tr>
   <td><b>3.7.x (LTS)</b></td>
