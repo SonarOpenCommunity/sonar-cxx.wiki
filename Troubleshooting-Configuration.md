@@ -64,3 +64,26 @@ sonar.sources=src
 sonar.tests=tests/unittests
 sonar.cxx.cppcheck.reportPath=build/cppcheck.xml
 ```
+
+# Ant-style pattern
+
+Following **matchFilePattern** rules are applied:
+
+```
+? matches single character
+* matches zero or more characters
+** matches zero or more 'directories'
+use always '/' as a directory separator
+there must always be a root directory
+```
+
+Some examples of path patterns:
+```
+/**/*.cpp - matches all .cpp files in all directories (you have to define the root directory '/'), e.g. org/Foo.cpp or org/foo/Bar.cpp or org/foo/bar/Baz.cpp
+/**/test/**/Foo.cpp - matches all 'Foo.cpp' files in directories with one 'test' directory in the path, e.g. org/test/Foo.cpp or org/bar/test/bar/Foo.cpp
+org/T?st.cpp - matches org/Test.cpp and also org/Tost.cpp
+org/*.cpp - matches all .cpp files in the org directory, e.g. org/Foo.cpp or org/Bar.cpp
+org/** - matches all files underneath the org directory, e.g. org/Foo.cpp or org/foo/bar.jsp
+org/**/Test.cpp - matches all Test.cpp files underneath the org directory, e.g. org/Test.cpp or org/foo/Test.cpp or org/foo/bar/Test.cpp
+org/**/*.cpp - matches all .cpp files underneath the org directory, e.g. org/Foo.cpp or org/foo/Bar.cpp or org/foo/bar/Baz.cpp
+```
