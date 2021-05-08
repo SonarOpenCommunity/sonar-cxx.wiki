@@ -22,7 +22,7 @@ This configuration parameter must therefore be set explicitly to use the CXX pro
 Sample to be _cxx plugin_ version 1.x compatible (`sonar-project.properties`):
 
 ```ini
-# mandatory parameter: files to be handled by the _cxx plugin_
+# mandatory parameter: files to be handled by the cxx plugin
 sonar.cxx.file.suffixes=.cxx,.cpp,.cc,.c,.hxx,.hpp,.hh,.h
 ```
 
