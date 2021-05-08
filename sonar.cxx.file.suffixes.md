@@ -6,7 +6,7 @@ In _SonarQube_, each file extension must be uniquely assigned to one programming
 
 `sonar-project.properties` sample:
 ```ini
-# default: the _cxx plugin_ language sensor is disabled
+# default: the cxx plugin language sensor is disabled
 sonar.cxx.file.suffixes=-
 ```
 
