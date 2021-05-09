@@ -28,6 +28,8 @@ sonar.cxx.file.suffixes=.cxx,.cpp,.cc,.c,.hxx,.hpp,.hh,.h
 
  > **Hint:** The [SonarCFamily for C/C++](https://www.sonarsource.com/cpp/) is using the analysis parameter `sonar.c.file.suffixes` for `C` and `sonar.cpp.file.suffixes` for `C++`.
 
+In the _SonarQube UI_, enter the file suffixes into the fields one by one.
+
 <br>
 
 # Troubleshooting
