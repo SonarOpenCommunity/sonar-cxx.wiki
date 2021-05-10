@@ -8,7 +8,7 @@ In principle, a distinction can be made between parameters for the configuration
 
 | key | description |
 | --- | --- |
-| [[sonar.cxx.file.suffixes]] | Comma-separated list of suffixes for files to analyze (e.g. `.cxx,.cpp,.cc,.c,.hxx,.hpp,.hh,.h`). In the _SonarQube UI_, enter the file suffixes into the fields one by one. To turn off the CXX language, set the first entry to `-`. |
+| [[sonar.cxx.file.suffixes]] | Comma-separated list of suffixes for files to analyze (e.g. `.cxx,.cpp,.cc,.c,.hxx,.hpp,.hh,.h`).<br>In the _SonarQube UI_, enter the file suffixes into the fields one by one.<br>To turn off the CXX language, set the first entry to `-`. |
 | [[sonar.cxx.errorRecoveryEnabled]] | Defines the mode for error handling of report files and parsing errors. `False` (strict) terminates after an error or `True` (tolerant) continues. |
 
 ### Preprocessor Parameters
