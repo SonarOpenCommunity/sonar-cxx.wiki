@@ -30,8 +30,28 @@ sonar.cxx.file.suffixes=.cxx,.cpp,.cc,.c,.hxx,.hpp,.hh,.h
 
 In the _SonarQube UI_, enter the file suffixes into the fields one by one.
 
-<br>
+![Scan Source Code](images/sonar.cxx.file.suffixes.png)
 
-# Troubleshooting
+# Understanding the scanner .LOG file
 
-TODO: add LOG file items/samples if configured correctly or wrong
+The listing below shows an example of the contents of a scanner .LOG file and describes the specific steps. In order to get all required information, the [[debug information should be switched on|Get-Debug-Information]] during scanning.
+
+Look for the entry `sonar.lang.patterns.cxx` in the .LOG file. This should be a comma-separated list with one entry in the form `.xxx => **/*.xxx` for each file extension.
+
+```
+15 DEBUG: Available languages:
+16 DEBUG:   * CXX => "cxx"
+17 DEBUG: Declared extensions of language CXX were converted to sonar.lang.patterns.cxx : **/*.cxx,**/*.cpp,**/*.cc,**/*.c,**/*.hxx,**/*.hpp,**/*.hh,**/*.h
+```
+
+If the configuration is correct, all files with the corresponding file extensions are then assigned to the programming language `cxx` in the step `Indexing files`. 
+
+```
+19 INFO: Indexing files...
+20 INFO: Project configuration:
+21 DEBUG: 'src/component1.hh' indexed with language 'cxx'
+22 DEBUG: 'src/component1.cc' indexed with language 'cxx'
+23 DEBUG: 'src/main.cc' indexed with language 'cxx'
+24 INFO: 3 files indexed
+```
+
