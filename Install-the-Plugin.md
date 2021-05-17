@@ -23,6 +23,6 @@
 - Also remember to check the _Quality Profile_ on a new _SonarQube Server_. [[Are the rules you are using enabled|Manage Quality Profiles]]?
 
 **Additional tools:**
-- `sslr-cxx-toolkit-x.y.z.jar`: is an additional tool to create an AST from parsed source code. The tool is useful to create _XPath checks_ and to verify if the plugin can parse the source code.
+- `cxx-sslr-toolkit-x.y.z.jar`: is an additional tool to create an AST from parsed source code. The tool is useful to create _XPath checks_ and to verify if the plugin can parse the source code.
 
-   **sslr-cxx-toolkit-x.y.z.jar is not a plugin. Do not copy it to the _plugins_ folder.**
+   **cxx-sslr-toolkit-x.y.z.jar is not a plugin. Do not copy it to the _plugins_ folder.**
