@@ -16,8 +16,8 @@ When time passes and you get the feeling its time for a new release, things are 
 * The source code quality of the _cxx plugin_ is acceptable.
   * [Use SonarQube as a tool for that](https://sonarcloud.io/dashboard?id=org.sonarsource.sonarqube-plugins.cxx%3Acxx) is green.
 * The [sample project](https://github.com/SonarOpenCommunity/sonar-cxx/tree/master/sonar-cxx-plugin/src/samples) still works with the latest build.
-* Make sure the cxx-sslr-toolkit works (can be started, parses complex files and doesnt throw exceptions)
-* The parent-section in the pom.xml references a recent version of the parent pom.
+* Make sure the `cxx-sslr-toolkit` works (can be started, parses complex files and doesnt throw exceptions)
+* The parent-section in the `pom.xml` references a recent version of the parent pom.
 * Core users did some field testing and didn't found any serious issues
 
 # Release Procedure
