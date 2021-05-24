@@ -32,13 +32,13 @@ git clone git@github.com:SonarOpenCommunity/sonar-cxx.git
 ```
 
 # Build
-* Install JDK 11 or greater (e.g http://jdk.java.net/archive/).
-* Install Maven 3.6.x or greater (https://maven.apache.org/download.cgi).
+* Install JDK 11 or later (e.g http://jdk.java.net/archive/).
+* Install Maven 3.6.x or later (https://maven.apache.org/download.cgi).
 * Execute `mvn clean install` on command line in root folder of your local copy.
 * For development you can use e.g. _Eclipse_ (https://www.eclipse.org/) or NetBeans (https://netbeans.org/).
 
 # Setup a local _SonarQube_ instance
-* Install JDK 11 or greater (e.g http://jdk.java.net/archive/).
+* Install JDK 11 or later (e.g http://jdk.java.net/archive/).
 * Install a _SonarQube_ version: https://www.sonarqube.org/downloads/
   * Follow [Try Out _SonarQube_](https://docs.sonarqube.org/latest/setup/get-started-2-minutes/) guide
   * Set the parameter `wrapper.java.command` in the file `$SONARQUBE-HOME\conf\wrapper.conf` to the _Java_ version to be used, e.g. `wrapper.java.command=C:\Program Files\Java\openjdk-11.0.2\bin\java.exe`.
