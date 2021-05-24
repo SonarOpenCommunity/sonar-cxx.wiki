@@ -5,7 +5,7 @@ First follow the general [[Install the Plugin]] steps. On this page you will fin
           Upgrade problems are rare, but you'll want the backup if anything does happen.
 ***
 
-# Upgrade to 2.0.0
+# Upgrade to 2.0.x
 
 The version 2.0 of the _cxx plugin_ is basically a completely new plugin. In version 2 the experiences from the previous versions have been considered and there were also numerous API and UI changes on the side of _SonarQube_ that had to be taken into account.
 
