@@ -15,8 +15,9 @@ The version 2.0 of the _cxx plugin_ is basically a completely new plugin. In ver
 1. Create a backup of your Quality Profile before installing the version 2.0 of the _cxx plugin_.
 2. Replace `<language>c++</language>` with `<language>cxx</language>` in the backup file using a text editor.
 3. Replace `<repositoryKey>ClangTidy</repositoryKey>` with `<repositoryKey>clangtidy</repositoryKey>` in the backup file using a text editor.
-4. Install the _cxx plugin_ and restart the _SonarQube Server_
-5. Restore the modified Quality Profile.
+4. Replace `<repositoryKey>common-c++</repositoryKey>` with `<repositoryKey>common-cxx</repositoryKey>` in the backup file using a text editor.
+5. Install the _cxx plugin_ and restart the _SonarQube Server_
+6. Restore the modified Quality Profile.
 
 **Important: if you are using [[sonar.cxx.other.rules]]:**
 1. Create a backup of your external rules before installing the _cxx plugin_.
