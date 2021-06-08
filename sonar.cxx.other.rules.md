@@ -15,11 +15,7 @@ The implementation always works in three steps:
 
 Create an XML file describing the rules and place it on the _SonarQube Server_ under **Administration > Configuration > General Settings > CXX External Analyzers** at `sonar.cxx.other.rules`. Insert the content of the XML file into a field and save the content via **Save**. Multiple rule definitions can also be inserted for multiple tools.
 
-> **Important:**
-> * To activate the rules, you must restart the _SonarQube Server_ after saving!
-> * Make sure that the inserted XML is valid by checking the data with an XML validator (e.g. open it in Firefox).
-> * All `<keys>` in the other namespace (across all XML data) must be unique.
-
+> **Important: To activate the rules, you must restart the _SonarQube Server_ after saving!**
 
 ![UI Settings](images/sonar.cxx.other.rules.png)
 
@@ -136,3 +132,12 @@ In the XML file, the rules must be defined as follows:
 # Use rules
 
 Issue are then read in via the sensor [[sonar.cxx.other.reportPaths]].
+
+# Troubleshooting
+
+If after inserting and restarting the _SonarQube Server_ the rules are not displayed in the UI, please check:
+* Are your rules defined according to the rule definition above?
+* Did you restart the _SonarQube Server_ after saving?
+* Make sure that the inserted XML is valid by checking the data with an XML validator (e.g. open it in _Firefox_).
+* All `<keys>` in the other namespace (across all XML data) must be unique.
+* Verify the **Web Server log file**: **Administration > System > Download Logs > Web Server**, there should be no `sonar.cxx.other.reportPaths` error in the file.
