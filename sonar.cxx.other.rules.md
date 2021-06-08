@@ -139,5 +139,16 @@ If after inserting and restarting the _SonarQube Server_ the rules are not displ
 * Are your rules defined according to the rule definition above?
 * Did you restart the _SonarQube Server_ after saving?
 * Make sure that the inserted XML is valid by checking the data with an XML validator (e.g. open it in _Firefox_).
-* All `<keys>` in the other namespace (across all XML data) must be unique.
-* Verify the **Web Server log file**: **Administration > System > Download Logs > Web Server**, there should be no `sonar.cxx.other.reportPaths` error in the file.
+* All `<keys>` in the 'other' namespace (across all XML data) must be unique.
+* Verify the **Web Server log file**, see below.
+
+# Understanding the Web Server log file
+
+Rules of the 'other' repository are loaded and registered once during server startup.
+
+In case of problems with the rules, check the **Web Server log file**. Open the file via: **Administration > System > Download Logs > Web Server**. There should be no `sonar.cxx.other.reportPaths` error in the file.
+```
+2021.06.01 07:43:47 INFO  web[][o.s.s.r.RegisterRules] Register rules
+2021.06.01 07:44:26 ERROR web[][o.s.c.s.o.CxxOtherRepository] Cannot load rule definions for 'sonar.cxx.other.rules', ... XML ...
+```
+In case of an error, the error message gives information about the cause and which entry is faulty. Normally the server should start anyway. Correct the error in the _SonarQube UI_ and restart the server.
