@@ -15,7 +15,11 @@ The implementation always works in three steps:
 
 Create an XML file describing the rules and place it on the _SonarQube Server_ under **Administration > Configuration > General Settings > CXX External Analyzers** at `sonar.cxx.other.rules`. Insert the content of the XML file into a field and save the content via **Save**. Multiple rule definitions can also be inserted for multiple tools.
 
-> **Important: To activate the rules, you must restart the _SonarQube Server_ after saving!**
+> **Important:**
+> * To activate the rules, you must restart the _SonarQube Server_ after saving!
+> * Make sure that the inserted XML is valid by checking the data with an XML validator (e.g. open it in Firefox).
+> * All `<keys>` in the other namespace (across all XML data) must be unique.
+
 
 ![UI Settings](images/sonar.cxx.other.rules.png)
 
