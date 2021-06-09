@@ -42,6 +42,8 @@ Download the SonarScanner from the [website](https://docs.sonarqube.org/latest/a
 #sonar.host.url=http://localhost:9000
 ```
 
+_Java 11_ must be used for the _cxx plugin_, install _JDK 11_ or later (e.g http://jdk.java.net/archive/). Set the `JAVA_EXEC` environment variable to the _Java_ version to be used before you start the scanner.
+
 For easier access, you can add `$install_directory/bin` to the path environment variable. Verify your installation by opening a new shell and executing the command `sonar-scanner -h` (`sonar-scanner.bat -h` on _Microsoft Windows_).
 
 **Test with the demo project**
