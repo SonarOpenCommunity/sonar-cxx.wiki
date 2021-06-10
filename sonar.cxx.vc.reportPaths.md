@@ -73,7 +73,7 @@ Depending on the _Visual Studio_ version and the compiler options, the format of
 | ------------------------ |------------------- | 
 | Visual Studio 2010-2015  | `(.*>)?(?<file>.*)\((?<line>\d+)\)\x20:\x20warning\x20(?<id>C\d+):(?<message>.*)` |
 | Visual Studio 2017       | `(.*>)?(?<file>.*)\((?<line>\d+)\):\x20warning\x20(?<id>C\d+):\x20(?<message>.*)` |
-| Visual Studio 2019       | `(.*>)?(?<file>.*)\((?<line>\d+),\d+\):\x20warning\x20(?<id>C\d+):\x20(?<message>.*)` |
+| Visual Studio 2019       | `(?>[^>]*+>)?(?<file>(?>[^\\]{1,260}\\)*[^\\]{1,260})\((?<line>\d{1,5})\)\x20?:\x20warning\x20(?<id>C\d{4,5}):\x20?(?<message>.*)` |
 
 > **Hint:** You have to escape the backslash (`\`-> `\\`) for the regex parameter in the configuration file!
 
@@ -88,7 +88,7 @@ The format of the build log looks different for parallel project builds (e.g. MS
 ```ini
 sonar.cxx.vc.reportPaths=*.log
 sonar.cxx.vc.encoding=UTF-8
-sonar.cxx.vc.regex=(.*>)?(?<file>.*)\\((?<line>\\d+),\\d+\):\\x20warning\\x20(?<id>C\\d+):\\x20(?<message>.*)
+sonar.cxx.vc.regex=(?>[^>]*+>)?(?<file>(?>[^\\\\]{1,260}\\\\)*[^\\\\]{1,260})\\((?<line>\\d{1,5})\\)\\x20?:\\x20warning\\x20(?<id>C\\d{4,5}):\\x20?(?<message>.*)
 ```
 
 # Troubleshooting
