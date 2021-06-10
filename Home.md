@@ -29,6 +29,7 @@ This _Wiki_ is a knowledge base for the _cxx plugin_. The documents contain info
 * [[Troubleshooting Reports]]
 * [[Troubleshooting Coverage]]  
 * [[Detect and fix parsing errors]]
+* [[Get Debug Information]]
 
 # Developing the _cxx plugin_
 * [Contributing](https://github.com/SonarOpenCommunity/sonar-cxx/blob/master/CONTRIBUTING.md)
