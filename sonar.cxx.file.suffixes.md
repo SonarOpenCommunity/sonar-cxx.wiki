@@ -30,7 +30,7 @@ In the _SonarQube UI_, enter the file suffixes into the fields one by one.
 
 ![Scan Source Code](images/sonar.cxx.file.suffixes.png)
 
-The [SonarCFamily for C/C++](https://www.sonarsource.com/cpp/) is using the analysis parameter `sonar.c.file.suffixes` for `C`, `sonar.cpp.file.suffixes` for `C++` and `sonar.objc.file.suffixes` for `Objective-C`. If you don't want to analyze C/C++/Objective-C files, then prevent them from being analyzed by setting the following properties:
+The [SonarCFamily for C/C++](https://www.sonarsource.com/cpp/) is using the analysis parameter `sonar.c.file.suffixes` for `C`, `sonar.cpp.file.suffixes` for `C++` and `sonar.objc.file.suffixes` for `Objective-C`. If you don't want to analyze C/C++/Objective-C files with the _SonarCFamily plugin_, then prevent them from being analyzed by setting the following properties:
 
 ```ini
 sonar.c.file.suffixes=-
