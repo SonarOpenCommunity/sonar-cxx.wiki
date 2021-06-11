@@ -26,7 +26,13 @@ Sample to be _cxx plugin_ version 1.x compatible (`sonar-project.properties`):
 sonar.cxx.file.suffixes=.cxx,.cpp,.cc,.c,.hxx,.hpp,.hh,.h
 ```
 
- > **Hint:** The [SonarCFamily for C/C++](https://www.sonarsource.com/cpp/) is using the analysis parameter `sonar.c.file.suffixes` for `C` and `sonar.cpp.file.suffixes` for `C++`.
+The [SonarCFamily for C/C++](https://www.sonarsource.com/cpp/) is using the analysis parameter `sonar.c.file.suffixes` for `C`, `sonar.cpp.file.suffixes` for `C++` and `sonar.objc.file.suffixes` for `Objective-C`. If you don't want to analyze C/C++/Objective-C files, then prevent them from being analyzed by setting the following properties:
+
+```ini
+sonar.c.file.suffixes=-
+sonar.cpp.file.suffixes=-
+sonar.objc.file.suffixes=-
+```
 
 In the _SonarQube UI_, enter the file suffixes into the fields one by one.
 
