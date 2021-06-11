@@ -11,6 +11,10 @@ When upgrading to a newer version of the _cxx plugin_ it can happen that the nam
 11 WARN CXX property 'sonar.cxx.cppcheck.reportPath' is no longer supported. Use 'sonar.cxx.cppcheck.reportPaths' instead.
 ```
 
+In addition, _SonarQube UI_ displays warnings in the project overview:
+
+![Scan Source Code](images/invalid-configuration.png)
+
 # File Indexing
 
 Make sure that your source files are read (indexed).
