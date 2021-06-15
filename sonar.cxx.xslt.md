@@ -50,6 +50,25 @@ sonar.cxx.xslt.2.inputs=...
 sonar.cxx.xslt.2.outputs=...
 ```
 
+# Migrate sonar.cxx.xunit.xsltURL
+
+The example below shows how to migrate an XLS transformation from the _cxx plugin_ 1.3. Previously the file `sonar.cxx.xunit.reportPath` was read in and if the parameter `sonar.cxx.xunit.xsltURL` was set, it was transformed into a file with the same name and the file extension `.after_xlst`. This file was then processed by the sensor:
+
+
+```ini
+sonar.cxx.xunit.xsltURL=boosttest-1.x-to-junit-1.0.xsl
+sonar.cxx.xunit.reportPath=reports/*test.xml
+```
+
+As of the version 2, the corresponding solution looks like this:
+
+```ini
+sonar.cxx.xslt.1.stylesheet=boosttest-1.x-to-junit-1.0.xsl
+sonar.cxx.xslt.1.inputs=reports/*test.xml
+sonar.cxx.xslt.1.outputs=*.after_xlst
+sonar.cxx.xunit.reportPath=reports/*test.after_xlst
+```
+
 # Predefined XLS transformations
 
 For some file formats the _cxx plugin_ already includes predefined XLS transformations. The predefined XLST are defined without specifying a path under `.stylesheet`.
