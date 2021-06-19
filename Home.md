@@ -7,6 +7,7 @@ This _Wiki_ is a knowledge base for the _cxx plugin_. The documents contain info
 * [Install the Server](https://docs.sonarqube.org/latest/setup/overview/)
 * [[Install the Plugin]]
 * [[Upgrade the Plugin]]
+* [[Compatibility Matrix]]
 
 # Getting Started
 * [[Scan Source Code]]
