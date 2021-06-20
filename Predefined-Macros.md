@@ -15,7 +15,7 @@ Predefined macros of the _cxx plugin_:
 | `__TIME__` | "??:??:??" | indicates 'time unknown' |
 | `__STDC__` | 1 | 1 means that this compiler conforms to ISO Standard C |
 | `__STDC_HOSTED__` | 1 | This macro is defined, with value 1, if the compiler’s target is a hosted environment. A hosted environment has the complete facilities of the standard C library available. |
-| `__cplusplus` | 201103L | language standard C++11 |
+| `__cplusplus` | 201402L | language standard C++14 |
 
 <br>
 
