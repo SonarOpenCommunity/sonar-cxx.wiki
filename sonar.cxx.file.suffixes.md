@@ -61,3 +61,8 @@ If the configuration is correct, all files with the corresponding file extension
 24 INFO: 3 files indexed
 ```
 
+If a file extension is assigned to more than one language (or plugin), you will get an error message like below:
+
+```
+30 ERROR: Language of file 'sample.cpp' can not be decided as the file matches patterns of both sonar.lang.patterns.cxx : ... and sonar.lang.patterns.cpp : ...
+```
