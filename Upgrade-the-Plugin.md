@@ -78,7 +78,7 @@ The version 2.0 of the _cxx plugin_ is basically a completely new plugin. In ver
   - **cppcheck**: class_X_Y, complexPatternError, cppcheckError, dangerousUsageStrtol, doubleCloseDir, duplicateIf, exceptThrowInAttributeNoThrowFunction, exceptThrowInDeclspecNoThrowFunction, exceptThrowInNoThrowFunction, exceptThrowInNoexecptFunction, ftimeCalled, gmtimeCalled, invalidScanfArgType, leakconfiguration, missingPercentCharacter, obsoleteFunctionasctime, obsoleteFunctionsasctime, obsoleteFunctionsgets, possibleReadlinkBufferOverrun, redundantNextPrevious, simplePatternError, stlBoundries, suspiciousEqualityComparison, syntaxError, tooBigSleepTime, udivError, unknownPattern, unmatchedSuppression, writeOutsideBufferSize, wrongcctypecall
   - **cxx**: MissingIncludeFile
 
-# Known Issues
+**Known Issues**
 
 For an up to date list of known issues see the [issue tracker](https://github.com/SonarOpenCommunity/sonar-cxx/issues).
 - only tested with Java 11
