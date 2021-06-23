@@ -25,7 +25,8 @@ The version 2.0 of the _cxx plugin_ is basically a completely new plugin. In ver
 4. On new _SonarQube_ servers restore the external rules **before** your are scaning a project. If you don’t do that issues are closed and reopened in _New Code_.  
 
 **Important: Names of configuration properties have been changed**
-In the _cxx plugin_, the names of the configuration properties have been changed to match the general naming conventions of _SonarQube_. The _cxx plugin_ checks if old configuration parameters are used and reports this in the LOG file during the scan. Turn debug info on to see the messages.
+
+In the _cxx plugin_, the names of the configuration properties have been changed to match the general naming conventions of _SonarQube_. The _cxx plugin_ checks if old configuration parameters are used and reports this in the LOG file during the scan. [[Troubleshooting Configuration]] describes the details.
 
 **other hints:**
 * tested and released for **SonarQube 7.9 LTS** and **SonarQube 8.9 LTS** with **Java 11** (other versions are not supported)
