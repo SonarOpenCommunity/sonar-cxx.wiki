@@ -41,7 +41,7 @@ In the _cxx plugin_, the names of the configuration properties have been changed
 * The report sensors of the _cxx plugin_ are able to read in C and C++ code. Code read in this way is displayed in _SonarQube_ as the CXX programming language (language key=cxx). In addition, the CXX report sensors also support [SonarCFamily for C/C++](https://www.sonarsource.com/cpp/). Here C++ (language key=cpp) and C (language key=c) are supported. You have to decide which plugin you want to use for [[indexing the source code|Scan Source Code]]. In SonarQube, each file extension must be uniquely assigned to one programming language. When operating several C/C++ plugins in parallel, this must be taken into account during configuration ([[sonar.cxx.file.suffixes]]). Only <ins>one</ins> programming language sensor can read in a source file!
 * rules from external tools are deactivated in **CXX Default Quality Profile** `Sonar way`
   * [[rules from external tools must be activated before usage|Manage-Quality-Profiles]]
-* In the _cxx plugin_, the **names of the configuration properties have been changed** to match the general naming conventions of _SonarQube_. The _cxx plugin_ checks if old configuration parameters are used and reports this in the LOG file during the scan:
+* names of configuration properties have been changed:
   - `sonar.cxx.suffixes.headers` => use key `sonar.cxx.file.suffixes` instead.<br>
      For API detection use `sonar.cxx.api.file.suffixes`
   - `sonar.cxx.suffixes.sources` => use key `sonar.cxx.file.suffixes` instead
