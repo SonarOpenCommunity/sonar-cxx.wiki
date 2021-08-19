@@ -78,6 +78,16 @@ In principle, only **LTS** versions are supported by the _cxx plugin_. Intermedi
   <td>-</td>
   <td>X</td>
  </tr>
+ <tr>
+  <td><b>9.y.x (LTS)</b></td>
+  <td>-</td>
+  <td>-</td>
+  <td>-</td>
+  <td>-</td>
+  <td>-</td>
+  <td>-</td>
+ </tr>
 </table>
 
-<em>(*) - upcoming release</em>
+_- not supported_<br>
+_* upcoming release_
