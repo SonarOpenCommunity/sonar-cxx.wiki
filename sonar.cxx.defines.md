@@ -25,7 +25,7 @@ sonar.cxx.defines=DEBUG 1 \n\
                   SUM(a, b) ((a)+(b)) \n\
 ```
 
-- the maximum total number of character is 4000
+- the maximum total number of characters is 4000
 - additional blanks are removed
 - `\n` is the separator
 - backslash (`\`) at the end of the line is to split over multiple lines
