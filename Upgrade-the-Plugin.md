@@ -46,7 +46,7 @@ In the _cxx plugin_, the names of the configuration properties have been changed
      For API detection use `sonar.cxx.api.file.suffixes`
   - `sonar.cxx.suffixes.sources` => use key `sonar.cxx.file.suffixes` instead
   - `sonar.cxx.cFilesPatterns` => define C++ keywords in an own header file and include it with `sonar.cxx.forceIncludes` instead
-  - `sonar.cxx.xunit.xsltURL` => use `sonar.cxx.xslt.xxx` instead
+  - `sonar.cxx.xunit.xsltURL` => use `sonar.cxx.xslt.xxx` instead (see below stylesheet, inputs, outputs)
   - `sonar.cxx.other.xslt.1.inputs` => use `sonar.cxx.xslt.1.inputs` instead
   - `sonar.cxx.other.xslt.1.outputs` => use `sonar.cxx.xslt.1.outputs` instead
   - `sonar.cxx.other.xslt.1.stylesheet` => use `sonar.cxx.xslt.1.stylesheet` instead
