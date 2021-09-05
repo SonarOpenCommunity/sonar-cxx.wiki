@@ -65,6 +65,7 @@ sonar.cxx.gcc.regex=(?<file>.*):(?<line>[0-9]+):[0-9]+:\\x20warning:\\x20(?<mess
 # Troubleshooting
 
 * If no results are displayed after a successful scan, check [[Manage Quality Profiles]] first.
+* If the sensor cannot read the report, check the encoding of the file, the parameter [[sonar.cxx.gcc.encoding]] must be set correctly.
 * If scanning is failing, check items listed under [[Troubleshooting Configuration]].
 * If no issues are displayed for your source code in _SonarQube_, check the items listed under [[Troubleshooting Reports]].
 * In the case of incomplete scans, [[Detect and fix parsing errors]] gives advice on how to fix this.
