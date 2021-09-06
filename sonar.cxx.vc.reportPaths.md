@@ -7,7 +7,8 @@ Sensor to read reports from the _Visual Studio C/C++ Compiler_. The compiler sen
 # Supported versions
 
 * Link to the tool page: https://visualstudio.microsoft.com/
-* The sensor supports rules from _Visual Studio_ with version 2010 to 2019.
+* The sensor supports rules from _Visual Studio_ with version 2010 to 2019 version 16.11.
+  * [compiler warnings by compiler version](https://docs.microsoft.com/en-us/cpp/error-messages/compiler-warnings/compiler-warnings-by-compiler-version?view=msvc-160)
 
 # Create report
 
