@@ -7,7 +7,7 @@ Sensor to read reports from the [PC-lint](https://gimpel.com/) tool. PC-lint Plu
 # Supported versions
 
 * Link to the tool page: https://gimpel.com/
-* The sensor supports rules from PC-lint with version 9.0.
+* The sensor supports rules from PC-lint 9.0 and PC-lint Plus 1.3.5.
 
 # Create report
 
