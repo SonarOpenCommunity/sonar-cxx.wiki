@@ -110,7 +110,7 @@ In the XML file, the rules must be defined as follows:
 </rules>
 ```
 
-# Example of a report file
+# Example of a rule definition
 
 ```XML
 <rules>
