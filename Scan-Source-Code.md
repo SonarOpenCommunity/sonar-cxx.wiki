@@ -72,6 +72,7 @@ If everything has worked, you should see an output like the one below:
 * To get more information, the [[debug information can be switched on|Get-Debug-Information]].
 * If scanning is failing, check items listed under [[Troubleshooting Configuration]].
 * In the case of incomplete scans, [[Detect and fix parsing errors]] gives advice on how to fix this.
+* [Narrowing the Focus](https://docs.sonarqube.org/latest/project-administration/narrowing-the-focus/) describes several options for configuring exactly what will be analyzed.
 
 # Understanding the scanner .LOG file
 
