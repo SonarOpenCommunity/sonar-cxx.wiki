@@ -38,7 +38,7 @@ Coverage information must be available for all source files defined under `sonar
 
 **Conflicting coverge data**
 
-When multiple sources provide divergent coverage data, they are aggregated. Since _SonarQube 6.2_ you can save several reports for the same file and reorts will be merged using the following "additive" strategy:
+When multiple sources provide divergent coverage data, they are aggregated. Since _SonarQube 6.2_ you can save several reports for the same file and reports will be merged using the following "additive" strategy:
 - Reports should contain coverage data only for executable lines.
 - The coverage data can be spread over several reports.
 - Multiple sensors can be used to read coverage data.
