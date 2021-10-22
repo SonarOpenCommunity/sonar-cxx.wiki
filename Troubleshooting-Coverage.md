@@ -45,7 +45,12 @@ When multiple sources provide divergent coverage data, they are aggregated. Sinc
 - Source code and test code do not have to be in the same programming language.
 - The data is merged with the existing coverage information in each case.
   - Line hits are cumulated.
-  - The maximum value for the condition coverage is used. Examples: 2/4 + 2/4 = 2/4, 2/4 + 3/4 = 3/4
+  - The maximum value for the condition coverage is used.
+```
+     Examples:
+        2/4 + 2/4 = 2/4
+        2/4 + 3/4 = 3/4
+```
 
 # Release versus Debug build
 
