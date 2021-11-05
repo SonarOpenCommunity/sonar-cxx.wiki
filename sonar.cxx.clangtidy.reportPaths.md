@@ -7,7 +7,7 @@ Sensor to read reports from the [Clang-Tidy](https://clang.llvm.org/extra/clang-
 # Supported versions
 
 * Link to the tool page: https://clang.llvm.org/extra/clang-tidy/
-* The sensor supports rules from _Clang-Tidy_ with version LLVM 11.0.1.
+* The sensor supports rules from _Clang-Tidy_ with version LLVM 13.0.1.
 
 # Create report
 
