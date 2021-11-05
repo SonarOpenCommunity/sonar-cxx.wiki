@@ -1,7 +1,7 @@
 
 # Configure _cxx plugin_
 
-The configuration of the Squid sensor is done with `sonar.cxx.squid.disabled` in the configuration file `sonar-project.properties` or _SonarQube UI_.
+The configuration of the _Squid sensor_ is done with `sonar.cxx.squid.disabled` in the configuration file `sonar-project.properties` or _SonarQube UI_.
 
 **Sample for sonar-project.properties:**
 
