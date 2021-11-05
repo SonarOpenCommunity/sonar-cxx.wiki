@@ -11,6 +11,12 @@ In principle, a distinction can be made between parameters for the configuration
 | [[sonar.cxx.file.suffixes]] | Comma-separated list of suffixes for files to analyze (e.g. `.cxx,.cpp,.cc,.c,.hxx,.hpp,.hh,.h`). In the _SonarQube UI_, enter the file suffixes into the fields one by one. To turn off the CXX language, set the first entry to `-`. |
 | [[sonar.cxx.errorRecoveryEnabled]] | Defines the mode for error handling of report files and parsing errors. `False` (strict) terminates after an error or `True` (tolerant) continues. |
 
+### Squid Sensor
+
+| key | description |
+| --- | --- |
+| [[sonar.cxx.squid.disabled]] | Disable parsing of source code, syntax highlighting and metric generation. The source files are still indexed, reports can be read and their results displayed. Turning off will speed up reading of source files. |
+
 ### Preprocessor Parameters
 
 | key | description |
@@ -32,7 +38,7 @@ In principle, a distinction can be made between parameters for the configuration
 | [[sonar.cxx.metric.func.complexity.threshold]] | The parameter defines the threshold for `Complex Functions ...`. Functions and methods with a higher cyclomatic complexity are classified as `complex`. |
 | [[sonar.cxx.metric.func.size.threshold]] | The parameter defines the threshold for `Big Functions ...`. Functions and methods with more lines of code are classified as `big`. |
 
-# CXX Sensors
+# CXX Report Sensors
 
 ### XLS Transformation
 
