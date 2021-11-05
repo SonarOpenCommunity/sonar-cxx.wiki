@@ -5,8 +5,8 @@ The configuration of the error recovery mode parameter is done with `sonar.cxx.s
 
 **Sample for sonar-project.properties:**
 
+Disable parsing of source code, syntax highlighting and metric generation. The source files are still indexed, reports can be read and their results displayed. Turning off will speed up reading of source files.
+
 ```ini
 sonar.cxx.squid.disabled=True
 ```
-
-Disable parsing of source code, syntax highlighting and metric generation. The source files are still indexed, reports can be read and their results displayed. Turning off will speed up reading of source files.
