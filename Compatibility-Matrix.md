@@ -14,6 +14,7 @@ In principle, only **LTS** versions are supported by the _cxx plugin_. Intermedi
   <td></td>
   <td></td>
   <td></td>
+  <td></td>
  </tr>
  <tr>
   <td></td>
@@ -23,10 +24,12 @@ In principle, only **LTS** versions are supported by the _cxx plugin_. Intermedi
   <td><b>v1.3.0</b></td>
   <td><b>v1.3.3</b></td>
   <td><b>v2.0.x</b></td>
+  <td><b>v2.1.x *</b></td>
  </tr>
  <tr>
   <td><b>3.7.x (LTS)</b></td>
   <td>X</td>
+  <td>-</td>
   <td>-</td>
   <td>-</td>
   <td>-</td>
@@ -41,12 +44,14 @@ In principle, only **LTS** versions are supported by the _cxx plugin_. Intermedi
   <td>-</td>
   <td>-</td>
   <td>-</td>
+  <td>-</td>
  </tr>
   <tr>
   <td><b>5.6.x (LTS)</b></td>
   <td>-</td>
   <td>-</td>
   <td>X</td>
+  <td>-</td>
   <td>-</td>
   <td>-</td>
   <td>-</td>
@@ -59,6 +64,7 @@ In principle, only **LTS** versions are supported by the _cxx plugin_. Intermedi
   <td>X</td>
   <td>X</td>
   <td>-</td>
+  <td>-</td>
  </tr>
  <tr>
   <td><b>7.9.x (LTS)</b></td>
@@ -68,6 +74,7 @@ In principle, only **LTS** versions are supported by the _cxx plugin_. Intermedi
   <td>-</td>
   <td>X</td>
   <td>X</td>
+  <td>-</td>
  </tr>
  <tr>
   <td><b>8.9.x (LTS)</b></td>
@@ -77,6 +84,7 @@ In principle, only **LTS** versions are supported by the _cxx plugin_. Intermedi
   <td>-</td>
   <td>-</td>
   <td>X</td>
+  <td>-</td>
  </tr>
  <tr>
   <td><b>9.y.x (LTS)</b></td>
@@ -86,6 +94,7 @@ In principle, only **LTS** versions are supported by the _cxx plugin_. Intermedi
   <td>-</td>
   <td>-</td>
   <td>-</td>
+  <td>beta</td>
  </tr>
 </table>
 
