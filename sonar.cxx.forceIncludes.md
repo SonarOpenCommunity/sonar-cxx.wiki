@@ -6,7 +6,7 @@ This option has the same effect as specifying the file with double quotation mar
 
 The search order for the header files is the same as the quoted include form. The order can be defined via [[sonar.cxx.includeDirectories]].
 
-With [[sonar.cxx.forceIncludes]] and [[sonar.cxx.defines]] it is possible to override the [[predefined macro|Predefined Macros]] values.
+With `sonar.cxx.forceIncludes` and [[sonar.cxx.defines]] the [[predefined macro|Predefined Macros]] values can be redefined.
 
 **See also**
 * [GCC --include](https://gcc.gnu.org/onlinedocs/gcc/Preprocessor-Options.html),
