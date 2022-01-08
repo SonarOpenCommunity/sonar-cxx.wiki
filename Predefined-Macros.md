@@ -17,6 +17,8 @@ Predefined macros of the _cxx plugin_:
 | `__STDC_HOSTED__` | 1 | This macro is defined, with value 1, if the compiler’s target is a hosted environment. A hosted environment has the complete facilities of the standard C library available. |
 | `__cplusplus` | 201402L | language standard C++14 |
 
+> **Hint:** With [[sonar.cxx.defines]] and [[sonar.cxx.forceIncludes]] you can override the predefined macro values.
+
 <br>
 
 **Automatically extract macros from the build system**
