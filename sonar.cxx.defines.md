@@ -7,6 +7,8 @@ List of macros to be used by the preprocessor during analysis. The syntax is the
 
 For most build environments, the _cxx plugin_ [[predefined macros|Predefined Macros]] are not sufficient. Please check your build environment and project settings to see which additional macros you need to define with `sonar.cxx.defines`.
 
+> **Hint:** With `sonar.cxx.defines` and [[sonar.cxx.forceIncludes]] you can override the [[predefined macro|Predefined Macros]] values.
+
 **Sample:**
 
 The following macros from a header file
