@@ -11,7 +11,7 @@ The parameter `sonar.cxx.errorRecoveryEnabled` has impact on [[scanning the sour
 
 * `sonar.cxx.errorRecoveryEnabled= True` (**tolerant mode**)
    - **erroneous reports**: analysis is continued in case of errors in a report file
-   - **source code parsing:** syntax errors within a declaration are skipped, analysis is continued with next declaration in source code file (see [[Error Recovery]])
+   - **source code parsing:** Syntax errors within a declaration are skipped, analysis is continued with next declaration in source code file (see [[Error Recovery]]). In the case of incomplete scans, [[Detect and fix parsing errors]] gives advice on how to fix this.
 
 * `sonar.cxx.errorRecoveryEnabled= False` (**strict mode**)
    - **erroneous reports**: an error in a report file stops the analysis
