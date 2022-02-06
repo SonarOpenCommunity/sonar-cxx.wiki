@@ -1,6 +1,6 @@
-> **This description is only valid for _cxx plugin_ version 1.x**
-
 To get meaningful _SonarQube_ results your code should be syntactically correct code. The _cxx plugin_ has error recovery on declaration level, but do not expect as much guidance as you can get from a C++ compiler.
+
+> **Hint:** In the case of incomplete scans, [[Detect and fix parsing errors]] gives advice on how to fix this.
 
 **Error recovery:**
 * Syntax errors within a declaration are skipped, analysis is continued with next declaration.
