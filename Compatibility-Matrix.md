@@ -93,7 +93,7 @@ In principle, only **LTS** versions are supported by the _cxx plugin_. Intermedi
   <td>-</td>
   <td>-</td>
   <td>-</td>
-  <td>-</td>
+  <td>beta</td>
   <td>beta</td>
  </tr>
 </table>
