@@ -84,7 +84,7 @@ In principle, only **LTS** versions are supported by the _cxx plugin_. Intermedi
   <td>-</td>
   <td>-</td>
   <td>X</td>
-  <td>-</td>
+  <td>beta</td>
  </tr>
  <tr>
   <td><b>9.y.x (LTS)</b></td>
@@ -93,7 +93,7 @@ In principle, only **LTS** versions are supported by the _cxx plugin_. Intermedi
   <td>-</td>
   <td>-</td>
   <td>-</td>
-  <td>beta</td>
+  <td>-</td>
   <td>beta</td>
  </tr>
 </table>
