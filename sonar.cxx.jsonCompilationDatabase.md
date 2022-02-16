@@ -2,6 +2,8 @@
 
 The _cxx plugin_ supports reading the [JSON Compilation Database Format Specification](http://clang.llvm.org/docs/JSONCompilationDatabase.html) to automatically extract the required macros ([[sonar.cxx.defines]]) and include directories ([[sonar.cxx.includeDirectories]]).
 
+> **Hint:** The _cxx plugin_ does not create the _JSON Compilation Database_ itself. This must be created beforehand via an external tool.
+
 A compilation database is a JSON file, which consist of an array of “command objects”, where each command object specifies one way a translation unit is compiled in the project.
 
 Each command object contains the translation unit’s main file, the working directory of the compile run and the actual compile command.
@@ -87,10 +89,11 @@ For global definitions the command object `__global__` is available. Here global
 
 # Configure _cxx plugin_
 
-1. First check if the file extensions read in by the _cxx plugin_ are set ([[sonar.cxx.file.suffixes]]).
-2. Set the analysis parameter `sonar.cxx.jsonCompilationDatabase` in the configuration file `sonar-project.properties` of your project. You have to define a single file with absolute or relative path (see [[Report Paths]] for more hints).
-3. [Narrowing the Focus](https://docs.sonarqube.org/latest/project-administration/narrowing-the-focus/) gives more hints how to include and exclude files. At least `sonar.sources` must match the contents of the database.
-4. Execute the [SonarScanner](https://docs.sonarqube.org/latest/analysis/scan/sonarscanner/) to transfer the project with the report to the _SonarQube Server_.
+1. The _cxx plugin_ does not create the _JSON Compilation Database_ itself. This must be created beforehand via an external tool.
+2. First check if the file extensions read in by the _cxx plugin_ are set ([[sonar.cxx.file.suffixes]]).
+3. Set the analysis parameter `sonar.cxx.jsonCompilationDatabase` in the configuration file `sonar-project.properties` of your project. You have to define a single file with absolute or relative path (see [[Report Paths]] for more hints).
+4. [Narrowing the Focus](https://docs.sonarqube.org/latest/project-administration/narrowing-the-focus/) gives more hints how to include and exclude files. At least `sonar.sources` must match the contents of the database.
+5. Execute the [SonarScanner](https://docs.sonarqube.org/latest/analysis/scan/sonarscanner/) to transfer the project with the report to the _SonarQube Server_.
 
 If the includes and macros come from multiple sources, they are processed in the following order:
 
