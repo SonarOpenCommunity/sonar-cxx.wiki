@@ -3,7 +3,7 @@
           Upgrade problems are rare, but you'll want the backup if anything does happen.
 
                          cxx-sslr-toolkit-x.y.z.jar is not a plugin.
-                           Do not copy it to the _plugins_ folder.
+                           Do not copy it to the plugins folder.
 ***
 
 - Use the _cxx plugin_ [[Compatibility Matrix]] to select the correct plugin version for the _SonarQube_ version you are using. _SonarQube_ versions are based on different Java versions and also have different APIs and UIs.
