@@ -90,6 +90,7 @@ For an up to date list of known issues see the [issue tracker](https://github.co
 - In _SonarQube_, each file extension must be uniquely assigned to one programming language. When operating several C/C++ plugins in parallel, this must be taken into account during configuration. To avoid problems on a server with multiple C++ plugins, [the CXX programming language sensor is disabled by default](https://github.com/SonarOpenCommunity/sonar-cxx/wiki/sonar.cxx.file.suffixes).
 - [Ensure that a rule is enabled](https://github.com/SonarOpenCommunity/sonar-cxx/wiki/Manage-Quality-Profiles) if you get no results. In new SQ versions the default profile is read-only. The cxx plugin does not enable rules for external tools per default.
 - Message: "C++ cannot be analyzed with current _SonarQube_ edition. Please consider upgrading...". SonarQube issues this message when an input file with the file extension .c, .cc, .cpp, .cxx or .c++ is read in the _Community Edition_. Select "Dismiss permanently" to continue without the message.
+- cxx-sslr-toolkit-x.y.z.jar is not a plugin. Do not copy it to the _plugins_ folder. If the JAR file does not contain a SonarQube plugin, the following error message appears in the LOG file when the server is started: `ERROR Web server startup failed java.lang.NullPointerException: Plugin key is missing from manifest.`
 
 --- 
 <br>
