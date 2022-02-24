@@ -27,4 +27,5 @@
 **Additional tools:**
 - `cxx-sslr-toolkit-x.y.z.jar`: is an additional tool to create an AST from parsed source code. The tool is useful to create _XPath checks_ and to verify if the plugin can parse the source code.
 
-   **cxx-sslr-toolkit-x.y.z.jar is not a plugin. Do not copy it to the _plugins_ folder.**
+> * **Hint**: cxx-sslr-toolkit-x.y.z.jar is not a plugin. Do not copy it to the _plugins_ folder. If the JAR file does not contain a SonarQube plugin, the following error message appears in the LOG file when the server is started: `ERROR Web server startup failed java.lang.NullPointerException: Plugin key is missing from manifest.`
+
