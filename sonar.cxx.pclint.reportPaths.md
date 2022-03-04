@@ -16,7 +16,7 @@ In order to run PC-lint and generate a fitting report, make sure:
 * to call it from the projects root directory, so that the paths in the report fit
 * that the parameter matches the `sonar.sources` list in `sonar-project.properties`
 * The PC-lint XML output needs to be formatted:
-```C
+```
 // XML options for cxx plugin.
 -v // Turn off verbosity
 -width(0,0) // Don't break long lines
@@ -26,6 +26,27 @@ In order to run PC-lint and generate a fitting report, make sure:
 -"format_specific= "
 -hFs1 // The height of a message should be 1 i.e. don't output the line in error
 -e900 // 'Successful completion message'
+```
+From the PC-lint `-format` documentation:
+```
+%f = the filename
+(note that option +ffn, standing for "Full File Names", can be used to control whether full path names are used).
+%l = the line number
+%t = the message type (Error, Warning, etc.)
+%n = the message number
+%m = the message text
+%c = the column number
+%C = the column number +1
+%i = the invoking function
+%% = a percent sign
+%(...%) = conditionally include the information denoted
+by ... if the error occurred within a file.
+\n = newline
+\t = tab
+\s = space
+\a = alarm (becomes ASCII 7)
+\q = quote ( "" )
+\ = backslash ( '\' )
 ```
 
 **Sample command lines:**
