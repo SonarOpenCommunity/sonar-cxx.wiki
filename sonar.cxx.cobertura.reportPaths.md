@@ -128,3 +128,7 @@ sonar.cxx.cobertura.reportPaths=coverage.xml
 * If scanning is failing, check items listed under [[Troubleshooting Configuration]].
 * If no issues are displayed for your source code in _SonarQube_, check the items listed under [[Troubleshooting Reports]].
 * In the case of incomplete scans, [[Detect and fix parsing errors]] gives advice on how to fix this.
+
+When the coverage is measured with gcov, it may be that many branches are not covered. By setting the options `--exclude-unreachable-branches` and `--exclude-throw-branches` an improvement can be achieved.
+* With the `gcovr --exclude-unreachable-branches` option, gcovr parses the source code to see whether that line even contains any code. If the line is empty or only contains curly braces, this could be an indication of compiler-generated code that was mis-attributed to that line (such as that for static destruction) and branch coverage will be ignored on that line.
+* With the `gcovr --exclude-throw-branches` option, exception-only branches will be ignored. These are typically arcs from a function call into an exception handler.
