@@ -100,8 +100,18 @@ SYSTEM 'http://cobertura.sourceforge.net/xml/coverage-03.dtd'>
         </class>
         <class branch-rate="0.0" complexity="0.0" filename="sources/file2.cpp" line-rate="0.0" name="file2_cpp">
           <lines>
-            <line branch="false" hits="0" number="2"/>
-            <line branch="false" hits="0" number="4"/>
+            <line branch="false" hits="0" number="33"/>
+            <line branch="true" condition-coverage="0% (0/2)" hits="0" number="35">
+              <conditions>
+              <condition coverage="0%" number="0" type="jump"/>
+              </conditions>
+            </line>
+            <line branch="false" hits="0" number="36"/>
+            <line branch="true" condition-coverage="0% (0/2)" hits="0" number="40">
+              <conditions>
+              <condition coverage="0%" number="0" type="jump"/>
+              </conditions>
+            </line>
           </lines>
         </class>
       </classes>
