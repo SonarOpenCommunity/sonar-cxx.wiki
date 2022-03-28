@@ -2,6 +2,10 @@
 
 Sensor to read [Cobertura](http://cobertura.github.io/cobertura/) coverage reports. _Cobertura_ is a free _Java_ tool that calculates the percentage of code accessed by tests. It can be used to identify which parts of your _Java_ program are lacking test coverage. It is based on jcoverage.
 
+The Cobertura XML report contains the branch coverage and line coverage.
+* The line coverage can be mapped directly to the line coverage supported by SonarQube.
+* The SonarQube condition/decision coverage can be derived from the branch coverage.
+
 Some C++ tools also generate coverage reports in  _Cobertura_ format, this includes, for example, [gcovr](https://gcovr.com/en/stable/) and [OpenCppCoverage](https://github.com/OpenCppCoverage/OpenCppCoverage/).
 
 **Gcovr**
