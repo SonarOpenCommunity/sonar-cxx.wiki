@@ -74,7 +74,7 @@ With _Boost.Test_ use `--log_level=all` or `--log_level=success`:
 BoostTestSample.exe --log_format=XML --log_sink=report.xml --log_level=all --report_level=no
 ```
 
-# Goggle Test Example
+# Google Test Example
 
 This sample creates a test case with _Google Test_:
 
