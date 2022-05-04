@@ -7,8 +7,8 @@ Sensor to read reports from the [Cppckeck](http://cppcheck.sourceforge.net/) too
 # Supported versions
 
 * Link to the tool page: http://cppcheck.sourceforge.net/
-* The sensor supports rules from _Cppcheck_ with version 2.70.
-* The report must be generated with XML file version 2 (`--xml-version=2`).
+* The sensor supports rules from _Cppcheck_ 2.7.
+* The report must be generated with XML file version 2 (default in Cppcheck > 1.81, in older version you have to use `--xml-version=2`).
 
 # Create report
 
@@ -17,7 +17,6 @@ In order to run _Cppcheck_ and generate a fitting report, make sure:
 * to call it from the projects root directory, so that the paths in the report fit
 * to pass all include directories (using `-I <path>`) as otherwise the analysis will be incomplete
 * that the parameter matches the `sonar.sources` list in `sonar-project.properties`
-* to create a XML-report using the parameter `--xml-version=2` for version 2
 * to get the report from the standard error channel
 
 A _Cppcheck_ run may take a while on a big code base. To cut down analysis times, check the following options:
@@ -30,7 +29,7 @@ A _Cppcheck_ run may take a while on a big code base. To cut down analysis times
 **Sample command lines:**
 
 ```shell
-cppcheck --xml-version=2 . 2> report.xml
+cppcheck --xml . 2> report.xml
 cppcheck -v --enable=all --xml -I[include directory] [sources] 2> report.xml
 ```
 
