@@ -7,7 +7,7 @@ Sensor to read reports from the [Cppckeck](http://cppcheck.sourceforge.net/) too
 # Supported versions
 
 * Link to the tool page: http://cppcheck.sourceforge.net/
-* The sensor supports rules from _Cppcheck_ 2.7.
+* The sensor supports rules from _Cppcheck_ 2.7 (and previous versions).
 * The report must be generated with XML file version 2 (default in _Cppcheck_ > 1.81, in older version you have to use `--xml-version=2`).
 
 # Create report
@@ -41,7 +41,7 @@ If the tool was executed successfully, a report like the example below should be
 ```XML
 <?xml version="1.0" encoding="UTF-8"?>
 <results version="2">
-    <cppcheck version="2.20">
+    <cppcheck version="x.yz"> <!--version used for analysis-->
     <errors>
         <error id="someError" severity="error" msg="short error text"
             verbose="long error text" inconclusive="true">
