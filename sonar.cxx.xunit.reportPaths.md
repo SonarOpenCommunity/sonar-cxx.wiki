@@ -37,7 +37,7 @@ _xUnit_ is not really a standard. There are many variants, most of which differ 
 * the root tag `<testsuites>` is ignored and the included `<testsuite>` tags are processed instead
 * the `<testsuite>` tags can be nested
 
-* Inside a `<testsuite>` element, insert `<testCase>` attributes for each test run by unit tests. It can have the following attributes:
+* Inside a `<testsuite>` element, insert `<testCase>` tags for each test run by unit tests. It can have the following attributes:
   * `<testCase>` (mandatory)
     * `name` (mandatory): name of the test case
     * `duration` (mandatory): long value in milliseconds
