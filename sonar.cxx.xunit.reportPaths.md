@@ -36,7 +36,7 @@ _xUnit_ is not really a standard. There are many variants, most of which differ 
 **Hints:**
 * the root tag `<testsuites>` is ignored and the included `<testsuite>` tags are processed instead
 * the `<testsuite>` tags can be nested
-* The `filename` attribute is optional and tool specific. The `filename` attribute can be added to the `<testsuite>` or the `<testcase>` tag. The values of these attributes should contain a path to the corresponding source file. The path can be absolute or relative to the project base directory.
+* The `filename` attribute is optional and tool specific. The `filename` attribute can be added to the `<testsuite>` or the `<testcase>` tag. The values of these attributes should contain a path to the corresponding source file. The path can be absolute or relative to the project base directory. The files present in the report must be test file names, not source code files covered by tests (see [sonar.tests](https://docs.sonarqube.org/latest/analysis/analysis-parameters/) analysis parameter).
 
 ```XML
 <testsuite name="ts" filename="tests/mytest.cc" ... >
