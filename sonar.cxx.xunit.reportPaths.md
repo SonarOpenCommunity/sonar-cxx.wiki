@@ -95,6 +95,12 @@ With _Boost.Test_ use `--log_level=all` or `--log_level=success`:
 BoostTestSample.exe --log_format=XML --log_sink=report.xml --log_level=all --report_level=no
 ```
 
+_CTest_ sample:
+
+```shell
+ctest --output-junit report.xml
+```
+
 # Google Test Example
 
 This sample creates a test case with _Google Test_:
@@ -165,6 +171,29 @@ If the tool was executed successfully, a report like the example below should be
   </TestSuite>
 </TestLog>
 ```
+
+# CTest Example
+
+The _CTest_ executable is the CMake test driver program. CMake-generated build trees created for projects that use the [enable_testing()](https://cmake.org/cmake/help/latest/command/enable_testing.html#command:enable_testing) and [add_test()](https://cmake.org/cmake/help/latest/command/add_test.html#command:add_test) commands have testing support. This program will run the tests and report results. For details more, see the [cmake](https://cmake.org/cmake/help/latest/manual/ctest.1.html) documentation.
+
+Run _CTest_ to create a report:
+
+```shell
+ctest --output-junit report.xml
+```
+
+If the tool was executed successfully, a report like the example below should be generated:
+
+```XML
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Linux-amd64-cc-mpi" tests="3" failures="0" disabled="0" skipped="0" hostname="esthar" time="0" timestamp="2022-08-08T09:51:26" >
+   <testcase name="heat_seq_usage" classname="heat_seq_usage" time="0.000872568" status="run"></testcase>
+   <testcase name="heat_seq_err_10" classname="heat_seq_err_10" time="0.000996883" status="run"></testcase>
+   <testcase name="heat_par_4" classname="heat_par_4" time="0.382706" status="run"></testcase>
+</testsuite>
+```
+
+* **Hint:** _CTest_ does not support the `filename` tag, i.e. you cannot see test metrics per test file.
 
 # Configure _cxx plugin_
 
