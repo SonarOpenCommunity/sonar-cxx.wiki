@@ -37,13 +37,14 @@ _xUnit_ is not really a standard. There are many variants, most of which differ 
 * the root tag `<testsuites>` is ignored and the included `<testsuite>` tags are processed instead
 * the `<testsuite>` tags can be nested
 
-* Inside a `<testsuite>` element, insert `<testCase>` tags for each test run by unit tests. It can have the following attributes:
-  * `<testCase>` (mandatory)
+* Within a `<testsuite>` element, each unit test is represented by a `<testcase>` tag. It can have the following attributes:
+  * `<testcase>` (mandatory)
     * `name` (mandatory): name of the test case
-    * `duration` (mandatory): long value in milliseconds
-    * failure|error|skipped (optional): if the test is not OK, report the cause with a message and a long description
-    * `message` (mandatory): short message describing the cause
-    * `stacktrace` (optional): long message containing details about failure|error|skipped status
+    * `classname` (optional): name of the test case class. If available, the class name is combined with the test case name. The plugin can't derive the the test file name from the classname.
+    * `time` (optional): long value in milliseconds
+    * `status` (optional): `failure|error|skipped`: Error status of the test case, if not present `ok` is assumed. _Google Test_ reports mark the skipped tests with status `notrun`.
+    * `message` (optional): short message describing the cause
+    * `stacktrace` (optional): long message containing details about `failure|error|skipped` status
 * The `filename` attribute is optional and tool specific. The `filename` attribute can be added to the `<testsuite>` or the `<testcase>` tag. The values of these attributes should contain a path to the corresponding source file. The path can be absolute or relative to the project base directory. The files present in the report must be test file names, not source code files covered by tests (see [sonar.tests](https://docs.sonarqube.org/latest/analysis/analysis-parameters/) analysis parameter).
 
 ```XML
