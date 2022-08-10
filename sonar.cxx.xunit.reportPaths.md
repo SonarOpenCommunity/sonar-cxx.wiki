@@ -185,3 +185,6 @@ sonar.cxx.xunit.reportPaths=sample.after_xslt
 # Troubleshooting
 
 * If scanning is failing, check items listed under [[Troubleshooting Configuration]].
+* If only a total metric and no values per test file are displayed, the report file does not contain a `filename` tag or the paths are invalid.
+* To display metrics per test file, [sonar.tests](https://docs.sonarqube.org/latest/analysis/analysis-parameters/) must be set correctly and the report must contain `filename` tags.
+* New versions of _SonarQube_ do not display the contents of the `message` and `stacktrace` tags in the user interface.
