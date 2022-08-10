@@ -64,11 +64,11 @@ and/or
 
 # Test Case metrics in the SonarQube user interface
 
-The image below shows the display of test metrics in SonarQube 8.9 LTS. To do this, select **Measures > Coverage > Tests** (1 -> 2) in your project.
+The image below shows the display of test metrics in _SonarQube 8.9 LTS_. To do this, select **Measures > Coverage > Tests** (1 -> 2) in your project.
 
 At the top, the aggregated total number of tests is displayed (3). Below that, the tests per test file are displayed (4). The display per test file only appears if the `filename` tag is set in the report.
 
-* Hint: The display options are limited, more details are not displayed.
+* **Hint:** The display options are limited, more details are not displayed.
 
 > [SonarSource comments as follows:](https://community.sonarsource.com/t/generic-test-where-can-i-find-message-and-stacktrace-in-the-sq-ui/68696) I’ll be honest & say that as an organization we’ve never really believed in those test metrics. Why? Because we feel that if you’ve got failing tests, the pipeline should stop then & there. You shouldn’t just count the failures & move on. That’s why we’ve slowly but surely been moving away from these metrics.
 
