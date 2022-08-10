@@ -66,6 +66,8 @@ and/or
 
 The image below shows the display of test metrics in SonarQube 8.9 LTS. To do this, select **Measures > Coverage > Tests** (1 -> 2) in your project. At the top, the aggregated total number of tests is displayed (3). Below that, the tests per test file are displayed (4). The display per test file only appears if the `filename` tag is set in the report.
 
+![Unit Test Metrics](images/unit-test-metrics.png)
+
 # Create report
 
 In order to generate a fitting report, make sure:
