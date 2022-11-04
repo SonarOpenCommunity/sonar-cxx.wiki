@@ -4,6 +4,7 @@ In principle, only **LTS** versions are supported by the _cxx plugin_. Intermedi
 
 * [Download a SonarQube version](https://www.sonarqube.org/downloads/)
 * [Download a cxx plugin version](https://github.com/SonarOpenCommunity/sonar-cxx/releases)
+* [Latest snapshot](https://github.com/SonarOpenCommunity/sonar-cxx/releases)
 
 <table>
  <tr>
