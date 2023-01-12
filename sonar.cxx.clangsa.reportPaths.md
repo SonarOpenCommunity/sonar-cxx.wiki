@@ -7,7 +7,7 @@ Sensor to read reports from the [Clang Static Analyzer](https://clang-analyzer.l
 # Supported versions
 
 * Link to the tool page: https://clang-analyzer.llvm.org/
-* The sensor supports rules from _Clang Static Analyzer_ with version LLVM 13.0.1.
+* The sensor supports rules from _Clang Static Analyzer_ with version LLVM 16.0.0.
 * [plist](https://en.wikipedia.org/wiki/Property_list) output format is supported
 
 # Create report
