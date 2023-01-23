@@ -99,5 +99,5 @@ In principle, a distinction can be made between parameters for the configuration
 | --- | --- |
 | [sonar.externalIssuesReportPaths](https://docs.sonarqube.org/latest/analyzing-source-code/importing-external-issues/generic-issue-import-format/) | Generic issue import format: SonarQube supports a generic import format for raising external issues in code. You can use this format to import issues from your favorite linter even if there's no plugin for it. |
 | [sonar.sarifReportPaths](https://docs.sonarqube.org/latest/analyzing-source-code/importing-external-issues/importing-issues-from-sarif-reports/) | Importing issues from SARIF reports: SonarQube supports the standard Static Analysis Results Interchange Format (SARIF) for raising external issues in code. |
-| [[sonar.cxx.other.reportPaths]] | Comma-separated paths (absolute or relative to the project base directory) to `*.xml` files with `other` issues. Ant patterns are accepted for relative paths. |
-| [[sonar.cxx.other.rules]] | XML rule definitions for `other` code analyzers. Use a separate field for each tool. |
+| [[sonar.cxx.other.reportPaths]] | CXX plugin specific generic issue import format: Comma-separated paths (absolute or relative to the project base directory) to `*.xml` files with `other` issues. Ant patterns are accepted for relative paths. |
+| [[sonar.cxx.other.rules]] | CXX plugin specific XML rule definitions for `other` code analyzers. Use a separate field for each tool. |
