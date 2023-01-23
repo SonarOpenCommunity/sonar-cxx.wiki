@@ -16,6 +16,16 @@ Predefined macros of the _cxx plugin_:
 | `__STDC__` | 1 | 1 means that this compiler conforms to ISO Standard C |
 | `__STDC_HOSTED__` | 1 | This macro is defined, with value 1, if the compiler’s target is a hosted environment. A hosted environment has the complete facilities of the standard C library available. |
 | `__cplusplus` | 201402L | language standard C++14 |
+| `__has_builtin(x) | 0 | defines [Feature Checking Macro](https://clang.llvm.org/docs/LanguageExtensions.html#id12) |
+| `__has_feature(x) | 0 | defines [Feature Checking Macro](https://clang.llvm.org/docs/LanguageExtensions.html#id12) |
+| `__has_extension(x) | 0 | defines [Feature Checking Macro](https://clang.llvm.org/docs/LanguageExtensions.html#id12) |
+| `__has_cpp_attribute(x) | 0 | defines [Feature Checking Macro](https://clang.llvm.org/docs/LanguageExtensions.html#id12) |
+| `__has_c_attribute(x) | 0 | defines [Feature Checking Macro](https://clang.llvm.org/docs/LanguageExtensions.html#id12) |
+| `__has_attribute(x) | 0 | defines [Feature Checking Macro](https://clang.llvm.org/docs/LanguageExtensions.html#id12) |
+| `__has_declspec_attribute(x) | 0 | defines [Feature Checking Macro](https://clang.llvm.org/docs/LanguageExtensions.html#id12) |
+| `__is_identifier(x) | 1 | defines [Feature Checking Macro](https://clang.llvm.org/docs/LanguageExtensions.html#id12) |
+| `__has_warning(x) | 0 | defines [Feature Checking Macro](https://clang.llvm.org/docs/LanguageExtensions.html#id12) |
+
 
 > **Hint:** With [[sonar.cxx.defines]] and [[sonar.cxx.forceIncludes]] the predefined macro values can be redefined.
 

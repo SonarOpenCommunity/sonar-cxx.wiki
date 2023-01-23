@@ -53,6 +53,7 @@ In principle, a distinction can be made between parameters for the configuration
 | [[sonar.cxx.nunit.reportPaths]] | Paths to NUnit execution reports. Multiple paths may be comma-delimited, or included via wildcards. Note that while measures such as the number of tests are displayed at project level, no drilldown is available. |
 | [[sonar.cxx.vstest.reportPaths]] | Paths to VSTest reports. Multiple paths may be comma-delimited, or included via wildcards. Note that while measures such as the number of tests are displayed at project level, no drilldown is available. |
 | [[sonar.cxx.xunit.reportPaths]] | Comma-separated list of paths to the various directories containing the *.xml xUnit report files. Each path may be absolute or relative to the project base directory. Ant patterns are accepted for relative paths. Note that while measures such as the number of tests are displayed at project level, no drilldown is available. |
+| [sonar.testExecutionReportPaths](https://docs.sonarqube.org/latest/analyzing-source-code/test-coverage/generic-test-data/#generic-test-execution) | Generic test execution report format: SonarQube supports a generic format for test execution import. If the native output of your tool is not supported by SonarQube, you must convert it to this format. |
 
 ### Coverage
 
@@ -63,6 +64,7 @@ In principle, a distinction can be made between parameters for the configuration
 | [[sonar.cxx.ctctxt.encoding]] | Defines the encoding to be used to read the files from `sonar.cxx.ctctxt.reportPaths` (default is `UTF-8`). |
 | [[sonar.cxx.ctctxt.reportPaths]] | Comma-separated list of paths pointing to coverage reports (absolute or relative to the project base directory). Ant patterns are accepted for relative path. The reports have to conform to the `Testwell CTC++ textural format`. |
 | [[sonar.cxx.vscoveragexml.reportPaths]] | Comma-separated list of paths pointing to coverage reports (absolute or relative to the project base directory). Ant patterns are accepted for relative path. The reports have to conform to the `Visual Studio Coverage XML format`. |
+| [sonar.coverageReportPaths](https://docs.sonarqube.org/latest/analyzing-source-code/test-coverage/generic-test-data/#generic-test-coverage) | Generic test coverage report format: SonarQube supports a generic format for test coverage import. If the native output of your coverage tool is not supported by SonarQube, you must convert it to this format. |
 
 ### Compiler
 
@@ -91,9 +93,11 @@ In principle, a distinction can be made between parameters for the configuration
 | [[sonar.cxx.valgrind.reportPaths]] | Comma-separated paths (absolute or relative to the project base directory) to `*.xml` files with `Valgrind` issues. Ant patterns are accepted for relative paths. |
 | [[sonar.cxx.vera.reportPaths]] | Comma-separated paths (absolute or relative to the project base directory) to `*.xml` files with `Vera++` issues. Ant patterns are accepted for relative paths. |
 
-### Generic
+### Generic issues
 
 | key | description |
 | --- | --- |
+| [sonar.externalIssuesReportPaths](https://docs.sonarqube.org/latest/analyzing-source-code/importing-external-issues/generic-issue-import-format/) | Generic issue import format: SonarQube supports a generic import format for raising external issues in code. You can use this format to import issues from your favorite linter even if there's no plugin for it. |
+| [sonar.sarifReportPaths](https://docs.sonarqube.org/latest/analyzing-source-code/importing-external-issues/importing-issues-from-sarif-reports/) | Importing issues from SARIF reports: SonarQube supports the standard Static Analysis Results Interchange Format (SARIF) for raising external issues in code. |
 | [[sonar.cxx.other.reportPaths]] | Comma-separated paths (absolute or relative to the project base directory) to `*.xml` files with `other` issues. Ant patterns are accepted for relative paths. |
 | [[sonar.cxx.other.rules]] | XML rule definitions for `other` code analyzers. Use a separate field for each tool. |
