@@ -25,7 +25,7 @@ As a general rule, only **LTS** versions are supported by the _cxx plugin_. Inte
   <td><b>v1.3.0</b></td>
   <td><b>v1.3.3</b></td>
   <td><b>v2.0.x</b></td>
-  <td><b>v2.1.x *</b></td>
+  <td><b>v2.1.x</b></td>
  </tr>
  <tr>
   <td><b>3.7.x (LTS)</b></td>
@@ -85,17 +85,17 @@ As a general rule, only **LTS** versions are supported by the _cxx plugin_. Inte
   <td>-</td>
   <td>-</td>
   <td>X</td>
-  <td>latest snapshot</td>
+  <td>X</td>
  </tr>
  <tr>
-  <td><b>9.y.x (LTS)</b></td>
+  <td><b>9.9.x (LTS)</b></td>
   <td>-</td>
   <td>-</td>
   <td>-</td>
   <td>-</td>
   <td>-</td>
   <td>-</td>
-  <td>latest snapshot</td>
+  <td>X</td>
  </tr>
 </table>
 
