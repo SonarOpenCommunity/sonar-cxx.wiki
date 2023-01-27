@@ -11,7 +11,7 @@ The version 2.1 of the _cxx plugin_ is a minor update. Essentially, adjustments 
 
 ***
          Important: If you are migrating from a version older than 2.0,
-            make sure you also read the notes under Upgrade to 2.0.x.
+            make sure you also read the notes under 'Upgrade to 2.0.x'.
 ***
 
 **Important: In order not to lose the existing `C++ (Community)` Quality Profiles:**
