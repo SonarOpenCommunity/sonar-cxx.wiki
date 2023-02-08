@@ -25,9 +25,11 @@ The version 2.1 of the _cxx plugin_ is a minor update. Essentially, adjustments 
 4. On new _SonarQube_ servers restore the external rules **before** your are scaning a project. If you don’t do that issues are closed and reopened in _New Code_.  
 
 **other hints:**
-* tested and released for **SonarQube 8.9 LTS** and **SonarQube 9.9 LTS** with **Java 11** (other versions are not supported)
+* tested and released for **SonarQube 9.9 LTS** with **Java 17** (other versions are not supported)
   - see also [[Compatibility Matrix]]
-  - The plugin requires Java 11 on scanner and server side: install JDK 11 (e.g http://jdk.java.net/archive/) and update `JAVA_HOME` to point to the installation directory.
+* tested and released for **SonarQube 8.9 LTS** with **Java 11** (other versions are not supported)
+  - see also [[Compatibility Matrix]]
+* The plugin requires Java 11 or Java 17 on scanner side: install a Java version (e.g http://jdk.java.net/archive/) and update `JAVA_HOME` to point to the installation directory.
 * To avoid problems on a _SonarQube Server_ with multiple C++ plugins, **the CXX programming language sensor is disabled by default** ([[sonar.cxx.file.suffixes]]=-). This configuration parameter must therefore be set explicitly now (default was previously `.cxx,.cpp,.cc,.c,.hxx,.hpp,.hh,.h`).
 * The configuration settings of the CXX programming language sensor can be found under **Administration > CXX**.
 * The configuration settings of the CXX report file sensors can be found under **Administration > CXX External Analyzers**.
@@ -38,8 +40,8 @@ The version 2.1 of the _cxx plugin_ is a minor update. Essentially, adjustments 
 **Known Issues**
 
 For an up to date list of known issues see the [issue tracker](https://github.com/SonarOpenCommunity/sonar-cxx/issues).
-- only tested with Java 11
-  - Message "The plugin [cxx] does not support Java 1.8.0, UnsupportedClassVersionError". To solve this download _OpenJDK 11_ und unzip it (http://jdk.java.net/archive/). Point with the _JAVA_HOME_ environment variable to the Java 11 location.
+- only tested with Java 11 and Java 17
+  - Message "The plugin [cxx] does not support Java 1.8.0, UnsupportedClassVersionError". To solve this download _OpenJDK 11 or 17_ und unzip it (http://jdk.java.net/archive/). Point with the _JAVA_HOME_ environment variable to the Java 11 or 17 location.
 - In _SonarQube_, each file extension must be uniquely assigned to one programming language. When operating several C/C++ plugins in parallel, this must be taken into account during configuration. To avoid problems on a server with multiple C++ plugins, [the CXX programming language sensor is disabled by default](https://github.com/SonarOpenCommunity/sonar-cxx/wiki/sonar.cxx.file.suffixes).
 - [Ensure that a rule is enabled](https://github.com/SonarOpenCommunity/sonar-cxx/wiki/Manage-Quality-Profiles) if you get no results. In new SQ versions the default profile is read-only. The cxx plugin does not enable rules for external tools per default.
 - Message: "C++ cannot be analyzed with current _SonarQube_ edition. Please consider upgrading...". SonarQube issues this message when an input file with the file extension .c, .cc, .cpp, .cxx or .c++ is read in the _Community Edition_. Select "Dismiss permanently" to continue without the message.
