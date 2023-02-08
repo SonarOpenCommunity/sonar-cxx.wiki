@@ -58,7 +58,7 @@ As a general rule, only **LTS** versions are supported by the _cxx plugin_. Inte
   <td>-</td>
  </tr>
  <tr>
-  <td><b>6.7.x (LTS)</b></td>
+  <td><b>6.7.x (LTS) / Java 8</b></td>
   <td>-</td>
   <td>-</td>
   <td>X</td>
@@ -68,7 +68,7 @@ As a general rule, only **LTS** versions are supported by the _cxx plugin_. Inte
   <td>-</td>
  </tr>
  <tr>
-  <td><b>7.9.x (LTS)</b></td>
+  <td><b>7.9.x (LTS) / Java 11</b></td>
   <td>-</td>
   <td>-</td>
   <td>-</td>
