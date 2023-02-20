@@ -10,13 +10,12 @@ When time passes and you get the feeling its time for a new release, things are 
 * Missing authors are added to to the list of developers in the [pom.xml](https://github.com/SonarOpenCommunity/sonar-cxx/blob/master/pom.xml)
 * Consider extending the tests, especially the [integration](https://github.com/SonarOpenCommunity/sonar-cxx/tree/master/integration-tests) ones, especially having the new features in mind.
 * The CI is green:
-  * [Travis CI](https://travis-ci.org/SonarOpenCommunity/sonar-cxx) is green.
-  * [AppVeyor CI](https://travis-ci.org/SonarOpenCommunity/sonar-cxx) is green.
+  * [GitHub Actions](https://github.com/SonarOpenCommunity/sonar-cxx/actions/workflows/cxx-ci.yml) workflow is green.
   * Additionally: make sure the integration tests do pass for all SQ versions, which are mentioned in the compatibility matrix.
 * The source code quality of the _cxx plugin_ is acceptable.
   * [Use SonarQube as a tool for that](https://sonarcloud.io/dashboard?id=org.sonarsource.sonarqube-plugins.cxx%3Acxx) is green.
 * The [sample project](https://github.com/SonarOpenCommunity/sonar-cxx/tree/master/sonar-cxx-plugin/src/samples) still works with the latest build.
-* Make sure the `cxx-sslr-toolkit` works (can be started, parses complex files and doesnt throw exceptions)
+* Make sure the `cxx-sslr-toolkit` works (can be started, parses complex files and doesn't throw exceptions)
 * The parent-section in the `pom.xml` references a recent version of the parent pom.
 * Core users did some field testing and didn't found any serious issues
 
