@@ -7,7 +7,15 @@ The [[Predefined Macros]] matching the _Visual Studio_ version are generated and
 # Supported versions
 
 * Link to the tool page: https://github.com/dotnet/msbuild, https://visualstudio.microsoft.com/
-* Supportig _Visual Studio_ 2010 to 2019.
+* Supporting _Visual Studio_ 2010 to 2019.
+  * **Platform toolset**
+    * Visual Studio 2010: **v100**
+    * Visual Studio 2012: **v110**
+    * Visual Studio 2013: **v120**
+    * Visual Studio 2015: **v140**
+    * Visual Studio 2017: **v141**
+    * Visual Studio 2019: **v142**
+    * Visual Studio 2022: **v143** (not supported)
 
 # Create .LOG file
 
