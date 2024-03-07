@@ -9,9 +9,12 @@ Importing generic issue reports is a good solution when there's a very specific 
 
 # Writing a SonarQube plugin in Java that uses SonarQube APIs to add new rules
 
-Writing custom rules for C++ is a six-step process:
+Writing custom rules for CXX is a six-step process:
 
 * Create a new _SonarQube_ custom rules plugin (use https://github.com/SonarOpenCommunity/cxx-custom-checks-example-plugin as template).
+  * As a first step, the [pom.xml](https://github.com/SonarOpenCommunity/cxx-custom-checks-example-plugin/blob/master/pom.xml) file must be adapted. The version numbers must match the versions of the _cxx plugin_ ([cxx plugin pom.xml](https://github.com/SonarOpenCommunity/sonar-cxx/blob/master/pom.xml)) for which custom rules are written.
+  * Under [Advanced build properties](https://docs.sonarsource.com/sonarqube/latest/extension-guide/developing-a-plugin/plugin-basics/#advanced-build-properties) you will find further instructions for setting the metadata.
+  * [sonar-plugin-api](https://github.com/SonarSource/sonar-plugin-api?tab=readme-ov-file#sonar-plugin-api) describes changes to the API.
 * Put a dependency on the API of the [cxx plugin](https://github.com/SonarOpenCommunity/sonar-cxx). The _cxx plugin_ must be built locally with _Maven_ so that it is available in the local _Maven Repository_ and can be used as a dependency in the custom plugin.
 * Create as many custom rules as required. The rules must be derived from [CustomCxxRulesDefinition](https://github.com/SonarOpenCommunity/sonar-cxx/blob/master/sonar-cxx-plugin/src/main/java/org/sonar/plugins/cxx/CustomCxxRulesDefinition.java).
 * Generate the _SonarQube_ custom rules plugin (jar file).
@@ -20,8 +23,64 @@ Writing custom rules for C++ is a six-step process:
 
 The description [Plugin Basics](https://docs.sonarsource.com/sonarqube/latest/extension-guide/developing-a-plugin/plugin-basics/) is a good starting point for writing your own extensions. In addition, [Adding Coding Rules](https://docs.sonarsource.com/sonarqube/latest/extension-guide/adding-coding-rules/) gives further useful hints.
 
-The existing cxx rules can be used as a template for the new rules:
+The existing _CXX rules_ can be used as a template for the new rules:
 https://github.com/SonarOpenCommunity/sonar-cxx/tree/master/cxx-checks/src/main/java/org/sonar/cxx/checks
+
+**Sample:**
+```Java
+public final class MyCustomRulesPlugin implements Plugin {
+
+  @Override
+  public void define(Context context) {
+    context.addExtension(
+      MyCustomRulesDefinition.class
+    );
+  }
+}
+
+public class MyCustomRulesDefinition extends CustomCxxRulesDefinition {
+
+  @Override
+  public String repositoryName() {
+    return "MyCustomCxxRepository";
+  }
+
+  @Override
+  public String repositoryKey() {
+    return "mycustomcxxrepo";
+  }
+
+  @SuppressWarnings("rawtypes")
+  @Override
+  public Class[] checkClasses() {
+    return new Class[]{
+      UsingNamespaceCheck.class
+    };
+  }
+}
+
+@Rule(
+  key = "UsingNamespace",
+  priority = Priority.BLOCKER,
+  name = "Using namespace directives are not allowed",
+  tags = {Tag.CONVENTION})
+@SqaleConstantRemediation("5min")
+@ActivatedByDefault
+public class UsingNamespaceCheck extends SquidCheck<Grammar> {
+
+  @Override
+  public void init() {
+    subscribeTo(CxxGrammarImpl.usingDirective);
+  }
+
+  @Override
+  public void visitNode(AstNode node) {
+    getContext().createLineViolation(this, "Using namespace are not allowed.", node);
+  }
+}
+```
+
+
 
 # Example Plugin
 
