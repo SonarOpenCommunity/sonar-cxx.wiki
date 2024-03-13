@@ -25,6 +25,9 @@ void test()
   int value;
 }
 ```
+Resulting AST:
+
+![grafik](https://github.com/SonarOpenCommunity/sonar-cxx/assets/6077367/f8407195-cdbf-4900-b51d-6f8c98ab0708)
 
 Optional an Ant-style matching pattern (*matchFilePattern*) for the path can be defined. In case of an empty *matchFilePattern* all files are used.
 
