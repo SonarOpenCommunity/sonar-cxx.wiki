@@ -34,7 +34,7 @@ In case the preprocessor is not able to evaluate a macro or expression, you get 
 ... WARN: ... preprocessor error evaluating expression ... assuming 0
 ```
 
-Without the macro `WINAPI` the following code is syntactically incorrect:
+Without the macro `WINAPI` the following code is syntactically incorrect. Syntax errors within a declaration are skipped, analysis is continued with next declaration in source code file (see [[Error Recovery]]):
 
 ```C++
 int WINAPI func() // syntax error
@@ -49,8 +49,6 @@ Results in:
 ... DEBUG: ... skip declaration: ...
 ... DEBUG: ... syntax error: ...
 ```
-
-Syntax errors within a declaration are skipped, analysis is continued with next declaration in source code file (see [[Error Recovery]]).
 
 In contrast, data types often do not have to be known to produce syntactically correct code:
 
