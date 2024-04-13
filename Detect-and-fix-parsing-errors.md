@@ -29,6 +29,11 @@ To parse the code in the same way as in your build environment you have to set t
 * [[Predefined Macros]]
 * [[Dealing with compiler specific code pieces]]
 
+In case the preprocessor is not able to evaluate a macro or expression, you get a warning and the result is 0. Each source code file is analyzed independently, so that warnings can appear several times in the log file.
+```C++
+... WARN: ... preprocessor error evaluating expression ... assuming 0
+```
+
 Without the macro `WINAPI` the following code is syntactically incorrect:
 
 ```C++
