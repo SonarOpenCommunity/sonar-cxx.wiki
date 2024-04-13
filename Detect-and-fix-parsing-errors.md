@@ -50,6 +50,8 @@ Results in:
 ... DEBUG: ... syntax error: ...
 ```
 
+Syntax errors within a declaration are skipped, analysis is continued with next declaration in source code file (see [[Error Recovery]]).
+
 In contrast, data types often do not have to be known to produce syntactically correct code:
 
 ```C++
