@@ -29,6 +29,7 @@ The version 2.1 of the _cxx plugin_ is a minor update. Essentially, adjustments 
   - see also [[Compatibility Matrix]]
 * tested and released for **SonarQube 8.9 LTS** with **Java 11** (other versions are not supported)
   - see also [[Compatibility Matrix]]
+* If you're running SonarQube 9.9 with Java 11 as scanner runtime environment, the latest compatible [SonarScanner version](https://docs.sonarsource.com/sonarqube/9.9/analyzing-source-code/scanners/sonarscanner/) is 4.8.x. Later SonarScanner versions require Java 17 as runtime environment.
 * The plugin requires Java 11 or Java 17 on scanner side: install a Java version (e.g http://jdk.java.net/archive/) and update `JAVA_HOME` to point to the installation directory.
 * To avoid problems on a _SonarQube Server_ with multiple C++ plugins, **the CXX programming language sensor is disabled by default** ([[sonar.cxx.file.suffixes]]=-). This configuration parameter must therefore be set explicitly now (default was previously `.cxx,.cpp,.cc,.c,.hxx,.hpp,.hh,.h`).
 * The configuration settings of the CXX programming language sensor can be found under **Administration > CXX**.
