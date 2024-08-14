@@ -25,6 +25,8 @@
 
 - Also remember to check the _Quality Profile_ on a new _SonarQube Server_. [[Are the rules you are using enabled|Manage Quality Profiles]]?
 
+- If you're running SonarQube 9.9 with Java 11 as scanner runtime environment, the latest compatible [SonarScanner version](https://docs.sonarsource.com/sonarqube/9.9/analyzing-source-code/scanners/sonarscanner/) is 4.8.x. Later SonarScanner versions require Java 17 as runtime environment.
+
 **Additional tools:**
 - `cxx-sslr-toolkit-x.y.z.jar`: is an additional tool to create an AST from parsed source code. The tool is useful to create _XPath checks_ and to verify if the plugin can parse the source code.
 
