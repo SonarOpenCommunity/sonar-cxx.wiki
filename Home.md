@@ -19,6 +19,7 @@ This _Wiki_ is a knowledge base for the _cxx plugin_. The documents contain info
 * [[CXX Rules]]
 * [[CXX Metrics]]
 * [[CXX Predefined Macros|Predefined Macros]]
+* [[CXX Unknown Rule]]
 
 # CXX Custom Rules
 * [[CXX Custom Regex Rules]]
