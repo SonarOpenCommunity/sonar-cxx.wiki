@@ -17,7 +17,14 @@ Starting with _cxx plugin_ version 2.2 all CXX repositories contain a rule with 
 The listing below shows an example of the contents of a scanner .LOG file and describes the specific steps. In order to get all required information, the [[debug information should be switched on|Get-Debug-Information]] during scanning.
 
 If no rule is active for a sensor, the LOG file contains the following entry:
-
+```
+19 INFO: Indexing files...
+```
 If the `unknown` rule is not active, the mapping is switched off and the LOG file contains the following entry:
-
+```
+19 INFO: Indexing files...
+```
 If the `unknown` rule is active, the mapping is switched on and the LOG file contains the following entry:
+```
+19 INFO: Indexing files...
+```
