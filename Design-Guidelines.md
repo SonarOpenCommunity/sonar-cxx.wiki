@@ -7,6 +7,7 @@ Changes on the _cxx plugin_ should follow the below design guidelines:
 - provide automatized Unit Tests
 - features without documentation are useless: describe always what the feature does and how it can be used (extend the [Wiki](https://github.com/SonarOpenCommunity/sonar-cxx/wiki))
 - keep it simple, stupid (KISS)
+- Zero-overhead principle: Add additional features always in a way, that you don't pay for (performance degradation) what you don't use. 
 
 **cxx plugin**
 - the main purpose of the _cxx plugin_ is to forward reports from 3rd party tools to _SonarQube_
