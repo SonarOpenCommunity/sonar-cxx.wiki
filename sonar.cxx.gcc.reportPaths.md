@@ -47,6 +47,8 @@ Compiling manifest to resources...
 4. Normally the [[File Encoding]] is UTF-8. Use the parameter [[sonar.cxx.gcc.encoding]] to use another one.
 5. Create a matching [[sonar.cxx.gcc.regex]], some samples are below.
 6. Execute the [SonarScanner](https://docs.sonarqube.org/latest/analysis/scan/sonarscanner/) to transfer the project with the report to the _SonarQube Server_.
+7. With [[CXX Custom Template Rules]] it's possible to extend the rule repository.
+8. It is also possible to display [[unknown rules|CXX Unknown Rule]] on the _SonarQube Server_.
 
 | option    | sonar.cxx.gcc.regex | 
 | --- | --- | 
