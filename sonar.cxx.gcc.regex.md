@@ -1,5 +1,10 @@
 For text files, a [regular expression](https://en.wikipedia.org/wiki/Regular_expression) can be defined to read the text. The regular expressions follow the [Java convention](https://docs.oracle.com/javase/7/docs/api/java/util/regex/Pattern.html).
 
+| option    | sonar.cxx.gcc.regex | 
+| --- | --- | 
+| with column number | `sonar.cxx.gcc.regex=(?<file>.*):(?<line>[0-9]+):[0-9]+:\x20warning:\x20(?<message>.*)\x20\[(?<id>.*)\]` |
+| without column number | `sonar.cxx.gcc.regex=(?<file>.*):(?<line>[0-9]+):\x20warning:\x20(?<message>.*)\x20\[(?<id>.*)\]` |
+
 > **Hint:** You have to escape the backslash (`\`-> `\\`) for the regex parameter in the configuration file!
 
 For the assignment of the individual parameters named-capturing groups are used. A capturing group `(...)` can also be assigned a "name", a named-capturing group e.g. `(?<file>.*):` The following named-capturing groups are defined:
