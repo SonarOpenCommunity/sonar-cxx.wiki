@@ -3,9 +3,9 @@ To read [[sonar.cxx.gcc.reportPaths]] a default `sonar.cxx.gcc.regex` is already
 **Samples:**
 | option    | sonar.cxx.gcc.regex | 
 | --- | --- | 
-| with column number | `sonar.cxx.gcc.regex=(?<file>.*):(?<line>[0-9]+):[0-9]+:\x20warning:\x20(?<message>.*)\x20\[(?<id>.*)\]` |
-| without column number | `sonar.cxx.gcc.regex=(?<file>.*):(?<line>[0-9]+):\x20warning:\x20(?<message>.*)\x20\[(?<id>.*)\]` |
-| **default** | `sonar.cxx.gcc.regex=(?<file>[^:]*+):(?<line>\d{1,5}):\d{1,5}:\x20warning:\x20(?<message>.*?)(\x20\[(?<id>[^\[]*)\])?\s*$` |
+| with column number | `(?<file>.*):(?<line>[0-9]+):[0-9]+:\x20warning:\x20(?<message>.*)\x20\[(?<id>.*)\]` |
+| without column number | `(?<file>.*):(?<line>[0-9]+):\x20warning:\x20(?<message>.*)\x20\[(?<id>.*)\]` |
+| **default** | `(?<file>[^:]*+):(?<line>\d{1,5}):\d{1,5}:\x20warning:\x20(?<message>.*?)(\x20\[(?<id>[^\[]*)\])?\s*$` |
 
 > **Hint:** You have to escape the backslash (`\`-> `\\`) for the regex parameter in the configuration file!
 
