@@ -1,5 +1,6 @@
-For text files, a [regular expression](https://en.wikipedia.org/wiki/Regular_expression) can be defined to read the text. The regular expressions follow the [Java convention](https://docs.oracle.com/javase/7/docs/api/java/util/regex/Pattern.html).
+To read [[sonar.cxx.gcc.reportPaths]] a default `sonar.cxx.gcc.regex` is already set, this can be customized if required. A [regular expression](https://en.wikipedia.org/wiki/Regular_expression) can be defined to read the text. The regular expressions follow the [Java convention](https://docs.oracle.com/javase/7/docs/api/java/util/regex/Pattern.html).
 
+**Sample:**
 | option    | sonar.cxx.gcc.regex | 
 | --- | --- | 
 | with column number | `sonar.cxx.gcc.regex=(?<file>.*):(?<line>[0-9]+):[0-9]+:\x20warning:\x20(?<message>.*)\x20\[(?<id>.*)\]` |
