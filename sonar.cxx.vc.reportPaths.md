@@ -65,32 +65,15 @@ Logging verbosity is set to: Detailed.
 2. The rules for which you want to generate issue must be activated in the _Quality Profile_ of your project. You can find instructions on how to do this under [[Manage Quality Profiles]].
 3. Set the analysis parameter `sonar.cxx.vc.reportPaths` in the configuration file `sonar-project.properties` of your project. The [[Report Paths]] link describes the configuration options.
 4. Normally the [[File Encoding]] is UTF-8. Use the parameter [[sonar.cxx.vc.encoding]] to use another one.
-5. Create a matching [[sonar.cxx.vc.regex]], some samples are below.
+5. A default [[sonar.cxx.vc.regex]] is already set, this can be customized if required.
 6. Execute the [SonarScanner](https://docs.sonarqube.org/latest/analysis/scan/sonarscanner/) to transfer the project with the report to the _SonarQube Server_.
 7. With [[CXX Custom Template Rules]] it's possible to extend the rule repository.
 8. It is also possible to display [[unknown rules|CXX Unknown Rule]] on the _SonarQube Server_.
-Depending on the _Visual Studio_ version and the compiler options, the format of the warnings differs slightly:
 
-| Visual Studio Version    | sonar.cxx.vc.regex | 
-| ------------------------ |------------------- | 
-| Visual Studio 2010-2015  | `(.*>)?(?<file>.*)\((?<line>\d+)\)\x20:\x20warning\x20(?<id>C\d+):(?<message>.*)` |
-| Visual Studio 2017       | `(.*>)?(?<file>.*)\((?<line>\d+)\):\x20warning\x20(?<id>C\d+):\x20(?<message>.*)` |
-| Visual Studio 2019       | `(?>[^>]*+>)?(?<file>(?>[^\\]{1,260}\\)*[^\\]{1,260})\((?<line>\d{1,5})\)\x20?:\x20warning\x20(?<id>C\d{4,5}):\x20?(?<message>.*)` |
-
-> **Hint:** You have to escape the backslash (`\`-> `\\`) for the regex parameter in the configuration file!
-
-The format of the build log looks different for parallel project builds (e.g. MSBuild options `/maxcpucount:xx`) and the regular expression has to consider this. 
-
-| log type | example |
-|----------|---------|
-| single process | `D:\Sample\File1.cpp(414,41): warning ...` |
-| multiple processes | `1>D:\Sample\File1.cpp(414,41): warning ...` |
-
-**Visual Studio 2019 sample for sonar-project.properties:**
+**Sample for sonar-project.properties:**
 ```ini
 sonar.cxx.vc.reportPaths=*.log
 sonar.cxx.vc.encoding=UTF-8
-sonar.cxx.vc.regex=(?>[^>]*+>)?(?<file>(?>[^\\\\]{1,260}\\\\)*[^\\\\]{1,260})\\((?<line>\\d{1,5})\\)\\x20?:\\x20warning\\x20(?<id>C\\d{4,5}):\\x20?(?<message>.*)
 ```
 
 # Troubleshooting
