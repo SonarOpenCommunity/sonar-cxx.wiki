@@ -6,7 +6,7 @@ Depending on the _Visual Studio_ version and the compiler options, the format of
 | ------------------------ |------------------- | 
 | Visual Studio 2010-2015  | `(.*>)?(?<file>.*)\((?<line>\d+)\)\x20:\x20warning\x20(?<id>C\d+):(?<message>.*)` |
 | Visual Studio 2017       | `(.*>)?(?<file>.*)\((?<line>\d+)\):\x20warning\x20(?<id>C\d+):\x20(?<message>.*)` |
-| Visual Studio 2019-2022  | `(?>[^>]*+>)?(?<file>(?>[^\\]{1,260}\\)*[^\\]{1,260})\((?<line>\d{1,5})\)\x20?:\x20warning\x20(?<id>C\d{4,5}):\x20?(?<message>.*)` |
+| **Visual Studio 2019-2022 (default)** | `(?>[^>]*+>)?(?<file>(?>[^\\]{1,260}\\)*[^\\]{1,260})\((?<line>\d{1,5})\)\x20?:\x20warning\x20(?<id>C\d{4,5}):\x20?(?<message>.*)` |
 
 > **Hint:** You have to escape the backslash (`\`-> `\\`) for the regex parameter in the configuration file!
 
