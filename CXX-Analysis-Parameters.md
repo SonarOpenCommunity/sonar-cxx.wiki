@@ -41,7 +41,7 @@ In principle, a distinction can be made between parameters for the configuration
 
 # CXX Report Sensors
 
-### XLS Transformation
+### XLS Transformation (execution before other sensors)
 
 | key | description |
 | --- | --- |
