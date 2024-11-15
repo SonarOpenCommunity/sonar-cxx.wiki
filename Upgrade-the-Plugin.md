@@ -5,6 +5,49 @@ First follow the general [[Install the Plugin]] steps. On this page you will fin
           Upgrade problems are rare, but you'll want the backup if anything does happen.
 ***
 
+# Upgrade to 2.2.x (beta)
+
+The version 2.2 of the _cxx plugin_ is a minor update. Essentially, adjustments to the new _SonarQube 10.x LTS_ version and updates of the sensors to the latest rules of the corresponding tools took place.
+
+***
+         Important: If you are migrating from a version older than 2.1,
+            make sure you also read the notes under 'Upgrade to 2.1.x'.
+***
+
+**Important: In order not to lose the existing `C++ (Community)` Quality Profiles:**
+1. Create a backup of your Quality Profile before installing the version 2.2 of the _cxx plugin_.
+2. Install the _cxx plugin_ and restart the _SonarQube Server_
+3. Restore the modified Quality Profile.
+
+**Important: if you are using [[sonar.cxx.other.rules]]:**
+1. Create a backup of your external rules before installing the _cxx plugin_.
+3. Install the _cxx plugin_ and restart the _SonarQube Server_
+4. On new _SonarQube_ servers restore the external rules **before** your are scaning a project. If you don’t do that issues are closed and reopened in _New Code_.  
+
+**other hints:**
+* tested and released for **SonarQube 10.7** with **Java 17** (other versions are not tested)
+  - see also [[Compatibility Matrix]]
+* tested and released for **SonarQube 9.9 LTS** with **Java 17** (other versions are not supported)
+  - see also [[Compatibility Matrix]]
+* The plugin requires Java 17 on server and scanner side: install a Java version (e.g http://jdk.java.net/archive/) and update `JAVA_HOME` to point to the installation directory.
+* To avoid problems on a _SonarQube Server_ with multiple C++ plugins, **the CXX programming language sensor is disabled by default** ([[sonar.cxx.file.suffixes]]=-). This configuration parameter must therefore be set explicitly now (default was previously `.cxx,.cpp,.cc,.c,.hxx,.hpp,.hh,.h`).
+* The configuration settings of the CXX programming language sensor can be found under **Administration > CXX**.
+* The configuration settings of the CXX report file sensors can be found under **Administration > CXX External Analyzers**.
+* The report sensors of the _cxx plugin_ are able to read in C and C++ code. Code read in this way is displayed in _SonarQube_ as the CXX programming language (language key=cxx). In addition, the CXX report sensors also support [SonarCFamily for C/C++](https://www.sonarsource.com/cpp/). Here C++ (language key=cpp) and C (language key=c) are supported. You have to decide which plugin you want to use for [[indexing the source code|Scan Source Code]]. In SonarQube, each file extension must be uniquely assigned to one programming language. When operating several C/C++ plugins in parallel, this must be taken into account during configuration ([[sonar.cxx.file.suffixes]]). Only <ins>one</ins> programming language sensor can read in a source file!
+* rules from external tools are deactivated in **CXX Default Quality Profile** `Sonar way`
+  * [[rules from external tools must be activated before usage|Manage-Quality-Profiles]]
+
+**Known Issues**
+
+For an up to date list of known issues see the [issue tracker](https://github.com/SonarOpenCommunity/sonar-cxx/issues).
+- only tested with Java 17
+  - Message "The plugin [cxx] does not support Java 1.8.0, UnsupportedClassVersionError". To solve this download _OpenJDK 11 or 17_ und unzip it (http://jdk.java.net/archive/). Point with the _JAVA_HOME_ environment variable to the Java 11 or 17 location.
+  - SonarQube `nohup.log` file item: `Error: LinkageError occurred while loading main class org.sonar.application.App java.lang.UnsupportedClassVersionError: org/sonar/application/App has been compiled by a more recent version of the Java Runtime (class file version 61.0), this version of the Java Runtime only recognizes class file versions up to 55.0`. To solve this download _OpenJDK 17_ and unzip it (http://jdk.java.net/archive/). Point with the _JAVA_HOME_ environment variable to the Java 17 location.
+- In _SonarQube_, each file extension must be uniquely assigned to one programming language. When operating several C/C++ plugins in parallel, this must be taken into account during configuration. To avoid problems on a server with multiple C++ plugins, [the CXX programming language sensor is disabled by default](https://github.com/SonarOpenCommunity/sonar-cxx/wiki/sonar.cxx.file.suffixes).
+- [Ensure that a rule is enabled](https://github.com/SonarOpenCommunity/sonar-cxx/wiki/Manage-Quality-Profiles) if you get no results. In new SQ versions the default profile is read-only. The cxx plugin does not enable rules for external tools per default.
+- Message: "C++ cannot be analyzed with current _SonarQube_ edition. Please consider upgrading...". SonarQube issues this message when an input file with the file extension .c, .cc, .cpp, .cxx or .c++ is read in the _Community Edition_. Select "Dismiss permanently" to continue without the message.
+- **cxx-sslr-toolkit-x.y.z.jar** is not a plugin. Do not copy it to the _plugins_ folder. If the JAR file does not contain a SonarQube plugin, the following error message appears in the LOG file when the server is started: `ERROR Web server startup failed java.lang.NullPointerException: Plugin key is missing from manifest.`
+
 # Upgrade to 2.1.x
 
 The version 2.1 of the _cxx plugin_ is a minor update. Essentially, adjustments to the new _SonarQube 9.9 LTS_ version and updates of the sensors to the latest rules of the corresponding tools took place.
