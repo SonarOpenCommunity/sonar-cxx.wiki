@@ -74,6 +74,8 @@ If the tool was executed successfully, a report like the example below should be
 2. The rules for which you want to generate issue must be activated in the _Quality Profile_ of your project. You can find instructions on how to do this under [[Manage Quality Profiles]].
 3. Set the analysis parameter `sonar.cxx.pclint.reportPaths` in the configuration file `sonar-project.properties` of your project. The [[Report Paths]] link describes the configuration options.
 4. Execute the [SonarScanner](https://docs.sonarqube.org/latest/analysis/scan/sonarscanner/) to transfer the project with the report to the _SonarQube Server_.
+5. With [[CXX Custom Template Rules]] it's possible to extend the rule repository.
+6. It is also possible to display [[unknown rules|CXX Unknown Rule]] on the _SonarQube Server_.
 
 **Sample for sonar-project.properties:**
 ```ini
