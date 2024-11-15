@@ -28,7 +28,7 @@
 
 - [SonarScanner version](https://docs.sonarsource.com/sonarqube/9.9/analyzing-source-code/scanners/sonarscanner/)
   - If you're running SonarQube 9.9 with Java 11 as scanner runtime environment, the latest compatible _SonarScanner version_ is 4.8.x.
-  - Later 6.x _SonarScanner versions_ require Java 17 as runtime environment.
+  - Later _SonarScanner versions_ require Java 17 as runtime environment.
   - Install a Java version (e.g http://jdk.java.net/archive/) and update `JAVA_HOME` to point to the installation directory.
 
 **Additional tools:**
