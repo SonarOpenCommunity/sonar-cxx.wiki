@@ -45,23 +45,15 @@ Compiling manifest to resources...
 2. The rules for which you want to generate issue must be activated in the _Quality Profile_ of your project. You can find instructions on how to do this under [[Manage Quality Profiles]].
 3. Set the analysis parameter `sonar.cxx.gcc.reportPaths` in the configuration file `sonar-project.properties` of your project. The [[Report Paths]] link describes the configuration options.
 4. Normally the [[File Encoding]] is UTF-8. Use the parameter [[sonar.cxx.gcc.encoding]] to use another one.
-5. Create a matching [[sonar.cxx.gcc.regex]], some samples are below.
+5. A default [[sonar.cxx.gcc.regex]] is already set, this can be customized if required.
 6. Execute the [SonarScanner](https://docs.sonarqube.org/latest/analysis/scan/sonarscanner/) to transfer the project with the report to the _SonarQube Server_.
 7. With [[CXX Custom Template Rules]] it's possible to extend the rule repository.
 8. It is also possible to display [[unknown rules|CXX Unknown Rule]] on the _SonarQube Server_.
-
-| option    | sonar.cxx.gcc.regex | 
-| --- | --- | 
-| with column number | `sonar.cxx.gcc.regex=(?<file>.*):(?<line>[0-9]+):[0-9]+:\x20warning:\x20(?<message>.*)\x20\[(?<id>.*)\]` |
-| without column number | `sonar.cxx.gcc.regex=(?<file>.*):(?<line>[0-9]+):\x20warning:\x20(?<message>.*)\x20\[(?<id>.*)\]` |
-
-> **Hint:** You have to escape the backslash (`\`-> `\\`) for the regex parameter in the configuration file!
 
 **Sample for sonar-project.properties:**
 ```ini
 sonar.cxx.gcc.reportPaths=*.log
 sonar.cxx.gcc.encoding=UTF-8
-sonar.cxx.gcc.regex=(?<file>.*):(?<line>[0-9]+):[0-9]+:\\x20warning:\\x20(?<message>.*)\\x20\\[(?<id>.*)\\]
 ```
 
 # Troubleshooting
