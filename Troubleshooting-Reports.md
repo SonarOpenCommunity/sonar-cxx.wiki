@@ -27,9 +27,11 @@ The first thing to do is to make sure that the file extensions are mapped correc
 17 DEBUG: Declared extensions of language CXX were converted to sonar.lang.patterns.cxx : **/*.cxx,**/*.cpp,**/*.cc,**/*.c,**/*.hxx,**/*.hpp,**/*.hh,**/*.h
 ```
 
-The first step in the analysis of a project is always the `Indexing files`. Here the files are assigned to a programming language on the basis of the file extensions. Files that are not listed here are not displayed in the _SonarQube UI_. A description of how the files are filtered can be found at [Narrowing the Focus](https://docs.sonarqube.org/latest/project-administration/narrowing-the-focus/).
+The first step in the analysis of a project is always the `Indexing files`. Here the files are assigned to a programming language on the basis of the file extensions. Especially important is `base dir`, all relative paths are resolved relative to this directory. Files that are not listed here are not displayed in the _SonarQube UI_. A description of how the files are filtered can be found at [Narrowing the Focus](https://docs.sonarqube.org/latest/project-administration/narrowing-the-focus/).
 
 ```
+10 INFO: Base dir: /home/projects/sample
+...
 19 INFO: Indexing files...
 20 INFO: Project configuration:
 21 DEBUG: 'src/component1.cc' indexed with language 'cxx'
