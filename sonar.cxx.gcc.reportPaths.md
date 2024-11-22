@@ -59,6 +59,7 @@ sonar.cxx.gcc.encoding=UTF-8
 # Troubleshooting
 
 * If no results are displayed after a successful scan, check [[Manage Quality Profiles]] first.
+* If you cannot find a problem under [['New code'|About new code]], also look under 'Overall code' to see if it is listed there.
 * If the sensor cannot read the report, check the encoding of the file, the parameter [[sonar.cxx.gcc.encoding]] must be set correctly.
 * If scanning is failing, check items listed under [[Troubleshooting Configuration]].
 * If no issues are displayed for your source code in _SonarQube_, check the items listed under [[Troubleshooting Reports]].
