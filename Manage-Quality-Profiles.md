@@ -15,3 +15,8 @@ In order to enable some rules, administrator have to initially activate rules in
 4. In the newly created _Quality Profile_, select _Activate More Rules_. Then _activate_ the rules you need. You can also add more rules at the same time via _Bulk Change_.
 
 5. A project administrator can choose which profiles his project is associated with. Use this new _Quality Profile_ for your scan (e.g  _Choose the project -> Administration -> Quality Profiles_).
+
+
+
+
+
