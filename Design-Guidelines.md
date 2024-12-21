@@ -17,6 +17,7 @@ Changes on the _cxx plugin_ should follow the below design guidelines:
 - the _cxx plugin_ is responsible for indexing the source code files
 - the _cxx plugin_ is responsible for syntax highlighting
 - the _cxx plugin_ is responsible to create software metrics
+- the _cxx plugin_ is responsible to forward issues from reports of 3rd party tools
 
 **erroneous configuration:**
 - in case of an erroneous configuration the scanner should stop with an error
