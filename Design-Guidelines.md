@@ -44,4 +44,4 @@ Changes on the _cxx plugin_ should follow the below design guidelines:
 - add only the absolutely necessary messages to track the internal steps of the plugin
 - do not repeat information
 - information that is also available in the _SonarQube UI_ should not be written to the .LOG file (e.g. every single added issue)
-- special states and error conditions should all be output (e.g. can't open file, rule does not exist)
+- special states and error conditions should all be reported (e.g. can't open file, rule does not exist)
