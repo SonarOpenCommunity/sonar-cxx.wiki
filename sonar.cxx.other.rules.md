@@ -15,9 +15,7 @@ The implementation always works in three steps:
 
 Create an XML file describing the rules and place it on the _SonarQube Server_ under **Administration > Configuration > General Settings > CXX External Analyzers** at `sonar.cxx.other.rules`. Insert the content of the XML file into a field and save the content via **Save**. Multiple rule definitions can also be inserted for multiple tools.
 
-**IMPORTANT**
-
-To add new rules or apply changes to the rules, remove the plugin after the change, restart the _SonarQube_ server, add the plugin back into the plugin directory and restart the _SonarQube_ server again. It is important that no analysis takes place during the server restart, otherwise the issue will be removed and displayed as issues in _New Code_.
+**IMPORTANT:** To add new rules or apply changes to the rules, remove the plugin after the change, restart the _SonarQube_ server, add the plugin back into the plugin directory and restart the _SonarQube_ server again. It is important that no analysis takes place during the server restart, otherwise the issue will be removed and displayed as issues in _New Code_.
 
 > **Hint:** Starting with _SonarQube_ 9.x LTS, a plugin cache mechanism was introduced that only reloads a plugin and thus the rules of a repository if a change to at least one plugin is detected. A “change” can be if there is a plugin with a new _PluginKey_ in the plugin directory. It also checks whether the hash value of a plugin package has changed. If a change is detected, the plugin and thus the repositories it contains are updated.
 
@@ -142,7 +140,7 @@ Issue are then read in via the sensor [[sonar.cxx.other.reportPaths]].
 
 If after inserting and restarting the _SonarQube Server_ the rules are not displayed in the UI, please check:
 * Are your rules defined according to the rule definition above?
-* Did you restart the _SonarQube Server_ after saving?
+* Did you restart the _SonarQube Server_ after saving the rules twice as described above?
 * Make sure that the inserted XML is valid by checking the data with an XML validator (e.g. open it in _Firefox_).
 * All `<keys>` in the 'other' namespace (across all XML data) must be unique.
 * Verify the **Web Server log file**, see below.
@@ -151,9 +149,27 @@ If after inserting and restarting the _SonarQube Server_ the rules are not displ
 
 Rules of the 'other' repository are loaded and registered once during server startup.
 
+First start with a plugin change detected:
+```
+2023.05.17 17:02:12 INFO  web[][o.s.s.p.DetectPluginChange] Detect plugin changes
+2023.05.17 17:02:14 INFO  web[][o.s.s.s.GeneratePluginIndex] Generate scanner plugin index
+2023.05.17 17:02:14 INFO  web[][o.s.s.s.RegisterMetrics] Register metrics
+2023.05.17 17:02:14 INFO  web[][o.s.s.r.RegisterRules] Register rules
+2023.05.17 17:02:19 INFO  web[][o.s.s.q.b.BuiltInQProfileRepositoryImpl] Load quality profiles
+2023.05.17 17:02:19 INFO  web[][o.s.s.q.RegisterQualityProfiles] Register quality profiles
+2023.05.17 17:02:20 INFO  web[][o.s.s.q.RegisterQualityProfiles] Update profile cxx/Sonar way
+2023.05.17 17:02:20 INFO  web[][o.s.s.s.RegisterPermissionTemplates] Register permission templates
+2023.05.17 17:02:20 INFO  web[][o.s.s.s.RenameDeprecatedPropertyKeys] Rename deprecated property keys
+2023.05.17 17:02:20 INFO  web[][o.s.s.s.RegisterPlugins] Register plugins
+```
+All following starts without plugin change:
+```
+2023.08.21 14:07:35 INFO  web[][o.s.s.p.DetectPluginChange] Detect plugin changes
+2023.08.21 14:07:36 INFO  web[][o.s.s.p.DetectPluginChange] No plugin change detected
+```
 In case of problems with the rules, check the **Web Server log file**. Open the file via: **Administration > System > Download Logs > Web Server**. There should be no `sonar.cxx.other.reportPaths` error in the file.
 ```
-2021.06.01 07:43:47 INFO  web[][o.s.s.r.RegisterRules] Register rules
-2021.06.01 07:44:26 ERROR web[][o.s.c.s.o.CxxOtherRepository] Cannot load rule definions for 'sonar.cxx.other.rules', ... XML ...
+2023.06.01 07:43:47 INFO  web[][o.s.s.r.RegisterRules] Register rules
+2023.06.01 07:44:26 ERROR web[][o.s.c.s.o.CxxOtherRepository] Cannot load rule definions for 'sonar.cxx.other.rules', ... XML ...
 ```
 In case of an error, the error message gives information about the cause and which entry is faulty. Normally the server should start anyway. Correct the error in the _SonarQube UI_ and restart the server.
