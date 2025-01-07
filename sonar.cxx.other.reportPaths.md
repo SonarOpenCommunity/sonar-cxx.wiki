@@ -74,6 +74,7 @@ sonar.cxx.other.reportPaths=sample*.xml
 
 # Troubleshooting
 
+* If no results are displayed after a successful scan, check if rules are available in the _Quality Profile_ (see [sonar.cxx.other.rules](https://github.com/SonarOpenCommunity/sonar-cxx/wiki/sonar.cxx.other.rules)).
 * If no results are displayed after a successful scan, check [[Manage Quality Profiles]] first.
 * If scanning is failing, check items listed under [[Troubleshooting Configuration]].
 * If no issues are displayed for your source code in _SonarQube_, check the items listed under [[Troubleshooting Reports]].
