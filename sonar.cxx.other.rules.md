@@ -22,7 +22,7 @@ Create an XML file describing the rules and place it on the _SonarQube Server_ u
 
 ![UI Settings](images/sonar.cxx.other.rules.png)
 
-In the XML file, the rules must be defined as follows:
+In the XML file, the rules must be defined as follows ([rules.xsd](https://github.com/SonarOpenCommunity/sonar-cxx/blob/master/cxx-sensors/src/main/resources/rules.xsd)):
 
 ```XML
 <rules>
