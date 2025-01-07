@@ -147,9 +147,9 @@ If after inserting and restarting the _SonarQube Server_ the rules are not displ
 
 # Understanding the Web Server log file
 
-Rules of the 'other' repository are loaded and registered once during server startup.
+Rules of the 'other' repository are loaded and registered once during server startup. In case of problems with the rules, check the **Web Server log file**. Open the file via: **Administration > System > Download Logs > Web Server**.
 
-First start with a plugin change detected:
+First start with a plugin change detected contains:
 ```
 2023.05.17 17:02:12 INFO  web[][o.s.s.p.DetectPluginChange] Detect plugin changes
 2023.05.17 17:02:14 INFO  web[][o.s.s.s.GeneratePluginIndex] Generate scanner plugin index
@@ -162,12 +162,12 @@ First start with a plugin change detected:
 2023.05.17 17:02:20 INFO  web[][o.s.s.s.RenameDeprecatedPropertyKeys] Rename deprecated property keys
 2023.05.17 17:02:20 INFO  web[][o.s.s.s.RegisterPlugins] Register plugins
 ```
-All following starts without plugin change:
+All following starts without plugin change contains:
 ```
 2023.08.21 14:07:35 INFO  web[][o.s.s.p.DetectPluginChange] Detect plugin changes
 2023.08.21 14:07:36 INFO  web[][o.s.s.p.DetectPluginChange] No plugin change detected
 ```
-In case of problems with the rules, check the **Web Server log file**. Open the file via: **Administration > System > Download Logs > Web Server**. There should be no `sonar.cxx.other.reportPaths` error in the file.
+There should be no `sonar.cxx.other.reportPaths` error in the file:
 ```
 2023.06.01 07:43:47 INFO  web[][o.s.s.r.RegisterRules] Register rules
 2023.06.01 07:44:26 ERROR web[][o.s.c.s.o.CxxOtherRepository] Cannot load rule definions for 'sonar.cxx.other.rules', ... XML ...
