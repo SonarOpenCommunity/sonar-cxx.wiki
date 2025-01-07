@@ -15,7 +15,12 @@ The implementation always works in three steps:
 
 Create an XML file describing the rules and place it on the _SonarQube Server_ under **Administration > Configuration > General Settings > CXX External Analyzers** at `sonar.cxx.other.rules`. Insert the content of the XML file into a field and save the content via **Save**. Multiple rule definitions can also be inserted for multiple tools.
 
-> **Important: To activate the rules, you must restart the _SonarQube Server_ after saving!**
+**IMPORTANT**
+
+To add new rules or apply changes to the rules, remove the plugin after the change, restart the _SonarQube_ server, add the plugin back into the plugin directory and restart the _SonarQube_ server again. It is important that no analysis takes place during the server restart, otherwise the issue will be removed and displayed as issues in _New Code_.
+
+> **Hint:** Starting with _SonarQube_ 9.x LTS, a plugin cache mechanism was introduced that only reloads a plugin and thus the rules of a repository if a change to at least one plugin is detected. A “change” can be if there is a plugin with a new _PluginKey_ in the plugin directory. It also checks whether the hash value of a plugin package has changed. If a change is detected, the plugin and thus the repositories it contains are updated.
+
 
 ![UI Settings](images/sonar.cxx.other.rules.png)
 
