@@ -33,6 +33,16 @@ In the XML file, the rules must be defined as follows:
     -->
     <key>the-rule-key</key>
 
+    <!-- Optional deprecated rules keys for this rule. See org.sonar.api.server.rule.RulesDefinition.Rule.deprecatedRuleKeys
+    If you want to rename the key of a rule register the rule's previous key. This will allow SonarQube to support
+    "issue re-keying" for this rule. If the key of an existing rule is changed without declaring deprecated keys, existing
+    issues for this rule, created under the rule's previous key, will be closed and new ones will be created under the
+    issue's new key. Several deprecated keys can be provided to allow SonarQube to support several key changes across
+    multiple versions of a plugin.
+    -->
+    <deprecatedKey>the-deprecated-rule-key1</deprecatedKey>
+    <deprecatedKey>the-deprecated-rule-key2</deprecatedKey>
+
     <!-- Required name. Max length is 200 characters. -->
     <name>The purpose of the rule</name>
 
@@ -40,13 +50,8 @@ In the XML file, the rules must be defined as follows:
     <description>
       <![CDATA[The description]]>
     </description>
-    <!-- Optional format of description. Supported values are HTML (default) and MARKDOWN.
-         It is also possible to add hyperlinks to the description, use <a> tags in HTML.
-    -->
+    <!-- Optional format of description, supported values are HTML -->
     <descriptionFormat>HTML</descriptionFormat>
-
-    <!-- Optional key for configuration of some rule engines -->
-    <internalKey>Checker/TreeWalker/LocalVariableName</internalKey>
 
     <!-- Default severity when enabling the rule in a Quality profile.  -->
     <!-- Possible values are INFO, MINOR, MAJOR (default), CRITICAL, BLOCKER. -->
@@ -55,7 +60,10 @@ In the XML file, the rules must be defined as follows:
     <!-- Possible values are SINGLE (default) and MULTIPLE for template rules -->
     <cardinality>SINGLE</cardinality>
 
-    <!-- Status displayed in rules console. Possible values are BETA, READY (default), DEPRECATED. -->
+    <!-- There are three possible rule statuses: BETA, READY (default), and DEPRECATED. Sometimes, rules are first issued
+    in BETA status and then moved to READY. Most rules are in READY status; READY to be used in production. When Sonar
+    developers realize that a rule no longer makes sense, they first deprecate the rule, then eventually drop it.
+    -->
     <status>BETA</status>
 
     <!-- Type as defined by the SonarQube Quality Model. Possible values are CODE_SMELL (default), BUG and VULNERABILITY.-->
@@ -102,9 +110,6 @@ In the XML file, the rules must be defined as follows:
     <!-- It was previously named 'debtRemediationFunctionOffset' which is still supported but deprecated since 5.5 -->
     <!-- Since 5.5 -->
     <remediationFunctionBaseEffort>2min</remediationFunctionBaseEffort>
-
-    <!-- Deprecated field, replaced by "internalKey" -->
-    <configKey>Checker/TreeWalker/LocalVariableName</configKey>
 
     <!-- Deprecated field, replaced by "severity" -->
     <priority>BLOCKER</priority>
