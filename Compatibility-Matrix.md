@@ -27,7 +27,7 @@ As a general rule, only **LTS** versions are supported by the _cxx plugin_. Inte
   <td><b>v1.3.3</b></td>
   <td><b>v2.0.x</b></td>
   <td><b>v2.1.x</b></td>
-  <td><b>v2.2.x *</b></td>
+  <td><b>v2.2.x</b></td>
  </tr>
  <tr>
   <td><b>3.7.x (LTS)</b></td>
@@ -104,10 +104,10 @@ As a general rule, only **LTS** versions are supported by the _cxx plugin_. Inte
   <td>-</td>
   <td>-</td>
   <td>X</td>
-  <td>beta</td>
+  <td>X</td>
  </tr>
  <tr>
-  <td><b>10.x (LTS) * / Java 17</b></td>
+  <td><b>2025.x (LTS) / Java 17</b></td>
   <td>-</td>
   <td>-</td>
   <td>-</td>
@@ -115,7 +115,7 @@ As a general rule, only **LTS** versions are supported by the _cxx plugin_. Inte
   <td>-</td>
   <td>-</td>
   <td>-</td>
-  <td>beta</td>
+  <td>X</td>
  </tr>
 </table>
 
