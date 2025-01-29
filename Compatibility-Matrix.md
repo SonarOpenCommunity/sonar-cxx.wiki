@@ -1,4 +1,4 @@
-Use the _cxx plugin_ **Compatibility Matrix** to select the correct plugin version for the _SonarQube_ version you are using. _SonarQube_ versions are based on [different Java versions](https://docs.sonarqube.org/latest/requirements/requirements/) and also have different APIs and UIs.
+Use the _cxx plugin_ **Compatibility Matrix** to select the correct plugin version for the _SonarQube_ version you are using. _SonarQube_ versions are based on [different Java versions](https://docs.sonarsource.com/sonarqube-server/latest/setup-and-upgrade/overview/) and also have different APIs and UIs.
 
 As a general rule, only **LTS** versions are supported by the _cxx plugin_. Intermediate versions are often not stable enough and break API compatibility. The maintenance effort of all variants would be too high.
 
