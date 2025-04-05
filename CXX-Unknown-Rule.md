@@ -2,7 +2,7 @@ Starting with _cxx plugin_ version 2.2 all CXX repositories contain a rule with 
 
 # Configuring your project
 
-* To display issues, the corresponding `unknown rule` must first be enabled in the Quality Profile being used by the project. [[Manage Quality Profiles]] explains the details.
+* To display issues with unknown rule ids, the corresponding `unknown rule` must first be enabled in the Quality Profile being used by the project. [[Manage Quality Profiles]] explains the details.
 * Activate the unknown rule in the repository for which you want to report unknown rules in SonarQube. The repositories are assigned to a sensor that is responsible for reading tool-specific reports (e.g. _Cppcheck_, _Clang-Tidy_, ...).
 
 # Troubleshooting
