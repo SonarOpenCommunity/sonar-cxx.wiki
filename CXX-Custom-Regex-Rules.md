@@ -84,3 +84,14 @@ message: Found TODO comment!
 class MyClass { // TODO => message: Found TODO comment!
 };
 ```
+
+# Adding your Rule to SonarQube Server
+
+1. Log in as a quality profile administrator.
+1. Go to the Rules page.
+1. Select the language `cxx` to create the `RegEx` rule.
+1. Tick the Template criterion and select Show Templates Only.
+1. Look for the `RegEx` rule template.
+1. Click on it to select it, then use the interface controls to create a new instance.
+1. Fill in the form that pops up.
+1. Once you've created your rule, you'll need to add it to a quality profile and run an analysis to see it in action.
