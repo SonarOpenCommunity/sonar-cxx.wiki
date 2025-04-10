@@ -41,7 +41,7 @@ org/**/Test.cpp - matches all Test.cpp files underneath the org directory, e.g. 
 org/**/*.cpp - matches all .cpp files underneath the org directory, e.g. org/Foo.cpp or org/foo/Bar.cpp or org/foo/bar/Baz.cpp
 ```
 
-# File RegEx rule
+# File RegEx rule (cxx:FileRegularExpression)
 This rule can be used to create rules which will be triggered when a file matches a given regular expression.
 For each matching file a violation will be created.
 
@@ -53,7 +53,7 @@ regularExpression: \t
 message: Found a tabulator in the file. Indent with blanks and not with tabulators!
 ```
 
-# Line RegEx rule
+# Line RegEx rule (cxx:LineRegularExpression)
 This rule can be used to create rules which will be triggered when a line matches a given regular expression.
 For each matching line a violation will be created.
 
@@ -89,9 +89,9 @@ class MyClass { // TODO => message: Found TODO comment!
 
 1. Log in as a quality profile administrator.
 1. Go to the Rules page.
-1. Select the language `cxx` to create the `RegEx` rule.
+1. Select the language `CXX` to create the `RegEx` rule.
 1. Tick the Template criterion and select Show Templates Only.
-1. Look for the `RegEx` rule template.
+1. Look for the `RegEx` rule template (`cxx:FileRegularExpression` or `cxx:LineRegularExpression`).
 1. Click on it to select it, then use the interface controls to create a new instance.
 1. Fill in the form that pops up.
 1. Once you've created your rule, you'll need to add it to a quality profile and run an analysis to see it in action.
