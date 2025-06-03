@@ -7,7 +7,7 @@ Sensor to read reports from the _GNU C++ Compiler_ tool. The [GNU Compiler Colle
 # Supported versions
 
 * Link to the tool page: https://gcc.gnu.org/
-* The sensor supports rules from _GNU C++ Compiler_ with version GCC 6.3.
+* The sensor supports rules from _GNU C++ Compiler_ with version GCC 15.1.
 
 # Create report
 
