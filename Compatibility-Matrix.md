@@ -9,7 +9,7 @@ As a general rule, only **LTS** versions are supported by the _cxx plugin_. Inte
 <table>
  <tr>
   <td><b>SonarQube version /<br>cxx plugin version</b></td>
-  <td><b>Java Version</b></td>
+  <td><b>Java<br>Version</b></td>
   <td></td>
   <td></td>
   <td></td>
