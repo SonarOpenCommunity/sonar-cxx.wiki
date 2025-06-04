@@ -32,42 +32,6 @@ As a general rule, only **LTS** versions are supported by the _cxx plugin_. Inte
   <td><b>v2.2.x</b></td>
  </tr>
  <tr>
-  <td><b>3.7.x (LTS)</b></td>
-  <td></td>
-  <td>X</td>
-  <td>-</td>
-  <td>-</td>
-  <td>-</td>
-  <td>-</td>
-  <td>-</td>
-  <td>-</td>
-  <td>-</td>
- </tr>
- <tr>
-  <td><b>4.5.x (LTS)</b></td>
-  <td></td>
-  <td>-</td>
-  <td>X</td>
-  <td>-</td>
-  <td>-</td>
-  <td>-</td>
-  <td>-</td>
-  <td>-</td>
-  <td>-</td>
- </tr>
-  <tr>
-  <td><b>5.6.x (LTS)</b></td>
-  <td></td>
-  <td>-</td>
-  <td>-</td>
-  <td>X</td>
-  <td>-</td>
-  <td>-</td>
-  <td>-</td>
-  <td>-</td>
-  <td>-</td>
- </tr>
- <tr>
   <td><b>6.7.x (LTS)</b></td>
   <td>Java 8</td>
   <td>-</td>
