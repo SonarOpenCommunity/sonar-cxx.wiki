@@ -28,7 +28,7 @@ As a general rule, only **LTS** versions are supported by the _cxx plugin_. Inte
   <td><b>v2.2.x</b></td>
  </tr>
  <tr>
-  <td><b>6.7.x (LTS)</b></td>
+  <td><b>6.7.x LTS</b></td>
   <td>Java 8</td>
   <td>X</td>
   <td>X</td>
@@ -38,7 +38,7 @@ As a general rule, only **LTS** versions are supported by the _cxx plugin_. Inte
   <td>-</td>
  </tr>
  <tr>
-  <td><b>7.9.x (LTS)</b></td>
+  <td><b>7.9.x LTS</b></td>
   <td>Java 11</td>
   <td>-</td>
   <td>-</td>
@@ -48,7 +48,7 @@ As a general rule, only **LTS** versions are supported by the _cxx plugin_. Inte
   <td>-</td>
  </tr>
  <tr>
-  <td><b>8.9.x (LTS)</b></td>
+  <td><b>8.9.x LTS</b></td>
   <td>Java 11</td>
   <td>-</td>
   <td>-</td>
@@ -58,7 +58,7 @@ As a general rule, only **LTS** versions are supported by the _cxx plugin_. Inte
   <td>-</td>
  </tr>
  <tr>
-  <td><b>9.9.x (LTS)</b></td>
+  <td><b>9.9.x LTS</b></td>
   <td>Java 17</td>
   <td>-</td>
   <td>-</td>
@@ -78,7 +78,7 @@ As a general rule, only **LTS** versions are supported by the _cxx plugin_. Inte
   <td>X</td>
  </tr>
  <tr>
-  <td><b>Server 2025.1 LTS</b></td>
+  <td><b>Server 2025.1.x LTS</b></td>
   <td>Java 17</td>
   <td>-</td>
   <td>-</td>
