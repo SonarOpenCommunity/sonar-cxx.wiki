@@ -129,8 +129,8 @@ In the XML file, the rules must be defined as follows ([rules.xsd](https://githu
     <tag>cwe</tag>
     <tag>security</tag>
     <tag>user-experience</tag>
-    <debtRemediationFunction>CONSTANT_ISSUE</debtRemediationFunction>
-    <debtRemediationFunctionBaseOffset>10min</debtRemediationFunctionBaseOffset>
+    <remediationFunction>CONSTANT_ISSUE</remediationFunction>
+    <remediationFunctionBaseOffset>10min</remediationFunctionBaseOffset>
   </rule>
 
   <!-- more rules... -->
