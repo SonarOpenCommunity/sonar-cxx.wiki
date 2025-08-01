@@ -11,7 +11,7 @@ To feed GCC warnings into _SonarQube_, make sure to:
 2. Capture the warnings from your build into a file (e.g build.log) using shell redirections or similar
 3. Set configuration properties, example:
 ```properties
-sonar.cxx.gcc.reportPaths=*.log
+sonar.cxx.gcc.reportPath=*.log
 sonar.cxx.gcc.charset=UTF-8
 ```
 If gcc outputs the column numbers
