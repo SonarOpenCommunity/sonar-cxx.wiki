@@ -66,7 +66,7 @@ As of the version 2, the corresponding solution looks like this:
 sonar.cxx.xslt.1.stylesheet=boosttest-1.x-to-junit-1.0.xsl
 sonar.cxx.xslt.1.inputs=reports/*test.xml
 sonar.cxx.xslt.1.outputs=*.after_xlst
-sonar.cxx.xunit.reportPath=reports/*test.after_xlst
+sonar.cxx.xunit.reportPaths=reports/*test.after_xlst
 ```
 
 # Predefined XLS transformations
