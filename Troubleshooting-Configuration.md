@@ -66,7 +66,7 @@ resulting `sonar-project.properties`:
 ```ini
 sonar.sources=src
 sonar.tests=tests/unittests
-sonar.cxx.cppcheck.reportPath=build/cppcheck.xml
+sonar.cxx.cppcheck.reportPaths=build/cppcheck.xml
 ```
 
 # Ant-style pattern
