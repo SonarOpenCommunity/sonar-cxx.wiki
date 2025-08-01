@@ -132,7 +132,7 @@ If the tool was executed successfully, a report like the example below should be
 
 **Sample for sonar-project.properties:**
 ```ini
-sonar.cxx.clangsa.reportPath=*.plist
+sonar.cxx.clangsa.reportPaths=*.plist
 ```
 
 # Troubleshooting
