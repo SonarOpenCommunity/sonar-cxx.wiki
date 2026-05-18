@@ -100,7 +100,7 @@ As a general rule, only **LTS** versions are supported by the _cxx plugin_. Inte
   <td>-</td>
   <td>-</td>
   <td>-</td>
-  <td>*</td>
+  <td>X</td>
  </tr>
  <tr>
   <td><b>Server 2026.1.x LTA</b></td>
@@ -109,7 +109,7 @@ As a general rule, only **LTS** versions are supported by the _cxx plugin_. Inte
   <td>-</td>
   <td>-</td>
   <td>-</td>
-  <td>*</td>
+  <td>X</td>
  </tr>
 </table>
 
