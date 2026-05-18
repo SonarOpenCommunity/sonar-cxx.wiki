@@ -5,7 +5,7 @@ First follow the general [[Install the Plugin]] steps. On this page you will fin
           Upgrade problems are rare, but you'll want the backup if anything does happen.
 ***
 
-# Upgrade to 2.3.x beta
+# Upgrade to 2.3.x
 
 The version 2.3 of the _cxx plugin_ is a minor update. Essentially, adjustments to the new SonarQube Server 2026 LTA version and updates of the sensors to the latest rules of the corresponding tools took place.
 
