@@ -1,6 +1,25 @@
 Use the _cxx plugin_ **Compatibility Matrix** to select the correct plugin version for the _SonarQube_ version you are using. _SonarQube_ versions are based on [different Java versions](https://docs.sonarsource.com/sonarqube-server/latest/setup-and-upgrade/installation-requirements/server-host/) and also have different APIs and UIs.
 
+**Plugin Compatibility (_cxx plugin_)**
+
 As a general rule, only **LTS** versions are supported by the _cxx plugin_. Intermediate versions are often not stable enough and break API compatibility. The maintenance effort of all variants would be too high.
+
+Please always review the [SonarQube Release Notes](https://docs.sonarsource.com/sonarqube-server/server-update-and-maintenance/release-notes) when upgrading to a new SonarQube version. These release notes include important information about **“Deprecations and Removals”**, which describe changes to features and API endpoints that may impact plugin compatibility. For further details, refer to the [Deprecation Policy](https://docs.sonarsource.com/sonarqube-server/server-update-and-maintenance/maintenance/deprecations/deprecation-policy).
+
+**API Compatibility**
+
+Breaking changes to the SonarQube API occur only when the major version changes.
+As a result:
+* Plugins should remain compatible with future versions of the API within the same major version.
+* New APIs can be introduced in any release.
+* Plugins may perform runtime version checks to determine whether newly introduced APIs are available, depending on the target platform.
+
+**Version Mapping**
+
+An overview of SonarQube versions and their corresponding plugin API versions can be found here:
+* [SonarQube Plugin API Version Mapping](https://github.com/SonarSource/sonar-plugin-api?tab=readme-ov-file#sonarqube-server)
+
+**Download links**
 
 * [Download a SonarQube version](https://www.sonarqube.org/downloads/)
 * [Download a cxx plugin version](https://github.com/SonarOpenCommunity/sonar-cxx/releases)
