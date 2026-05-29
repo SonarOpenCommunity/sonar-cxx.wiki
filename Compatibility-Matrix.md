@@ -91,7 +91,7 @@ As a general rule, only **LTS** versions are supported by the _cxx plugin_. Inte
   <td>-</td>
   <td>-</td>
   <td>X</td>
-  <td>-</td>
+  <td>X</td>
  </tr>
  <tr>
   <td><b>Server 2025.4.x LTA</b></td>
@@ -101,7 +101,7 @@ As a general rule, only **LTS** versions are supported by the _cxx plugin_. Inte
   <td>-</td>
   <td>-</td>
   <td>X</td>
-  <td>-</td>
+  <td>X</td>
  </tr>
  <tr>
   <td><b>Community 26.1</b></td>
@@ -123,6 +123,9 @@ As a general rule, only **LTS** versions are supported by the _cxx plugin_. Inte
   <td>-</td>
   <td>X</td>
  </tr>
+
+
+
 </table>
 
 _- not supported_<br>
