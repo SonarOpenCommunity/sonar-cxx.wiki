@@ -5,7 +5,7 @@ Use the _cxx plugin_ **Compatibility Matrix** to select the correct plugin versi
   <td><b>SonarQube<br>version</b></td>
   <td><b>Plugin<br>API</b></td>
   <td><b>Java<br>version</b></td>
-  <td colspan="5"><b>cxx plugin<br>version</b></td>
+  <td colspan="6"><b>cxx plugin<br>version</b></td>
  </tr>
  <tr>
   <td></td>
@@ -16,12 +16,14 @@ Use the _cxx plugin_ **Compatibility Matrix** to select the correct plugin versi
   <td><b>v2.1.x</b></td>
   <td><b>v2.2.x</b></td>
   <td><b>v2.3.x</b></td>
+  <td><b>v2.4.x *</b></td>
  </tr>
  <tr>
   <td><b>6.7.x LTS</b></td>
   <td>-</td>
   <td>Java 8</td>
   <td>X</td>
+  <td>-</td>
   <td>-</td>
   <td>-</td>
   <td>-</td>
@@ -36,6 +38,7 @@ Use the _cxx plugin_ **Compatibility Matrix** to select the correct plugin versi
   <td>-</td>
   <td>-</td>
   <td>-</td>
+  <td>-</td>
  </tr>
  <tr>
   <td><b>8.9.x LTA</b></td>
@@ -44,6 +47,7 @@ Use the _cxx plugin_ **Compatibility Matrix** to select the correct plugin versi
   <td>-</td>
   <td>X</td>
   <td>X</td>
+  <td>-</td>
   <td>-</td>
   <td>-</td>
  </tr>
@@ -56,6 +60,7 @@ Use the _cxx plugin_ **Compatibility Matrix** to select the correct plugin versi
   <td>X</td>
   <td>X</td>
   <td>-</td>
+  <td>-</td>
  </tr>
  <tr>
   <td><b>Community 25.1</b></td>
@@ -65,6 +70,7 @@ Use the _cxx plugin_ **Compatibility Matrix** to select the correct plugin versi
   <td>-</td>
   <td>-</td>
   <td>X</td>
+  <td>-</td>
   <td>-</td>
  </tr>
  <tr>
@@ -76,6 +82,7 @@ Use the _cxx plugin_ **Compatibility Matrix** to select the correct plugin versi
   <td>-</td>
   <td>X</td>
   <td>-</td>
+  <td>-</td>
  </tr>
  <tr>
   <td><b>Community 25.8</b></td>
@@ -86,6 +93,7 @@ Use the _cxx plugin_ **Compatibility Matrix** to select the correct plugin versi
   <td>-</td>
   <td>X</td>
   <td>X</td>
+  <td>-</td>
  </tr>
  <tr>
   <td><b>Server 2025.4.x LTA</b></td>
@@ -96,6 +104,7 @@ Use the _cxx plugin_ **Compatibility Matrix** to select the correct plugin versi
   <td>-</td>
   <td>X</td>
   <td>X</td>
+  <td>-</td>
  </tr>
  <tr>
   <td><b>Community 26.1</b></td>
@@ -106,6 +115,7 @@ Use the _cxx plugin_ **Compatibility Matrix** to select the correct plugin versi
   <td>-</td>
   <td>-</td>
   <td>X</td>
+  <td>-</td>
  </tr>
  <tr>
   <td><b>Server 2026.1.x LTA</b></td>
@@ -116,11 +126,55 @@ Use the _cxx plugin_ **Compatibility Matrix** to select the correct plugin versi
   <td>-</td>
   <td>-</td>
   <td>X</td>
+  <td>-</td>
  </tr>
-
+ <tr>
+  <td><b>Community 26.1</b></td>
+  <td>14.0.0.4498</td>
+  <td>Java 21</td>
+  <td>-</td>
+  <td>-</td>
+  <td>-</td>
+  <td>-</td>
+  <td>-</td>
+  <td>X</td>
+ </tr>
+ <tr>
+  <td><b>Server 2026.1.x LTA</b></td>
+  <td>14.0.0.4498</td>
+  <td>Java 21</td>
+  <td>-</td>
+  <td>-</td>
+  <td>-</td>
+  <td>-</td>
+  <td>-</td>
+  <td>X</td>
+ </tr>
+ <tr>
+  <td><b>Community 26.9</b></td>
+  <td>14.0.0.4498</td>
+  <td>Java 21</td>
+  <td>-</td>
+  <td>-</td>
+  <td>-</td>
+  <td>-</td>
+  <td>-</td>
+  <td>X</td>
+ </tr>
+ <tr>
+  <td><b>Server 2026.5.x LTA</b></td>
+  <td>14.0.0.4498</td>
+  <td>Java 21</td>
+  <td>-</td>
+  <td>-</td>
+  <td>-</td>
+  <td>-</td>
+  <td>-</td>
+  <td>X</td>
+ </tr>
 </table>
 
-_- not supported_<br>
+_- not tested_<br>
 _* upcoming release_
 
 **Download Links**
